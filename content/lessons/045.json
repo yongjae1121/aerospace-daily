@@ -1,0 +1,178 @@
+{
+ "day": 45,
+ "title": "탈출 속도",
+ "title_en": "Escape Velocity",
+ "level": 3,
+ "minutes": 20,
+ "summary": "에너지가 0이 되는 속력으로 탈출 속도를 유도하고, 탈출 후 남는 속도 v∞와 C3 에너지로 행성 간 임무를 읽어 봐요.",
+ "objectives": [
+  "에너지 보존으로 탈출 속도 $\\sqrt{2\\mu/r}$를 유도할 수 있다.",
+  "천체와 고도에 따른 탈출 속도를 계산하고 비교할 수 있다.",
+  "$v_\\infty$와 $C_3$의 의미를 설명하고 연소 후 속력을 계산할 수 있다."
+ ],
+ "vocab": [
+  {
+   "en": "unbound",
+   "pron": "ʌnˈbaʊnd",
+   "pos": "adj.",
+   "ko": "속박되지 않은",
+   "def": "Not held by gravity and able to leave a body for good.",
+   "ex": "A spacecraft on a hyperbolic path is unbound from the Earth.",
+   "ex_ko": "쌍곡선 경로의 우주선은 지구에 속박되지 않아요."
+  },
+  {
+   "en": "hyperbolic excess velocity",
+   "pron": "ˌhaɪpərˈbɒlɪk ɪkˈsɛs vəˈlɒsəti",
+   "pos": "n.",
+   "ko": "쌍곡선 초과 속도",
+   "def": "The speed a spacecraft still has when it is very far from a planet.",
+   "ex": "The hyperbolic excess velocity decides how fast the probe heads toward Mars.",
+   "ex_ko": "쌍곡선 초과 속도가 탐사선이 화성으로 향하는 속도를 정해요."
+  },
+  {
+   "en": "characteristic energy",
+   "pron": "ˌkærəktəˈrɪstɪk ˈɛnərdʒi",
+   "pos": "n.",
+   "ko": "특성 에너지(C3)",
+   "def": "The square of the excess speed, used to describe the energy of an escape.",
+   "ex": "The rocket can lift the probe to a characteristic energy of ten.",
+   "ex_ko": "그 로켓은 탐사선을 특성 에너지 10까지 보낼 수 있어요."
+  },
+  {
+   "en": "gravity well",
+   "pron": "ˈɡrævəti wɛl",
+   "pos": "n.",
+   "ko": "중력 우물",
+   "def": "The region around a heavy body that a spacecraft must climb out of.",
+   "ex": "Jupiter has a deep gravity well compared with the Moon.",
+   "ex_ko": "목성은 달에 비해 깊은 중력 우물을 가지고 있어요."
+  },
+  {
+   "en": "interplanetary",
+   "pron": "ˌɪntərˈplænɪteri",
+   "pos": "adj.",
+   "ko": "행성 간의",
+   "def": "Between the planets of a solar system.",
+   "ex": "The interplanetary flight to Mars takes about seven months.",
+   "ex_ko": "화성까지의 행성 간 비행은 약 7개월이 걸려요."
+  },
+  {
+   "en": "departure",
+   "pron": "dɪˈpɑːrtʃər",
+   "pos": "n.",
+   "ko": "출발",
+   "def": "The act of leaving a place or an orbit.",
+   "ex": "The departure burn sends the probe out of Earth orbit.",
+   "ex_ko": "출발 연소가 탐사선을 지구 궤도 밖으로 보내요."
+  },
+  {
+   "en": "threshold",
+   "pron": "ˈθrɛʃhoʊld",
+   "pos": "n.",
+   "ko": "문턱, 임계값",
+   "def": "The point or level at which something begins to change.",
+   "ex": "Escape velocity is the threshold between a bound and an unbound orbit.",
+   "ex_ko": "탈출 속도는 속박 궤도와 비속박 궤도 사이의 문턱이에요."
+  },
+  {
+   "en": "mission",
+   "pron": "ˈmɪʃn",
+   "pos": "n.",
+   "ko": "임무",
+   "def": "A planned task or flight of a spacecraft with a clear goal.",
+   "ex": "Every mission starts with a list of the energy it needs.",
+   "ex_ko": "모든 임무는 필요한 에너지 목록에서 시작해요."
+  }
+ ],
+ "reading": {
+  "title": "Leaving the Earth Behind",
+  "en": "Escape velocity is the threshold between staying near a planet and leaving it forever. At the surface of the Earth it is about eleven kilometers per second, and it does not depend on the mass of the object. A spacecraft that reaches this speed is no longer bound to the planet, but it still has to climb out of the gravity well of the Sun.\n\nWhen a probe leaves faster than the threshold, it keeps a hyperbolic excess velocity far from the Earth. Mission designers describe this extra energy with a number called characteristic energy. A trip to Mars needs only a small value, while a trip to the outer planets needs much more. Because a rocket can lift less mass to a higher energy, every interplanetary mission is a careful balance between speed and weight.\n\nThe departure burn is the final step in this process. Engineers calculate it in advance, because even a small error changes the path through the solar system.",
+  "ko": "탈출 속도는 행성 근처에 머무는 것과 영영 떠나는 것 사이의 문턱이에요. 지구 표면에서는 초속 약 11킬로미터이고, 물체의 질량에는 달려 있지 않아요. 이 속력에 도달한 우주선은 더 이상 행성에 속박되지 않지만, 여전히 태양의 중력 우물에서는 빠져나가야 해요.\n\n탐사선이 문턱보다 빠르게 떠나면 지구에서 멀리 떨어져서도 쌍곡선 초과 속도를 유지해요. 임무 설계자들은 이 여분의 에너지를 특성 에너지라는 숫자로 나타내요. 화성 여행은 작은 값만 필요하지만, 외행성 여행에는 훨씬 큰 값이 필요해요. 로켓은 더 높은 에너지로 보낼수록 적은 질량밖에 못 보내기 때문에, 모든 행성 간 임무는 속도와 무게 사이의 세심한 균형이에요.\n\n출발 연소는 이 과정의 마지막 단계예요. 작은 오차도 태양계를 지나는 경로를 바꾸기 때문에, 엔지니어들은 미리 계산해 둬요."
+ },
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "탈출 속도 $v_{esc}=\\sqrt{2\\mu/r}$에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "물체의 질량이 클수록 커지고, 위로 쏠 때만 성립해요.",
+    "원궤도 속도의 $\\sqrt2$배이고, 질량과 방향에 무관해요.",
+    "고도가 올라가면 커져요.",
+    "원궤도 속도와 항상 같아요."
+   ],
+   "answer": 1,
+   "explain": "$v_{esc}=\\sqrt{2\\mu/r}=\\sqrt2\\sqrt{\\mu/r}=\\sqrt2\\,v_c$이고 식에 질량이나 방향이 없어요. $r$이 커지면 작아져요."
+  },
+  {
+   "type": "num",
+   "q": "정지궤도 반지름 $r=42{,}164$ km에서의 탈출 속도를 구하세요. ($\\mu=398{,}600\\ \\text{km}^3/\\text{s}^2$, 숫자만 입력)",
+   "answer": 4.35,
+   "tol": 0.02,
+   "unit": "km/s",
+   "explain": "$v_{esc}=\\sqrt{2\\times398600/42164}=\\sqrt{18.907}\\approx4.35$ km/s예요. 지표면(11.18 km/s)보다 훨씬 작아요."
+  },
+  {
+   "type": "ox",
+   "q": "탈출 속도보다 빠르게 출발한 물체는 무한히 먼 곳에서도 0이 아닌 속력 $v_\\infty$가 남는다.",
+   "answer": true,
+   "explain": "$\\varepsilon=v_\\infty^2/2>0$이므로 쌍곡선 궤도이고, 무한히 먼 곳에서도 속력이 $v_\\infty$로 남아요."
+  },
+  {
+   "type": "mc",
+   "q": "According to the passage, why is every interplanetary mission a balance between speed and weight?",
+   "choices": [
+    "Because a rocket can lift less mass to a higher energy.",
+    "Because heavy probes travel faster than light ones.",
+    "Because the escape velocity depends on the mass of the probe.",
+    "Because the Sun has no gravity well."
+   ],
+   "answer": 0,
+   "explain": "지문: 로켓은 더 높은 에너지로 보낼수록 더 적은 질량밖에 못 보내요. 탈출 속도는 질량과 무관해요."
+  }
+ ],
+ "test": [
+  {
+   "type": "num",
+   "q": "지구 중심에서 $r=7000$ km인 지점에서 속력이 12 km/s인 탐사선의 쌍곡선 초과 속도 $v_\\infty$를 구하세요. ($\\mu=398{,}600\\ \\text{km}^3/\\text{s}^2$, 숫자만 입력)",
+   "answer": 5.49,
+   "tol": 0.02,
+   "unit": "km/s",
+   "explain": "$v_\\infty=\\sqrt{v^2-2\\mu/r}=\\sqrt{144-113.886}\\approx5.49$ km/s예요."
+  },
+  {
+   "type": "mc",
+   "q": "$C_3$ 값에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "$C_3<0$이면 지구에 속박된 궤도이고 $C_3=0$이면 딱 탈출 에너지예요.",
+    "$C_3<0$이면 쌍곡선 궤도예요.",
+    "$C_3$는 항상 양수예요.",
+    "$C_3$가 클수록 같은 로켓이 더 무거운 탐사선을 보낼 수 있어요."
+   ],
+   "answer": 0,
+   "explain": "$C_3=2\\varepsilon$이므로 부호가 에너지의 부호예요. 음수면 속박, 0이면 포물선, 양수면 쌍곡선이에요. $C_3$가 클수록 보낼 수 있는 질량은 줄어요."
+  },
+  {
+   "type": "mc",
+   "q": "달의 표면 탈출 속도(약 2.4 km/s)가 지구(약 11.2 km/s)보다 훨씬 작은 이유로 가장 알맞은 것은?",
+   "choices": [
+    "달의 $\\mu$가 훨씬 작고 반지름도 작지만, $\\mu/R$가 지구보다 작기 때문이에요.",
+    "달에는 공기가 없어서 마찰이 없기 때문이에요.",
+    "달은 지구보다 느리게 돌기 때문이에요.",
+    "달에서는 질량이 줄기 때문이에요."
+   ],
+   "answer": 0,
+   "explain": "$v_{esc}=\\sqrt{2\\mu/R}$에서 달은 $\\mu/R$가 지구의 약 4.5%이므로 속력은 약 21%예요."
+  }
+ ],
+ "further": [
+  {
+   "title": "Wikipedia — Escape velocity",
+   "url": "https://en.wikipedia.org/wiki/Escape_velocity",
+   "lang": "en"
+  },
+  {
+   "title": "Wikipedia — Characteristic energy",
+   "url": "https://en.wikipedia.org/wiki/Characteristic_energy",
+   "lang": "en"
+  }
+ ]
+}
