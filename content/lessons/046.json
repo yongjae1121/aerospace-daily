@@ -1,0 +1,172 @@
+{
+ "day": 46,
+ "title": "궤도 6요소",
+ "title_en": "The Six Orbital Elements",
+ "level": 3,
+ "minutes": 20,
+ "summary": "위성의 궤도를 설명하는 여섯 개의 숫자 a, e, i, Ω, ω, ν의 뜻을 익히고, 두 줄 궤도 요소(TLE)에서 고도를 읽어 봐요.",
+ "objectives": [
+  "궤도 6요소 각각이 무엇을 정하는지 설명할 수 있다.",
+  "$r_p=a(1-e)$, $r_a=a(1+e)$로 근지점·원지점 고도를 계산할 수 있다.",
+  "TLE의 평균 운동에서 긴반지름과 고도를 구할 수 있다."
+ ],
+ "vocab": [
+  {
+   "en": "orbital element",
+   "pron": "ˈɔːrbɪtl ˈɛlɪmənt",
+   "pos": "n.",
+   "ko": "궤도 요소",
+   "def": "One of the numbers that describe the size, shape and position of an orbit.",
+   "ex": "Six orbital elements are enough to describe an orbit.",
+   "ex_ko": "여섯 개의 궤도 요소면 궤도를 설명하기에 충분해요."
+  },
+  {
+   "en": "inclination",
+   "pron": "ˌɪnklɪˈneɪʃn",
+   "pos": "n.",
+   "ko": "경사각",
+   "def": "The angle between an orbital plane and the equator.",
+   "ex": "A polar orbit has an inclination of about ninety degrees.",
+   "ex_ko": "극궤도의 경사각은 약 90도예요."
+  },
+  {
+   "en": "ascending node",
+   "pron": "əˈsɛndɪŋ noʊd",
+   "pos": "n.",
+   "ko": "승교점",
+   "def": "The point where an orbit crosses the equator going north.",
+   "ex": "The satellite crosses the equator at the ascending node every orbit.",
+   "ex_ko": "위성은 매 궤도마다 승교점에서 적도를 가로질러요."
+  },
+  {
+   "en": "right ascension",
+   "pron": "raɪt əˈsɛnʃn",
+   "pos": "n.",
+   "ko": "적경",
+   "def": "An angle measured eastward along the equator from a fixed direction in space.",
+   "ex": "The right ascension of the node tells us how the plane is turned.",
+   "ex_ko": "교점의 적경은 궤도면이 어느 쪽으로 돌아가 있는지 알려 줘요."
+  },
+  {
+   "en": "argument of periapsis",
+   "pron": "ˈɑːrɡjumənt əv ˌpɛriˈæpsɪs",
+   "pos": "n.",
+   "ko": "근지점 인수",
+   "def": "The angle from the ascending node to the closest point of the orbit.",
+   "ex": "The argument of periapsis shows where the ellipse points in its plane.",
+   "ex_ko": "근지점 인수는 타원이 궤도면 안에서 어디를 향하는지 보여 줘요."
+  },
+  {
+   "en": "epoch",
+   "pron": "ˈiːpɒk",
+   "pos": "n.",
+   "ko": "기준 시각",
+   "def": "The moment in time at which a set of orbital values is correct.",
+   "ex": "Each element set is only valid close to its epoch.",
+   "ex_ko": "각 요소 세트는 기준 시각 가까이에서만 유효해요."
+  },
+  {
+   "en": "prograde",
+   "pron": "ˈproʊɡreɪd",
+   "pos": "adj.",
+   "ko": "순행의",
+   "def": "Moving in the same direction as the rotation of the central body.",
+   "ex": "Most satellites are launched into a prograde orbit to use the spin of the Earth.",
+   "ex_ko": "대부분의 위성은 지구 자전을 이용하려고 순행 궤도로 발사돼요."
+  },
+  {
+   "en": "retrograde",
+   "pron": "ˈrɛtrəɡreɪd",
+   "pos": "adj.",
+   "ko": "역행의",
+   "def": "Moving in the direction opposite to the rotation of the central body.",
+   "ex": "A retrograde orbit needs more fuel because it works against the spin of the Earth.",
+   "ex_ko": "역행 궤도는 지구 자전을 거슬러서 연료가 더 들어요."
+  }
+ ],
+ "reading": {
+  "title": "An Address for a Satellite",
+  "en": "A satellite moves so fast that its position changes every second, so a list of positions would be out of date almost at once. Engineers therefore describe the orbit itself with six numbers, called orbital elements. Two of them give the size and shape of the ellipse. Two more place the orbital plane in space: the inclination tells how far the plane is tilted from the equator, and the right ascension of the ascending node tells in which direction it is tilted.\n\nThe fifth number, the argument of periapsis, turns the ellipse inside that plane, and the sixth number says where the satellite is on its path. Because the last value changes all the time, every set of elements comes with an epoch, the exact moment at which the numbers were true.\n\nA popular format called the two-line element set carries all of this in two short lines of text. Amateur observers download it to find out when the space station will pass over their town. Most satellites follow a prograde orbit, since they gain speed from the spin of the Earth, while a retrograde orbit costs extra fuel. The numbers also drift slowly, which is why they must be updated again and again.",
+  "ko": "위성은 너무 빨라서 위치가 매초 바뀌기 때문에, 위치 목록은 거의 즉시 낡은 정보가 돼요. 그래서 엔지니어들은 궤도 자체를 궤도 요소라고 부르는 여섯 개의 숫자로 설명해요. 그중 두 개는 타원의 크기와 모양을 알려 줘요. 다른 두 개는 궤도면을 우주 속에 놓아요. 경사각은 궤도면이 적도에서 얼마나 기울었는지를, 승교점 적경은 어느 방향으로 기울었는지를 알려 줘요.\n\n다섯 번째 숫자인 근지점 인수는 그 평면 안에서 타원을 돌리고, 여섯 번째 숫자는 위성이 궤도의 어디에 있는지를 말해요. 마지막 값은 계속 변하기 때문에 모든 요소 세트에는 숫자가 맞았던 정확한 순간인 기준 시각이 붙어요.\n\n두 줄 궤도 요소라는 인기 있는 형식은 이 모든 것을 짧은 두 줄의 글에 담아요. 아마추어 관측자들은 이것을 내려받아 우주정거장이 언제 자기 동네 위를 지나갈지 알아내요. 대부분의 위성은 지구 자전에서 속도를 얻기 때문에 순행 궤도를 따르고, 역행 궤도는 연료가 더 들어요. 숫자들도 서서히 변해서 계속 갱신해야 해요."
+ },
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "궤도 6요소 중 궤도면이 적도면과 이루는 각을 나타내는 것은?",
+   "choices": [
+    "이심률 $e$",
+    "경사각 $i$",
+    "근지점 인수 $\\omega$",
+    "진근점이각 $\\nu$"
+   ],
+   "answer": 1,
+   "explain": "경사각 $i$가 궤도면과 적도면 사이의 각이에요. $e$는 모양, $\\omega$는 평면 안에서 타원의 방향, $\\nu$는 위성의 위치예요."
+  },
+  {
+   "type": "ox",
+   "q": "경사각이 120°인 궤도는 지구 자전 방향과 같은 방향으로 도는 순행 궤도이다.",
+   "answer": false,
+   "explain": "경사각이 90°보다 크면 자전과 반대로 도는 역행 궤도예요. 120°는 역행이에요."
+  },
+  {
+   "type": "num",
+   "q": "긴반지름 $a=8000$ km, 이심률 $e=0.1$인 궤도의 원지점 고도를 구하세요. (지구 반지름 6378 km, 숫자만 입력)",
+   "answer": 2422,
+   "tol": 0.02,
+   "unit": "km",
+   "explain": "$r_a=a(1+e)=8000\\times1.1=8800$ km이고, 고도는 $8800-6378=2422$ km예요."
+  },
+  {
+   "type": "mc",
+   "q": "According to the passage, why does every set of orbital elements include an epoch?",
+   "choices": [
+    "Because the last element changes all the time, so engineers must record when the numbers were true.",
+    "Because the epoch tells how big the ellipse is.",
+    "Because a retrograde orbit needs extra fuel.",
+    "Because the two-line format has no room for more numbers."
+   ],
+   "answer": 0,
+   "explain": "지문: 마지막 값(위성의 위치)은 계속 변하므로 숫자가 맞았던 순간인 epoch를 함께 적어요."
+  }
+ ],
+ "test": [
+  {
+   "type": "num",
+   "q": "TLE의 평균 운동이 하루 14.0회전인 위성의 긴반지름을 구하세요. ($\\mu=398{,}600\\ \\text{km}^3/\\text{s}^2$, 하루 = 86400 s, 숫자만 입력)",
+   "answer": 7272,
+   "tol": 0.02,
+   "unit": "km",
+   "explain": "$n=14\\times2\\pi/86400=1.018\\times10^{-3}$ rad/s이고 $a=(\\mu/n^2)^{1/3}\\approx7272$ km예요. (고도는 약 894 km)"
+  },
+  {
+   "type": "mc",
+   "q": "북위 약 34°인 발사장에서 정동쪽으로 위성을 쏘아 올렸을 때 얻는 경사각은 대략 얼마일까요?",
+   "choices": [
+    "0°",
+    "약 34°",
+    "약 90°",
+    "약 146°"
+   ],
+   "answer": 1,
+   "explain": "정동쪽으로 쏘면 경사각이 발사장 위도와 같아져요. 0°는 적도에서 쏠 때, 90°는 북쪽이나 남쪽으로 쏠 때, 146°는 서쪽으로 쏠 때(역행)예요."
+  },
+  {
+   "type": "ox",
+   "q": "이상적인 이체 문제에서 궤도 6요소 중 시간이 지나면서 계속 변하는 것은 진근점이각 $\\nu$ 하나뿐이다.",
+   "answer": true,
+   "explain": "$a,e,i,\\Omega,\\omega$는 이체 문제에서 상수이고 위성의 위치를 나타내는 $\\nu$만 변해요. 현실에서는 섭동 때문에 다른 값도 서서히 움직여요."
+  }
+ ],
+ "further": [
+  {
+   "title": "Wikipedia — Orbital elements",
+   "url": "https://en.wikipedia.org/wiki/Orbital_elements",
+   "lang": "en"
+  },
+  {
+   "title": "Wikipedia — Two-line element set",
+   "url": "https://en.wikipedia.org/wiki/Two-line_element_set",
+   "lang": "en"
+  }
+ ]
+}
