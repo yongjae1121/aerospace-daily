@@ -1,0 +1,183 @@
+{
+  "day": 47,
+  "title": "궤도의 종류",
+  "title_en": "Types of Orbits",
+  "level": 3,
+  "minutes": 22,
+  "summary": "LEO·MEO·GEO부터 태양동기궤도, 몰니야 궤도까지 — 임무에 따라 위성의 궤도가 어떻게 달라지는지 알아봐요.",
+  "objectives": [
+    "고도에 따라 LEO, MEO, GEO를 구분하고 대표 용도를 말할 수 있다.",
+    "정지궤도의 고도와 속력을 주기 조건으로 계산할 수 있다.",
+    "태양동기궤도와 몰니야 궤도가 성립하는 이유를 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "low Earth orbit",
+      "pron": "loʊ ɜːrθ ˈɔːrbɪt",
+      "pos": "n.",
+      "ko": "저궤도",
+      "def": "An orbit that is a few hundred to about two thousand kilometers above Earth.",
+      "ex": "The space station travels in low Earth orbit.",
+      "ex_ko": "우주정거장은 저궤도를 돌아요."
+    },
+    {
+      "en": "geostationary orbit",
+      "pron": "ˌdʒiːoʊˈsteɪʃəneri ˈɔːrbɪt",
+      "pos": "n.",
+      "ko": "정지궤도",
+      "def": "A circular orbit above the equator where a satellite stays over the same point on Earth.",
+      "ex": "Weather satellites in geostationary orbit watch the same region all day.",
+      "ex_ko": "정지궤도의 기상위성은 하루 종일 같은 지역을 관측해요."
+    },
+    {
+      "en": "sun-synchronous orbit",
+      "pron": "sʌn ˈsɪŋkrənəs ˈɔːrbɪt",
+      "pos": "n.",
+      "ko": "태양동기궤도",
+      "def": "A nearly polar orbit that passes over a place at the same local solar time each day.",
+      "ex": "A sun-synchronous orbit gives similar lighting in every photo.",
+      "ex_ko": "태양동기궤도에서는 모든 사진의 조명이 비슷해요."
+    },
+    {
+      "en": "ground track",
+      "pron": "graʊnd træk",
+      "pos": "n.",
+      "ko": "지상 궤적",
+      "def": "The path on Earth's surface directly below a satellite.",
+      "ex": "The ground track shifts west on each new orbit.",
+      "ex_ko": "지상 궤적은 궤도를 돌 때마다 서쪽으로 밀려요."
+    },
+    {
+      "en": "constellation",
+      "pron": "ˌkɑːnstəˈleɪʃn",
+      "pos": "n.",
+      "ko": "위성군, 군집",
+      "def": "A group of satellites that work together as one system.",
+      "ex": "A large constellation can give internet service to remote villages.",
+      "ex_ko": "대규모 위성군은 외딴 마을에 인터넷을 제공할 수 있어요."
+    },
+    {
+      "en": "coverage",
+      "pron": "ˈkʌvərɪdʒ",
+      "pos": "n.",
+      "ko": "통신·관측 범위",
+      "def": "The area on Earth that a satellite can see or serve.",
+      "ex": "One geostationary satellite gives coverage of about a third of the globe.",
+      "ex_ko": "정지궤도 위성 하나는 지구의 약 3분의 1을 덮어요."
+    },
+    {
+      "en": "latency",
+      "pron": "ˈleɪtənsi",
+      "pos": "n.",
+      "ko": "지연 시간",
+      "def": "The delay between sending a signal and receiving a reply.",
+      "ex": "Low latency makes video calls feel natural.",
+      "ex_ko": "지연 시간이 짧으면 화상 통화가 자연스러워요."
+    },
+    {
+      "en": "revisit time",
+      "pron": "riːˈvɪzɪt taɪm",
+      "pos": "n.",
+      "ko": "재방문 주기",
+      "def": "The time a satellite needs to come back and observe the same place again.",
+      "ex": "A constellation shortens the revisit time from days to hours.",
+      "ex_ko": "위성군은 재방문 주기를 며칠에서 몇 시간으로 줄여요."
+    }
+  ],
+  "reading": {
+    "title": "Choosing a Home for a Satellite",
+    "en": "Where should a satellite fly? The answer depends on its job. A satellite in low Earth orbit is close to the ground, so its pictures are sharp and its signals arrive quickly. However, it sees only a small area and crosses the sky in minutes, so a single satellite has a long revisit time over any one place.\n\nAt the other extreme, a satellite in geostationary orbit circles the equator once in about 24 hours, so it seems to hang motionless above one spot. A single satellite gives coverage of roughly a third of the globe, which is ideal for television and weather. The price is distance: a signal needs about a quarter of a second to travel up and down, and this latency is noticeable in a phone call.\n\nEngineers can also use the shape of the Earth. Because the planet bulges at the equator, a slightly tilted polar orbit slowly turns, and at the right altitude it follows the Sun through the year. This sun-synchronous orbit lets a satellite photograph every place under the same lighting. Today many companies launch a constellation of hundreds of satellites in low orbit to combine the advantages of both worlds.",
+    "ko": "위성은 어디를 날아야 할까요? 답은 위성이 맡은 임무에 달려 있어요. 저궤도의 위성은 지상과 가까워서 사진이 선명하고 신호도 빨리 도착해요. 하지만 보이는 면적이 작고 몇 분 만에 하늘을 가로질러서, 위성 한 대로는 어느 한 장소를 다시 보기까지 오래 걸려요.\n\n정반대로 정지궤도의 위성은 약 24시간에 한 번 적도 위를 돌아서 한 지점 위에 가만히 떠 있는 것처럼 보여요. 위성 한 대로 지구의 약 3분의 1을 덮을 수 있어서 텔레비전과 기상 관측에 알맞아요. 대신 거리가 문제예요. 신호가 위아래로 오가는 데 약 0.25초가 걸리고, 이 지연은 전화 통화에서 느껴져요.\n\n공학자들은 지구의 모양도 이용할 수 있어요. 지구는 적도가 부풀어 있기 때문에, 약간 기울어진 극궤도는 서서히 돌아가고, 알맞은 고도에서는 일 년 동안 태양을 따라가요. 이 태양동기궤도 덕분에 위성은 모든 장소를 같은 조명 아래에서 찍을 수 있어요. 요즘에는 여러 회사가 수백 대의 위성군을 저궤도에 올려 두 세계의 장점을 합치고 있어요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "GPS 같은 항법위성이 주로 쓰는 궤도는 무엇일까요?",
+      "choices": [
+        "중궤도(MEO), 고도 약 20,200 km",
+        "정지궤도(GEO), 고도 35,786 km",
+        "저궤도(LEO), 고도 약 400 km",
+        "몰니야 궤도"
+      ],
+      "answer": 0,
+      "explain": "GPS는 고도 약 20,200 km, 주기 약 12시간의 중궤도예요. 지상에서 항상 여러 위성이 보이도록 이 높이에 위성군을 배치해요."
+    },
+    {
+      "type": "ox",
+      "q": "경사각이 $30^\\circ$이고 주기가 항성일(약 23시간 56분)인 위성도 지상에서는 하늘의 한 점에 완전히 멈춰 보인다.",
+      "answer": false,
+      "explain": "주기만 같으면 지구동기궤도이지만, 경사각이 0이 아니면 하루 동안 남북으로 오가며 8자를 그려요. 정지하려면 $i=0$, $e=0$이어야 해요."
+    },
+    {
+      "type": "num",
+      "q": "고도 600 km의 원 궤도 위성이 태양동기가 되려면 경사각(°)이 얼마여야 할까요? ($R_E=6378.137$ km, $\\mu=398{,}600\\ \\text{km}^3/\\text{s}^2$, $J_2=1.08263\\times10^{-3}$, $\\dot\\Omega=2\\pi/(365.2422\\times86400)$ rad/s, 숫자만 입력)",
+      "answer": 97.79,
+      "tol": 0.01,
+      "unit": "°",
+      "explain": "$r=6978.137$ km, $n=\\sqrt{\\mu/r^3}$이고 $\\cos i=-\\dot\\Omega/\\left[\\tfrac32J_2(R_E/r)^2n\\right]$을 풀면 $i\\approx97.79^\\circ$예요."
+    },
+    {
+      "type": "mc",
+      "q": "According to the passage, what is the main disadvantage of a geostationary satellite?",
+      "choices": [
+        "The long distance causes a noticeable signal delay.",
+        "It can cover only a very small area.",
+        "It is too close to the ground to take sharp pictures.",
+        "It must cross the sky in a few minutes."
+      ],
+      "answer": 0,
+      "explain": "지문: 신호가 위아래로 오가는 데 약 0.25초가 걸려서 latency가 통화에서 느껴져요. 나머지는 저궤도의 특징이거나 지문과 반대예요."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "고도 1,000 km의 원 궤도 위성의 주기는 몇 분일까요? ($R_E=6378$ km, $\\mu=398{,}600\\ \\text{km}^3/\\text{s}^2$, 숫자만 입력)",
+      "answer": 105.1,
+      "tol": 0.02,
+      "unit": "분",
+      "explain": "$a=7378$ km이고 $T=2\\pi\\sqrt{a^3/\\mu}\\approx6307$ s $\\approx105.1$분이에요."
+    },
+    {
+      "type": "mc",
+      "q": "몰니야 궤도의 경사각이 약 $63.4^\\circ$인 이유로 가장 알맞은 것은?",
+      "choices": [
+        "지구의 편평함에 의한 근지점 이동이 거의 0이 되어, 원지점이 북반구 위에 머물기 때문",
+        "경사각이 63.4°이면 위성이 지구에 정지해 보이기 때문",
+        "태양동기 조건을 만족하기 때문",
+        "발사 때 연료가 가장 적게 들기 때문"
+      ],
+      "answer": 0,
+      "explain": "근지점 이동은 $2-\\tfrac52\\sin^2 i$에 비례하고, $i=63.4^\\circ$에서 거의 0이에요. 정지 조건은 $i=0$이고, 태양동기는 약 $98^\\circ$예요."
+    },
+    {
+      "type": "mc",
+      "q": "태양동기궤도에서 궤도면이 하루에 약 $0.9856^\\circ$씩 도는 이유는 무엇이고, 그 방향은?",
+      "choices": [
+        "지구가 태양을 도는 각속도와 맞추기 위해, 동쪽으로",
+        "지구 자전을 따라가기 위해, 서쪽으로",
+        "달의 인력 때문에, 서쪽으로",
+        "태양풍의 압력 때문에, 동쪽으로"
+      ],
+      "answer": 0,
+      "explain": "지구의 공전 각속도는 하루 약 $0.9856^\\circ$(동쪽)예요. 궤도면이 같은 속도로 돌아야 태양과의 각도가 일정해요. 이 세차는 $J_2$ 때문에 생기고 역행 궤도($i>90^\\circ$)에서 동쪽으로 돌아요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Sun-synchronous orbit",
+      "url": "https://en.wikipedia.org/wiki/Sun-synchronous_orbit",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Geostationary orbit",
+      "url": "https://en.wikipedia.org/wiki/Geostationary_orbit",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Molniya orbit",
+      "url": "https://en.wikipedia.org/wiki/Molniya_orbit",
+      "lang": "en"
+    }
+  ]
+}
