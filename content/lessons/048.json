@@ -1,0 +1,179 @@
+{
+  "day": 48,
+  "title": "호만 전이",
+  "title_en": "The Hohmann Transfer",
+  "level": 3,
+  "minutes": 22,
+  "summary": "엔진을 두 번만 켜서 낮은 궤도에서 높은 궤도로 올라가는 호만 전이의 원리와 Δv·비행 시간 계산법을 배워요.",
+  "objectives": [
+    "호만 전이의 두 번의 분사가 각각 무엇을 하는지 설명할 수 있다.",
+    "활력 방정식으로 두 원 궤도 사이의 Δv와 비행 시간을 계산할 수 있다.",
+    "LEO에서 GEO로 가는 데 필요한 Δv와 시간을 어림할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "Hohmann transfer",
+      "pron": "ˈhoʊmɑːn ˈtrænsfɜːr",
+      "pos": "n.",
+      "ko": "호만 전이",
+      "def": "a two-burn path between two circular orbits that uses the least fuel",
+      "ex": "A Hohmann transfer moves the satellite to a higher orbit.",
+      "ex_ko": "호만 전이는 위성을 더 높은 궤도로 옮겨요."
+    },
+    {
+      "en": "impulsive burn",
+      "pron": "ɪmˈpʌlsɪv bɜːrn",
+      "pos": "n.",
+      "ko": "순간 분사",
+      "def": "an engine firing so short that only velocity changes, not position",
+      "ex": "We model the maneuver as an impulsive burn.",
+      "ex_ko": "우리는 이 기동을 순간 분사로 모델링해요."
+    },
+    {
+      "en": "circularize",
+      "pron": "ˈsɜːrkjələraɪz",
+      "pos": "v.",
+      "ko": "원 궤도로 만들다",
+      "def": "to change an elliptical orbit into a circular one",
+      "ex": "The second burn will circularize the orbit.",
+      "ex_ko": "두 번째 분사가 궤도를 원으로 만들 거예요."
+    },
+    {
+      "en": "parking orbit",
+      "pron": "ˈpɑːrkɪŋ ˈɔːrbɪt",
+      "pos": "n.",
+      "ko": "주차 궤도",
+      "def": "a temporary low orbit used before a spacecraft heads to its final destination",
+      "ex": "The probe waited in a parking orbit for the right moment.",
+      "ex_ko": "탐사선은 알맞은 순간을 기다리며 주차 궤도에 머물렀어요."
+    },
+    {
+      "en": "time of flight",
+      "pron": "taɪm əv flaɪt",
+      "pos": "n.",
+      "ko": "비행 시간",
+      "def": "the time a spacecraft needs to travel from one point to another",
+      "ex": "The time of flight is half the period of the transfer ellipse.",
+      "ex_ko": "비행 시간은 전이 타원 주기의 절반이에요."
+    },
+    {
+      "en": "coast",
+      "pron": "koʊst",
+      "pos": "v.",
+      "ko": "정지 비행하다",
+      "def": "to travel with the engine off",
+      "ex": "After the burn, the craft will coast for five hours.",
+      "ex_ko": "분사 뒤 우주선은 다섯 시간 동안 엔진 없이 날아가요."
+    },
+    {
+      "en": "bi-elliptic transfer",
+      "pron": "baɪ ɪˈlɪptɪk ˈtrænsfɜːr",
+      "pos": "n.",
+      "ko": "쌍타원 전이",
+      "def": "a three-burn transfer that uses two ellipses",
+      "ex": "A bi-elliptic transfer can save fuel when the orbit ratio is very large.",
+      "ex_ko": "궤도 반지름 비가 아주 크면 쌍타원 전이가 연료를 아낄 수 있어요."
+    },
+    {
+      "en": "rendezvous",
+      "pron": "ˈrɑːndɪvuː",
+      "pos": "n. / v.",
+      "ko": "랑데부(만남)",
+      "def": "a planned meeting of two spacecraft in space",
+      "ex": "The capsule made a rendezvous with the station.",
+      "ex_ko": "캡슐은 정거장과 랑데부했어요."
+    }
+  ],
+  "reading": {
+    "title": "Two Burns to a Higher Orbit",
+    "en": "A Hohmann transfer is the classic way to move a spacecraft to a higher orbit. Engineers begin with a parking orbit, a low circular path where the vehicle can be checked before it leaves. A first impulsive burn raises the far side of the orbit, and the spacecraft then begins to coast along an ellipse for several hours. During this time the engine is off and no propellant is used.\n\nWhen the spacecraft reaches the top of the ellipse, it is moving more slowly than a satellite in a circular orbit at that height. A second burn is therefore needed to circularize the path. Without it, the vehicle would fall back toward the planet. The total time of flight to geostationary altitude is about five hours, which is short compared with the months that some interplanetary trips require.\n\nThe method is not perfect for every mission. If a crew must arrive quickly, mission planners accept a larger velocity change in return for a shorter trip. For satellites, however, saving fuel usually matters more than saving hours, because fuel decides how long the satellite can stay in service. This trade-off appears in almost every part of spaceflight.",
+    "ko": "호만 전이는 우주선을 더 높은 궤도로 옮기는 고전적인 방법이에요. 엔지니어들은 먼저 주차 궤도, 즉 우주선이 떠나기 전에 점검할 수 있는 낮은 원 궤도에서 시작해요. 첫 번째 순간 분사가 궤도의 반대편을 높이고, 우주선은 이후 몇 시간 동안 타원을 따라 정지 비행을 해요. 이 동안 엔진은 꺼져 있고 추진제도 쓰지 않아요.\n\n우주선이 타원의 꼭대기에 도착하면, 그 높이의 원 궤도 위성보다 느리게 움직이고 있어요. 그래서 경로를 원으로 만들려면 두 번째 분사가 필요해요. 이 분사가 없으면 우주선은 행성 쪽으로 다시 떨어져요. 정지궤도 고도까지 가는 전체 비행 시간은 약 다섯 시간으로, 일부 행성 간 여행이 몇 달 걸리는 것과 비교하면 짧아요.\n\n이 방법이 모든 임무에 완벽한 것은 아니에요. 승무원이 빨리 도착해야 한다면, 임무 설계자들은 더 짧은 여행을 얻는 대가로 더 큰 속도 변화를 받아들여요. 하지만 위성에게는 보통 몇 시간을 아끼는 것보다 연료를 아끼는 것이 더 중요해요. 연료가 위성이 얼마나 오래 쓰일 수 있는지를 정하기 때문이에요. 이런 맞바꿈은 우주 비행의 거의 모든 부분에 나타나요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "호만 전이에서 두 번째 분사가 반드시 필요한 이유는 무엇일까요?",
+      "choices": [
+        "전이 타원의 원지점 속력이 그 높이의 원 궤도 속도보다 느리기 때문",
+        "전이 타원의 원지점 속력이 원 궤도 속도보다 빠르기 때문",
+        "지구의 자전이 위성을 느리게 하기 때문",
+        "첫 번째 분사에서 연료가 모두 소모되기 때문"
+      ],
+      "answer": 0,
+      "explain": "원지점에서는 속력이 가장 느려서 원 궤도 속도에 못 미쳐요. 한 번 더 속도를 높여야 근지점이 올라가 원 궤도가 돼요."
+    },
+    {
+      "type": "ox",
+      "q": "호만 전이의 비행 시간은 전이 타원 주기의 절반이다.",
+      "answer": true,
+      "explain": "위성은 근지점에서 원지점까지, 타원의 반 바퀴만 날아가요. 그래서 $t=\\pi\\sqrt{a_t^3/\\mu}$예요."
+    },
+    {
+      "type": "num",
+      "q": "지구 중심에서 $r_1=7000$ km인 원 궤도를 $r_2=14000$ km인 원 궤도로 호만 전이할 때 전체 $\\Delta v$(km/s)는? ($\\mu=398{,}600\\ \\text{km}^3/\\text{s}^2$, 숫자만 입력)",
+      "answer": 2.15,
+      "tol": 0.02,
+      "unit": "km/s",
+      "explain": "$\\Delta v_1=1.167$, $\\Delta v_2=0.979$ km/s이므로 합계는 약 2.147 km/s예요."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage: \"A second burn is needed to circularize the path.\" What does \"circularize\" mean here?",
+      "choices": [
+        "To make the orbit a circle",
+        "To make the orbit longer",
+        "To turn the spacecraft around",
+        "To stop the spacecraft"
+      ],
+      "answer": 0,
+      "explain": "Circularize means to change an elliptical orbit into a circular one. 원지점에서 속도를 높여 궤도를 원으로 만드는 일이에요."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "고도 300 km 원 궤도(반지름 6678 km)에서 고도 900 km 원 궤도(반지름 7278 km)로 호만 전이할 때 전체 $\\Delta v$(km/s)는? ($\\mu=398{,}600\\ \\text{km}^3/\\text{s}^2$, 숫자만 입력)",
+      "answer": 0.325,
+      "tol": 0.02,
+      "unit": "km/s",
+      "explain": "$\\Delta v_1=0.1643$, $\\Delta v_2=0.1608$ km/s이고 합은 약 0.325 km/s예요."
+    },
+    {
+      "type": "mc",
+      "q": "낮은 궤도에서 높은 궤도로 가는 호만 전이에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "두 분사 모두 진행 방향으로 속도를 높여요",
+        "두 분사 모두 진행 반대 방향으로 속도를 줄여요",
+        "첫 분사는 속도를 높이고 둘째 분사는 줄여요",
+        "분사는 한 번이면 충분해요"
+      ],
+      "answer": 0,
+      "explain": "올라갈 때는 근지점에서 속도를 높여 타원을 만들고, 원지점에서 다시 높여 원으로 만들어요."
+    },
+    {
+      "type": "num",
+      "q": "지구 중심에서 6678 km인 원 궤도 위성을 달 거리(384,400 km)까지 가는 호만 전이로 보낸다면, 첫 번째 분사 $\\Delta v_1$(km/s)은? (지구 중력만 고려, $\\mu=398{,}600\\ \\text{km}^3/\\text{s}^2$, 숫자만 입력)",
+      "answer": 3.11,
+      "tol": 0.02,
+      "unit": "km/s",
+      "explain": "$v_p=\\sqrt{\\mu(2/r_1-1/a_t)}\\approx10.83$ km/s, $v_{c1}=7.726$ km/s이므로 $\\Delta v_1\\approx3.106$ km/s예요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Hohmann transfer orbit",
+      "url": "https://en.wikipedia.org/wiki/Hohmann_transfer_orbit",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Bi-elliptic transfer",
+      "url": "https://en.wikipedia.org/wiki/Bi-elliptic_transfer",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Orbital maneuver",
+      "url": "https://en.wikipedia.org/wiki/Orbital_maneuver",
+      "lang": "en"
+    }
+  ]
+}
