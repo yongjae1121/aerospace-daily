@@ -1,0 +1,183 @@
+{
+  "day": 49,
+  "title": "궤도면 변경",
+  "title_en": "Plane Changes",
+  "level": 3,
+  "minutes": 22,
+  "summary": "궤도의 기울기를 바꾸는 데 왜 연료가 많이 드는지 Δv = 2v sin(Δi/2)로 알아보고, 결합 기동과 발사장 위도로 아끼는 방법을 배워요.",
+  "objectives": [
+    "Δv = 2v sin(Δi/2)로 궤도면 변경에 필요한 Δv를 계산할 수 있다.",
+    "궤도면 변경이 속력이 큰 곳에서 더 비싼 이유를 설명할 수 있다.",
+    "결합 기동과 발사장 위도가 경사각에 미치는 영향을 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "plane change",
+      "pron": "pleɪn tʃeɪndʒ",
+      "pos": "n.",
+      "ko": "궤도면 변경",
+      "def": "a maneuver that turns the orbit into a different plane",
+      "ex": "A plane change at low altitude needs a large amount of propellant.",
+      "ex_ko": "낮은 고도에서의 궤도면 변경에는 많은 추진제가 필요해요."
+    },
+    {
+      "en": "line of nodes",
+      "pron": "laɪn əv noʊdz",
+      "pos": "n.",
+      "ko": "교점선",
+      "def": "the line where two orbital planes cross each other",
+      "ex": "The burn is best made when the satellite crosses the line of nodes.",
+      "ex_ko": "위성이 교점선을 지날 때 분사하는 것이 가장 좋아요."
+    },
+    {
+      "en": "combined maneuver",
+      "pron": "kəmˈbaɪnd məˈnuːvər",
+      "pos": "n.",
+      "ko": "결합 기동",
+      "def": "one burn that changes both speed and orbital plane",
+      "ex": "A combined maneuver saves fuel compared with two separate burns.",
+      "ex_ko": "결합 기동은 따로 두 번 분사하는 것보다 연료를 아껴요."
+    },
+    {
+      "en": "launch site",
+      "pron": "lɔːntʃ saɪt",
+      "pos": "n.",
+      "ko": "발사장",
+      "def": "a place where rockets are prepared and sent into space",
+      "ex": "The launch site was chosen for its safe ocean route to the east.",
+      "ex_ko": "그 발사장은 동쪽에 안전한 바다 경로가 있어서 선택되었어요."
+    },
+    {
+      "en": "latitude",
+      "pron": "ˈlætɪtuːd",
+      "pos": "n.",
+      "ko": "위도",
+      "def": "the angle of a place north or south of the equator",
+      "ex": "The latitude of the site limits the lowest inclination a rocket can reach.",
+      "ex_ko": "발사장의 위도가 로켓이 닿을 수 있는 가장 낮은 경사각을 제한해요."
+    },
+    {
+      "en": "equatorial orbit",
+      "pron": "ˌekwəˈtɔːriəl ˈɔːrbɪt",
+      "pos": "n.",
+      "ko": "적도 궤도",
+      "def": "an orbit whose plane is the same as the equator",
+      "ex": "A geostationary satellite stays in an equatorial orbit.",
+      "ex_ko": "정지궤도 위성은 적도 궤도에 머물러요."
+    },
+    {
+      "en": "polar orbit",
+      "pron": "ˈpoʊlər ˈɔːrbɪt",
+      "pos": "n.",
+      "ko": "극궤도",
+      "def": "an orbit that passes over or near both poles of the Earth",
+      "ex": "A polar orbit lets a satellite see the whole planet over time.",
+      "ex_ko": "극궤도는 위성이 시간이 지나면 지구 전체를 볼 수 있게 해요."
+    },
+    {
+      "en": "dogleg",
+      "pron": "ˈdɔːɡleɡ",
+      "pos": "n.",
+      "ko": "도그레그(상승 중 옆으로 꺾기)",
+      "def": "a sideways turn made by a rocket during ascent",
+      "ex": "The rocket flew a dogleg to avoid passing over land.",
+      "ex_ko": "로켓은 육지 위를 지나지 않으려고 도그레그 비행을 했어요."
+    }
+  ],
+  "reading": {
+    "title": "Why Turning an Orbit Is Expensive",
+    "en": "Changing the direction of a satellite's orbit is much harder than changing its size. A plane change rotates the orbit around the line of nodes, the line where the old and new planes cross. Because the spacecraft must turn its whole velocity vector, even a small angle can cost a surprising amount of fuel at low altitude, where the speed is high.\n\nEngineers therefore try to avoid this maneuver. The cheapest solution starts on the ground: the latitude of the launch site sets the smallest inclination a rocket can reach by flying due east. A site near the equator, such as Kourou in French Guiana, gets a free push from the spinning Earth and needs little correction. A site farther north must either accept a higher inclination or fly a dogleg, a sideways turn during ascent that wastes propellant.\n\nWhen a plane change cannot be avoided, it is best done where the speed is low, for example at the apogee of a transfer orbit. Even better, a combined maneuver merges the plane change with a burn that is already planned, so the engine does two jobs with one firing. This idea saves more than a kilometer per second on a typical trip to geostationary orbit.",
+    "ko": "위성 궤도의 방향을 바꾸는 일은 크기를 바꾸는 일보다 훨씬 어려워요. 궤도면 변경은 궤도를 교점선, 즉 옛 평면과 새 평면이 만나는 선을 축으로 돌려요. 우주선은 속도 벡터 전체를 돌려야 하기 때문에, 속력이 큰 낮은 고도에서는 작은 각도라도 놀랄 만큼 많은 연료가 들 수 있어요.\n\n그래서 엔지니어들은 이 기동을 피하려고 해요. 가장 싼 해법은 지상에서 시작돼요. 발사장의 위도가 로켓이 정동쪽으로 날아서 닿을 수 있는 가장 작은 경사각을 정해요. 프랑스령 기아나의 쿠루처럼 적도 가까운 발사장은 자전하는 지구에게서 공짜로 힘을 받고, 보정도 거의 필요 없어요. 더 북쪽에 있는 발사장은 더 큰 경사각을 받아들이거나, 상승 도중 옆으로 꺾는 도그레그를 해야 하는데, 이는 추진제를 낭비해요.\n\n궤도면 변경을 피할 수 없다면 속도가 느린 곳, 예를 들어 전이 궤도의 원지점에서 하는 것이 가장 좋아요. 더 좋은 방법은 결합 기동으로, 궤도면 변경을 이미 계획된 분사와 합쳐서 엔진 한 번 점화로 두 가지 일을 하는 거예요. 이 방법은 정지궤도로 가는 전형적인 임무에서 초속 1km 넘게 아껴 줘요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "궤도면 변경에 필요한 $\\Delta v$가 낮은 궤도에서 특히 큰 가장 중요한 까닭은?",
+      "choices": [
+        "$\\Delta v$가 궤도 속력에 비례하고 낮은 궤도는 속력이 크기 때문",
+        "낮은 궤도는 대기가 있어서",
+        "낮은 궤도는 중력이 약해서",
+        "낮은 궤도는 궤도 주기가 길어서"
+      ],
+      "answer": 0,
+      "explain": "$\\Delta v=2v\\sin(\\Delta i/2)$에서 $\\Delta v$는 속력 $v$에 비례해요. 낮은 궤도는 약 7.7 km/s로 빨라서 같은 각도를 돌리는 데 더 많이 들어요."
+    },
+    {
+      "type": "ox",
+      "q": "속력이 $v$인 원 궤도에서 궤도면을 60° 돌리는 데 필요한 $\\Delta v$는 $v$와 같다.",
+      "answer": true,
+      "explain": "$\\Delta v=2v\\sin30°=v$예요. 이등변삼각형의 세 변이 모두 $v$인 정삼각형이 되기 때문이에요."
+    },
+    {
+      "type": "num",
+      "q": "원 궤도 속력이 7.5 km/s인 위성의 경사각을 10° 바꾸는 데 필요한 $\\Delta v$(km/s)는? (숫자만 입력)",
+      "answer": 1.31,
+      "tol": 0.02,
+      "unit": "km/s",
+      "explain": "$\\Delta v=2\\times7.5\\times\\sin5°=1.307$ km/s예요."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage: \"A site near the equator gets a free push from the spinning Earth.\" Why is a launch site near the equator useful?",
+      "choices": [
+        "The rocket receives extra speed from Earth's rotation when launched east",
+        "The rocket can avoid all gravity",
+        "The rocket needs no fuel at all",
+        "The orbit becomes much longer"
+      ],
+      "answer": 0,
+      "explain": "Earth's surface moves fastest at the equator, about 0.465 km/s. A rocket launched east starts with that speed, so it needs less fuel. 적도에서 동쪽으로 쏘면 자전 속도를 공짜로 얻어요."
+    }
+  ],
+  "test": [
+    {
+      "type": "mc",
+      "q": "타원 궤도에서 같은 각도의 궤도면 변경을 가장 적은 $\\Delta v$로 하려면 어디에서 해야 할까요?",
+      "choices": [
+        "속력이 가장 느린 원지점",
+        "속력이 가장 빠른 근지점",
+        "타원의 중심",
+        "어디서 해도 같아요"
+      ],
+      "answer": 0,
+      "explain": "$\\Delta v=2v\\sin(\\Delta i/2)$이 속력에 비례하므로 속력이 가장 느린 원지점에서 하는 것이 가장 싸요."
+    },
+    {
+      "type": "num",
+      "q": "고도 400 km 원 궤도(반지름 6778 km)에서 경사각을 5° 바꾸는 데 필요한 $\\Delta v$(km/s)는? ($\\mu=398{,}600\\ \\text{km}^3/\\text{s}^2$, 숫자만 입력)",
+      "answer": 0.669,
+      "tol": 0.02,
+      "unit": "km/s",
+      "explain": "$v=\\sqrt{398600/6778}=7.669$ km/s이고, $\\Delta v=2\\times7.669\\times\\sin2.5°=0.669$ km/s예요."
+    },
+    {
+      "type": "mc",
+      "q": "정지궤도 위성을 발사할 때, 같은 조건이라면 평면 변경이 가장 적게 필요한 발사장은? (동쪽 발사 가정)",
+      "choices": [
+        "위도 약 5°인 프랑스령 기아나 쿠루",
+        "위도 28.5°인 케이프 커내버럴",
+        "위도 34.4°인 나로우주센터",
+        "위도 60° 근처의 고위도 발사장"
+      ],
+      "answer": 0,
+      "explain": "동쪽으로 쏘면 경사각이 발사장 위도와 같아져요. 정지궤도는 경사각 0°이므로 위도가 가장 낮은 곳이 평면 변경량이 가장 작아요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Orbital inclination change",
+      "url": "https://en.wikipedia.org/wiki/Orbital_inclination_change",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Orbital maneuver",
+      "url": "https://en.wikipedia.org/wiki/Orbital_maneuver",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Spaceport",
+      "url": "https://en.wikipedia.org/wiki/Spaceport",
+      "lang": "en"
+    }
+  ]
+}
