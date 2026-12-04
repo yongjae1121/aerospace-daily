@@ -1,0 +1,177 @@
+{
+  "day": 51,
+  "title": "행성 간 전이와 발사 창",
+  "title_en": "Interplanetary Transfers and Launch Windows",
+  "level": 4,
+  "minutes": 22,
+  "summary": "화성 탐사선은 왜 26개월마다 한꺼번에 발사될까요? 패치드 코닉 근사, 회합 주기, 포크찹 플롯으로 행성 간 비행을 설계하는 방법을 알아봐요.",
+  "objectives": [
+    "패치드 코닉 근사로 행성 간 비행을 세 토막으로 나눠 설명할 수 있다.",
+    "회합 주기 공식으로 발사 창 간격을 계산할 수 있다.",
+    "지구–화성 호만 전이의 비행 시간, 위상각, 출발 분사를 구할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "patched conic",
+      "pron": "pætʃt ˈkɒnɪk",
+      "pos": "n.",
+      "ko": "패치드 코닉",
+      "def": "a method that joins several simple two-body orbits to describe one long flight",
+      "ex": "The patched conic method splits the trip into three simple parts.",
+      "ex_ko": "패치드 코닉 방법은 비행을 세 개의 단순한 부분으로 나눠요."
+    },
+    {
+      "en": "sphere of influence",
+      "pron": "sfɪr əv ˈɪnfluəns",
+      "pos": "n.",
+      "ko": "영향권",
+      "def": "the region around a planet where its gravity controls a spacecraft's motion",
+      "ex": "The probe left Earth's sphere of influence after two days.",
+      "ex_ko": "탐사선은 이틀 뒤 지구의 영향권을 벗어났어요."
+    },
+    {
+      "en": "synodic period",
+      "pron": "sɪˈnɒdɪk ˈpɪriəd",
+      "pos": "n.",
+      "ko": "회합 주기",
+      "def": "the time it takes for two planets to return to the same positions relative to each other",
+      "ex": "The synodic period of Earth and Mars is about twenty-six months.",
+      "ex_ko": "지구와 화성의 회합 주기는 약 26개월이에요."
+    },
+    {
+      "en": "launch window",
+      "pron": "lɔːntʃ ˈwɪndoʊ",
+      "pos": "n.",
+      "ko": "발사 창",
+      "def": "a period of time when a spacecraft can be launched to reach its target",
+      "ex": "Engineers cannot wait if the launch window is closing.",
+      "ex_ko": "발사 창이 닫히고 있으면 엔지니어들은 기다릴 수 없어요."
+    },
+    {
+      "en": "opposition",
+      "pron": "ˌɒpəˈzɪʃən",
+      "pos": "n.",
+      "ko": "충",
+      "def": "the time when Earth lies between the Sun and an outer planet in a straight line",
+      "ex": "Mars is brightest in the sky near opposition.",
+      "ex_ko": "화성은 충 무렵에 하늘에서 가장 밝아요."
+    },
+    {
+      "en": "porkchop plot",
+      "pron": "ˈpɔːrktʃɒp plɒt",
+      "pos": "n.",
+      "ko": "포크찹 플롯",
+      "def": "a graph that shows the energy needed for different departure and arrival dates",
+      "ex": "The team chose a date from the porkchop plot.",
+      "ex_ko": "팀은 포크찹 플롯에서 날짜를 골랐어요."
+    },
+    {
+      "en": "alignment",
+      "pron": "əˈlaɪnmənt",
+      "pos": "n.",
+      "ko": "정렬, 배치",
+      "def": "the arrangement of objects in a straight line or in a useful position",
+      "ex": "A good alignment of the planets saves a great deal of fuel.",
+      "ex_ko": "행성들의 좋은 배치는 많은 연료를 아껴 줘요."
+    },
+    {
+      "en": "arrival",
+      "pron": "əˈraɪvəl",
+      "pos": "n.",
+      "ko": "도착",
+      "def": "the moment when a vehicle reaches its destination",
+      "ex": "The spacecraft slowed down before its arrival at Mars.",
+      "ex_ko": "우주선은 화성에 도착하기 전에 속도를 줄였어요."
+    }
+  ],
+  "reading": {
+    "title": "Waiting for the Planets",
+    "en": "A trip to Mars does not begin when the rocket is ready. It begins when the planets are ready. Earth and Mars travel around the Sun at different speeds, so the best alignment returns only once in about twenty-six months. This time is called the synodic period, and the short period of time when a launch is possible is known as the launch window.\n\nMission planners use a porkchop plot to choose a date. The graph shows how much energy each pair of departure and arrival dates requires. The best choice is near the center of the closed curves, where the spacecraft needs the least fuel. If a team misses the launch window, it must wait about two years for the next one.\n\nThe path itself is usually a long ellipse around the Sun. After a few months, the spacecraft reaches Mars, but the planet must be in the right place at the moment of arrival. For this reason, engineers aim for where Mars will be, not where it is today. A safe arrival also needs a large braking burn, because the spacecraft is still moving fast.",
+    "ko": "화성으로 가는 여행은 로켓이 준비되었을 때 시작되지 않아요. 행성들이 준비되었을 때 시작돼요. 지구와 화성은 서로 다른 속도로 태양 둘레를 돌기 때문에, 가장 좋은 배치는 약 26개월에 한 번만 돌아와요. 이 시간을 회합 주기라고 하고, 발사가 가능한 짧은 시간을 발사 창이라고 해요.\n\n임무 설계자들은 날짜를 고르려고 포크찹 플롯을 써요. 이 그래프는 출발 날짜와 도착 날짜의 각 조합에 에너지가 얼마나 필요한지 보여 줘요. 가장 좋은 선택은 닫힌 곡선의 중심 근처이고, 그곳에서는 우주선에 연료가 가장 적게 들어요. 팀이 발사 창을 놓치면 다음 발사 창까지 약 2년을 기다려야 해요.\n\n경로 자체는 보통 태양 둘레의 긴 타원이에요. 몇 달 뒤 우주선이 화성에 닿지만, 도착하는 순간에 화성이 알맞은 자리에 있어야 해요. 이 때문에 엔지니어들은 화성이 오늘 있는 곳이 아니라 앞으로 있을 곳을 겨냥해요. 안전하게 도착하려면 큰 감속 분사도 필요해요. 우주선이 여전히 빠르게 움직이고 있기 때문이에요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "지구에서 화성으로 가는 최적의 출발 기회가 약 26개월마다 오는 이유는?",
+      "choices": [
+        "두 행성의 배치가 되풀이되는 회합 주기가 약 780일이기 때문",
+        "화성의 자전 주기가 26개월이기 때문",
+        "지구의 영향권이 26개월마다 커지기 때문",
+        "태양 활동이 26개월마다 약해지기 때문"
+      ],
+      "answer": 0,
+      "explain": "$1/T_{syn}=1/365.25-1/687$에서 $T_{syn}\\approx780$일(약 26개월)이에요. 이 간격마다 지구와 화성이 같은 배치로 돌아와 최적의 발사 창이 열려요."
+    },
+    {
+      "type": "ox",
+      "q": "지구에서 화성으로 호만 전이를 하려면 출발할 때 화성이 지구보다 뒤쪽에 있어야 한다.",
+      "answer": false,
+      "explain": "우주선이 약 259일 날아가는 동안 화성도 약 135.6° 움직여요. 반 바퀴(180°)에서 이 각도를 뺀 약 44°만큼 화성이 지구보다 앞서 있어야 해요."
+    },
+    {
+      "type": "num",
+      "q": "금성의 공전 주기는 224.7일이고 지구는 365.25일이에요. 지구와 금성의 회합 주기는 약 며칠일까요? (숫자만 입력)",
+      "answer": 584,
+      "tol": 0.02,
+      "unit": "일",
+      "explain": "$1/T_{syn}=1/224.7-1/365.25\\approx1.712\\times10^{-3}$이므로 $T_{syn}\\approx583.9$일, 곧 약 584일이에요."
+    },
+    {
+      "type": "mc",
+      "q": "According to the passage, why do engineers aim for where Mars will be, not where it is today?",
+      "choices": [
+        "Mars keeps moving during the months of the flight.",
+        "Mars is always too bright to see.",
+        "The Sun blocks the path to Mars today.",
+        "Rockets cannot fly toward a planet directly."
+      ],
+      "answer": 0,
+      "explain": "지문에 따르면 우주선이 도착하는 순간에 화성이 알맞은 자리에 있어야 해요. 비행하는 몇 달 동안 화성도 계속 움직이기 때문에 도착 시점의 위치를 겨냥해요."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "목성의 공전 주기는 4332.6일이고 지구는 365.25일이에요. 지구와 목성의 회합 주기는 약 며칠일까요? (숫자만 입력)",
+      "answer": 399,
+      "tol": 0.02,
+      "unit": "일",
+      "explain": "$1/T_{syn}=1/365.25-1/4332.6\\approx2.507\\times10^{-3}$이므로 $T_{syn}\\approx398.9$일이에요. 목성은 매우 느려서 회합 주기가 1년보다 약간 길어요."
+    },
+    {
+      "type": "mc",
+      "q": "패치드 코닉 근사에서 우주선이 지구 영향권을 막 벗어난 뒤 순항하는 구간은 어떤 중력만 고려해 풀까요?",
+      "choices": [
+        "태양 중력만 고려한다",
+        "지구 중력만 고려한다",
+        "화성 중력만 고려한다",
+        "달 중력만 고려한다"
+      ],
+      "answer": 0,
+      "explain": "지구 영향권을 벗어나면 태양 중력이 지배하므로, 우주선은 태양을 초점으로 하는 타원 궤도를 따라가요. 도착 구간에서만 화성 중력으로 바뀌어요."
+    },
+    {
+      "type": "ox",
+      "q": "화성 발사 창을 놓치면, 같은 방식의 호만 전이로 다시 출발할 수 있는 기회는 약 2년 뒤에 온다.",
+      "answer": true,
+      "explain": "최적의 배치가 되돌아오는 간격이 회합 주기인 약 780일(약 26개월)이기 때문이에요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Synodic period",
+      "url": "https://en.wikipedia.org/wiki/Synodic_period",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Hohmann transfer orbit",
+      "url": "https://en.wikipedia.org/wiki/Hohmann_transfer_orbit",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Launch window",
+      "url": "https://en.wikipedia.org/wiki/Launch_window",
+      "lang": "en"
+    }
+  ]
+}
