@@ -1,0 +1,179 @@
+{
+  "day": 52,
+  "title": "중력 도움",
+  "title_en": "Gravity Assists",
+  "level": 4,
+  "minutes": 22,
+  "summary": "엔진을 켜지 않고도 행성의 중력으로 속도를 얻는 중력 도움의 원리를 좌표계 변환으로 이해하고, 보이저의 그랜드 투어와 오베르트 효과까지 알아봐요.",
+  "objectives": [
+    "행성 기준과 태양 기준의 두 좌표계로 중력 도움을 설명할 수 있다.",
+    "근점 반경과 $v_\\infty$로 꺾임각과 속도 변화를 계산할 수 있다.",
+    "오베르트 효과와 감속용 플라이바이의 원리를 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "gravity assist",
+      "pron": "ˈɡrævɪti əˈsɪst",
+      "pos": "n.",
+      "ko": "중력 도움",
+      "def": "a maneuver that uses a planet's gravity to change a spacecraft's speed and direction",
+      "ex": "A gravity assist saved the probe years of travel.",
+      "ex_ko": "중력 도움 덕에 탐사선은 수년의 비행 시간을 아꼈어요."
+    },
+    {
+      "en": "flyby",
+      "pron": "ˈflaɪbaɪ",
+      "pos": "n.",
+      "ko": "플라이바이, 근접 통과",
+      "def": "a close pass of a spacecraft by a planet or moon without entering orbit",
+      "ex": "The flyby of Jupiter lasted only a few hours.",
+      "ex_ko": "목성 플라이바이는 단 몇 시간 동안 이어졌어요."
+    },
+    {
+      "en": "slingshot",
+      "pron": "ˈslɪŋʃɒt",
+      "pos": "n. / v.",
+      "ko": "새총(효과); 새총처럼 날리다",
+      "def": "to gain speed by passing close to a moving planet",
+      "ex": "The probe used Venus to slingshot toward Mercury.",
+      "ex_ko": "탐사선은 금성을 이용해 수성 쪽으로 새총처럼 날아갔어요."
+    },
+    {
+      "en": "grand tour",
+      "pron": "ɡrænd tʊr",
+      "pos": "n.",
+      "ko": "그랜드 투어",
+      "def": "a mission that visits several planets one after another",
+      "ex": "The grand tour was possible because the outer planets lined up.",
+      "ex_ko": "바깥 행성들이 줄지어 섰기 때문에 그랜드 투어가 가능했어요."
+    },
+    {
+      "en": "turning angle",
+      "pron": "ˈtɜːrnɪŋ ˈæŋɡəl",
+      "pos": "n.",
+      "ko": "꺾임각",
+      "def": "the angle by which a flyby bends the path of a spacecraft",
+      "ex": "A closer pass gives a larger turning angle.",
+      "ex_ko": "더 가까이 지나가면 꺾임각이 더 커요."
+    },
+    {
+      "en": "elastic collision",
+      "pron": "ɪˈlæstɪk kəˈlɪʒən",
+      "pos": "n.",
+      "ko": "탄성 충돌",
+      "def": "a collision in which the total kinetic energy does not change",
+      "ex": "A flyby behaves like an elastic collision in the planet's frame.",
+      "ex_ko": "플라이바이는 행성 기준에서 탄성 충돌처럼 움직여요."
+    },
+    {
+      "en": "Oberth effect",
+      "pron": "ˈoʊbɜːrt ɪˈfekt",
+      "pos": "n.",
+      "ko": "오베르트 효과",
+      "def": "the gain in energy when a burn is made at high speed deep in a gravity well",
+      "ex": "The Oberth effect makes a burn at periapsis more efficient.",
+      "ex_ko": "오베르트 효과 때문에 근점에서의 분사가 더 효율적이에요."
+    },
+    {
+      "en": "close approach",
+      "pron": "kloʊs əˈproʊtʃ",
+      "pos": "n.",
+      "ko": "최근접(통과)",
+      "def": "the moment when two objects are nearest to each other",
+      "ex": "At closest approach, the probe was only a few thousand kilometers above the clouds.",
+      "ex_ko": "최근접 때 탐사선은 구름 위 몇천 km에 있었어요."
+    }
+  ],
+  "reading": {
+    "title": "Borrowing Speed from a Planet",
+    "en": "A spacecraft can gain speed without burning any fuel. The method is called a gravity assist, and it works because planets are moving. During a flyby, a probe falls toward a planet and then leaves again. Seen from the planet, the speed far away stays the same, so the encounter looks like an elastic collision. Only the direction changes, and the turning angle depends on how close the probe passes.\n\nSeen from the Sun, however, the story is different. The planet moves around the Sun at high speed, and that motion is added to the probe's velocity. If the probe leaves in the direction of the planet's motion, it carries away a little of the planet's energy. The planet slows down by an amount too small to measure.\n\nThis trick made the grand tour of the outer planets possible. By using a slingshot at each world, Voyager 2 reached Neptune in twelve years. Engineers can also use the Oberth effect by firing the engine at the closest approach, when the vehicle moves fastest. Mission planners must wait for the right alignment, so a gravity assist trades time for fuel.",
+    "ko": "우주선은 연료를 전혀 태우지 않고도 속도를 얻을 수 있어요. 이 방법을 중력 도움이라고 부르며, 행성이 움직이고 있기 때문에 가능해요. 플라이바이를 하는 동안 탐사선은 행성 쪽으로 떨어졌다가 다시 멀어져요. 행성에서 보면 멀리 있을 때의 속력은 그대로여서, 이 만남은 탄성 충돌처럼 보여요. 방향만 바뀌고, 꺾임각은 탐사선이 얼마나 가까이 지나가는지에 따라 달라져요.\n\n하지만 태양에서 보면 이야기가 달라요. 행성은 태양 둘레를 빠른 속도로 움직이고, 그 움직임이 탐사선의 속도에 더해져요. 탐사선이 행성이 움직이는 방향으로 떠나면 행성의 에너지를 조금 가져가요. 행성은 측정할 수 없을 만큼 작은 양만큼 느려져요.\n\n이 요령 덕분에 바깥 행성들을 도는 그랜드 투어가 가능했어요. 보이저 2호는 각 행성에서 새총 효과를 이용해 12년 만에 해왕성에 도달했어요. 엔지니어는 기체가 가장 빠른 최근접 때 엔진을 켜서 오베르트 효과를 쓸 수도 있어요. 임무 설계자는 알맞은 배치를 기다려야 하므로, 중력 도움은 연료를 아끼는 대신 시간을 쓰는 방법이에요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "행성 기준에서 본 플라이바이에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "우주선의 속력이 커지고 방향은 그대로다",
+        "$v_\\infty$의 크기는 같고 방향만 $\\delta$만큼 돈다",
+        "우주선이 행성에 에너지를 모두 준다",
+        "우주선이 행성에 충돌한다"
+      ],
+      "answer": 1,
+      "explain": "중력은 보존력이라서 멀리서의 속력은 들어올 때와 나갈 때 같고, 방향만 꺾임각 $\\delta$만큼 바뀌어요. 태양 기준에서 속력이 달라지는 것은 행성의 속도가 더해지기 때문이에요."
+    },
+    {
+      "type": "ox",
+      "q": "오베르트 효과에 따르면, 같은 $\\Delta v$라도 속도가 빠른 근점에서 분사하면 더 큰 에너지를 얻는다.",
+      "answer": true,
+      "explain": "$\\Delta E=v\\Delta v+\\Delta v^2/2$이므로 $v$가 클수록 같은 $\\Delta v$로 얻는 에너지가 커요."
+    },
+    {
+      "type": "num",
+      "q": "토성 중심에서 100,000 km 떨어진 근점을 지나는 우주선의 $v_\\infty$는 6 km/s예요. 태양 기준 속도 변화의 크기 $2v_\\infty\\sin(\\delta/2)$는 몇 km/s일까요? ($\\mu_S=3.793\\times10^7\\ \\text{km}^3/\\text{s}^2$)",
+      "answer": 10.96,
+      "tol": 0.02,
+      "unit": "km/s",
+      "explain": "$e=1+\\dfrac{100000\\times36}{3.793\\times10^7}=1.0949$이고 $\\sin(\\delta/2)=1/e$이므로 $|\\Delta v|=2v_\\infty/e=12/1.0949\\approx10.96$ km/s예요 ($\\delta\\approx131.9^\\circ$)."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage and choose the best answer.\n\n\"Seen from the Sun, the planet moves at high speed, and that motion is added to the probe's velocity. If the probe leaves in the direction of the planet's motion, it carries away a little of the planet's energy.\"\n\nWhat happens to the planet?",
+      "choices": [
+        "It stops completely.",
+        "It speeds up greatly.",
+        "It slows down by a tiny amount.",
+        "It changes into a moon."
+      ],
+      "answer": 2,
+      "explain": "The passage says the probe takes a little of the planet's energy, and the planet slows down by an amount too small to measure. So the answer is 'It slows down by a tiny amount.'"
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "목성 근처에서 $v_\\infty=8$ km/s인 우주선의 꺾임각을 $90^\\circ$로 하려면 목성 중심에서 근점 반경 $r_p$를 몇 km로 잡아야 할까요? ($\\mu_J=1.267\\times10^8\\ \\text{km}^3/\\text{s}^2$, 숫자만 입력)",
+      "answer": 820013,
+      "tol": 0.02,
+      "unit": "km",
+      "explain": "$\\delta=90^\\circ$이면 $\\sin45^\\circ=1/e$에서 $e=\\sqrt2=1.4142$예요. $r_p=\\dfrac{(e-1)\\mu}{v_\\infty^2}=\\dfrac{0.4142\\times1.267\\times10^8}{64}\\approx8.2\\times10^5$ km로, 목성 반지름(71,492 km)의 약 11.5배예요."
+    },
+    {
+      "type": "mc",
+      "q": "우주선이 행성 중력으로 **감속**하려면 어떻게 지나가야 할까?",
+      "choices": [
+        "행성의 공전 방향으로 휘어지도록 뒤쪽을 지난다",
+        "행성 공전 방향의 반대로 휘어지도록 앞쪽을 지난다",
+        "행성 중심을 정면으로 통과한다",
+        "행성에서 아주 멀리 떨어져 지난다"
+      ],
+      "answer": 1,
+      "explain": "나갈 때의 $\\vec v_\\infty$가 행성 속도 $\\vec U$의 반대쪽을 향하도록 앞쪽으로 지나가면 태양 기준 속력이 줄어요. 뒤쪽으로 지나가면 가속이에요."
+    },
+    {
+      "type": "num",
+      "q": "목성이 태양 기준 13.06 km/s로 우주선을 정면으로 마주 보고 달린다고 해요. 우주선이 태양 기준 5 km/s로 다가가 이상적인 U턴 플라이바이를 하면 나갈 때의 태양 기준 속력은 몇 km/s일까요?",
+      "answer": 31.12,
+      "tol": 0.02,
+      "unit": "km/s",
+      "explain": "행성 기준 접근 속도는 $5+13.06=18.06$ km/s이고, U턴 뒤 태양 기준 속력은 $v+2U=5+2\\times13.06=31.12$ km/s예요."
+    }
+  ],
+  "further": [
+    {
+      "title": "NASA — Gravity Assist (Basics of Space Flight)",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter4-1/",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Gravity assist",
+      "url": "https://en.wikipedia.org/wiki/Gravity_assist",
+      "lang": "en"
+    },
+    {
+      "title": "NASA — Voyager Mission",
+      "url": "https://science.nasa.gov/mission/voyager/",
+      "lang": "en"
+    }
+  ]
+}
