@@ -1,0 +1,183 @@
+{
+ "day": 53,
+ "title": "라그랑주 점",
+ "title_en": "Lagrange Points",
+ "level": 4,
+ "minutes": 20,
+ "summary": "태양과 지구의 중력과 원심력이 균형을 이루는 다섯 점, L1~L5. JWST가 L2의 헤일로 궤도에 있는 이유와 안정성의 비밀을 알아봐요.",
+ "objectives": [
+  "제한 삼체 문제와 회전 좌표계의 아이디어를 설명할 수 있다.",
+  "L1~L5의 위치와 안정성 차이를 설명할 수 있다.",
+  "$r\\approx R(m/3M)^{1/3}$로 L1, L2의 거리를 어림할 수 있다."
+ ],
+ "vocab": [
+  {
+   "en": "Lagrange point",
+   "pron": "ləˈɡrɑːndʒ pɔɪnt",
+   "pos": "n.",
+   "ko": "라그랑주 점",
+   "def": "a place near two large bodies where a small object can stay in a fixed position relative to them",
+   "ex": "The telescope sits near a Lagrange point beyond the Earth.",
+   "ex_ko": "그 망원경은 지구 바깥쪽의 라그랑주 점 근처에 있어요."
+  },
+  {
+   "en": "three-body problem",
+   "pron": "θriː ˈbɒdi ˈprɒbləm",
+   "pos": "n.",
+   "ko": "삼체 문제",
+   "def": "the problem of predicting the motion of three objects that pull on each other with gravity",
+   "ex": "The general three-body problem has no simple formula.",
+   "ex_ko": "일반적인 삼체 문제에는 간단한 공식이 없어요."
+  },
+  {
+   "en": "rotating frame",
+   "pron": "ˈroʊteɪtɪŋ freɪm",
+   "pos": "n.",
+   "ko": "회전 좌표계",
+   "def": "a point of view that turns together with a system, so that the system looks still",
+   "ex": "In a rotating frame, the Sun and the Earth stay in place.",
+   "ex_ko": "회전 좌표계에서는 태양과 지구가 제자리에 있어요."
+  },
+  {
+   "en": "centrifugal force",
+   "pron": "sɛnˈtrɪfjʊɡəl fɔːrs",
+   "pos": "n.",
+   "ko": "원심력",
+   "def": "an apparent outward force felt by an object in a rotating frame",
+   "ex": "Centrifugal force balances gravity at the Lagrange point.",
+   "ex_ko": "라그랑주 점에서는 원심력이 중력과 균형을 이뤄요."
+  },
+  {
+   "en": "saddle point",
+   "pron": "ˈsædl pɔɪnt",
+   "pos": "n.",
+   "ko": "안장점",
+   "def": "a point that is stable in one direction but unstable in another",
+   "ex": "A small error grows near a saddle point.",
+   "ex_ko": "안장점 근처에서는 작은 오차가 커져요."
+  },
+  {
+   "en": "halo orbit",
+   "pron": "ˈheɪloʊ ˈɔːrbɪt",
+   "pos": "n.",
+   "ko": "헤일로 궤도",
+   "def": "a three-dimensional orbit that circles a Lagrange point",
+   "ex": "The telescope follows a halo orbit around the point.",
+   "ex_ko": "그 망원경은 그 점 둘레의 헤일로 궤도를 따라 돌아요."
+  },
+  {
+   "en": "station-keeping",
+   "pron": "ˈsteɪʃn ˈkiːpɪŋ",
+   "pos": "n.",
+   "ko": "위치 유지",
+   "def": "small engine burns that keep a spacecraft on its planned orbit",
+   "ex": "Station-keeping uses only a little fuel each month.",
+   "ex_ko": "위치 유지에는 매달 연료가 조금만 들어요."
+  },
+  {
+   "en": "Trojan asteroid",
+   "pron": "ˈtroʊdʒən ˈæstərɔɪd",
+   "pos": "n.",
+   "ko": "트로이 소행성",
+   "def": "a small rocky body that shares a planet's orbit near a stable Lagrange point",
+   "ex": "Thousands of Trojan asteroids travel ahead of and behind Jupiter.",
+   "ex_ko": "수천 개의 트로이 소행성이 목성의 앞과 뒤에서 움직여요."
+  }
+ ],
+ "reading": {
+  "title": "A Parking Place Beyond the Moon",
+  "en": "For many years, the three-body problem was a famous puzzle. Two bodies, such as the Sun and the Earth, are easy to describe, but adding a third body ruins every simple formula. In the eighteenth century, Lagrange found that a special case still has neat answers. If a very light object moves near two heavy ones, there are five places where it can stay fixed in a rotating frame.\n\nEach of these places is called a Lagrange point. At three of them, the balance is like a saddle point: a tiny push makes the object drift away. A spacecraft there needs station-keeping, which means short engine burns every few weeks. The other two points lie sixty degrees ahead of and behind the planet. They can be stable, and in Jupiter's orbit they hold thousands of Trojan asteroids.\n\nThe James Webb Space Telescope uses this idea. It follows a halo orbit around a point about 1.5 million kilometers behind the Earth. From there, a single sunshield can block the light of the Sun, the Earth, and the Moon at the same time. The telescope stays cold, and it never has to fly far from home.",
+  "ko": "오랫동안 삼체 문제는 유명한 수수께끼였어요. 태양과 지구 같은 두 천체는 설명하기 쉽지만, 세 번째 천체가 더해지면 모든 간단한 공식이 무너져요. 18세기에 라그랑주는 특별한 경우에는 여전히 깔끔한 답이 있다는 것을 발견했어요. 아주 가벼운 물체가 무거운 두 천체 근처에서 움직일 때, 회전 좌표계에서 그 물체가 고정되어 머물 수 있는 자리가 다섯 군데 있어요.\n\n이 자리 하나하나를 라그랑주 점이라고 해요. 그중 세 곳은 균형이 안장점 같아서, 살짝만 밀어도 물체가 멀어져요. 그곳의 우주선에는 위치 유지가 필요한데, 몇 주마다 짧게 엔진을 분사한다는 뜻이에요. 나머지 두 점은 행성보다 60도 앞과 뒤에 있어요. 이 점들은 안정할 수 있어서, 목성 궤도에서는 수천 개의 트로이 소행성을 붙잡고 있어요.\n\n제임스 웹 우주 망원경이 이 아이디어를 써요. 이 망원경은 지구 뒤쪽 약 150만 km에 있는 점 둘레의 헤일로 궤도를 따라 움직여요. 거기서는 차양막 하나로 태양, 지구, 달의 빛을 한꺼번에 막을 수 있어요. 망원경은 차갑게 유지되고, 집에서 멀리 날아가야 할 필요도 없어요."
+ },
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "태양–지구 계에서 L4와 L5의 위치를 가장 잘 설명한 것은?",
+   "choices": [
+    "태양과 지구 사이 직선 위",
+    "지구 궤도 위에서 지구보다 60° 앞과 60° 뒤",
+    "지구 바깥쪽 직선 위",
+    "태양 반대편 지구 궤도 위"
+   ],
+   "answer": 1,
+   "explain": "L4와 L5는 태양–지구–점이 정삼각형을 이루는 자리예요. 그래서 지구 궤도 위에서 지구보다 60° 앞(L4), 60° 뒤(L5)에 있어요. 직선 위에 있는 것은 L1, L2, L3이에요."
+  },
+  {
+   "type": "ox",
+   "q": "L1, L2, L3은 안장점처럼 불안정해서, 그곳에 있는 우주선은 위치 유지(station-keeping)가 필요하다.",
+   "answer": true,
+   "explain": "세 점 모두 불안정해요. 우주선이 조금만 벗어나면 오차가 지수적으로 커지므로 JWST처럼 주기적으로 작은 분사를 해서 궤도를 유지해요."
+  },
+  {
+   "type": "num",
+   "q": "태양–목성 거리는 $7.78\\times10^{8}$ km, 질량비는 $m/M=9.54\\times10^{-4}$예요. $r\\approx R(m/3M)^{1/3}$로 목성에서 L1까지의 거리를 구하세요. (단위: 백만 km, 숫자만 입력)",
+   "answer": 53.1,
+   "tol": 0.03,
+   "unit": "백만 km",
+   "explain": "$(9.54\\times10^{-4}/3)^{1/3}=(3.18\\times10^{-4})^{1/3}\\approx0.0683$이고, $r\\approx7.78\\times10^{8}\\times0.0683\\approx5.31\\times10^{7}$ km, 즉 약 53.1백만 km예요."
+  },
+  {
+   "type": "mc",
+   "q": "Read the passage and choose the best answer.\n\n\"The James Webb Space Telescope follows a halo orbit around a point about 1.5 million kilometers behind the Earth. From there, a single sunshield can block the light of the Sun, the Earth, and the Moon at the same time.\"\n\nWhy is this location useful for the telescope?",
+   "choices": [
+    "The three bright bodies are in the same direction, so one shield can block them.",
+    "The Moon is far away, so it cannot reflect light.",
+    "The Sun is too weak to heat the telescope there.",
+    "The telescope is much closer to the Moon than to the Earth."
+   ],
+   "answer": 0,
+   "explain": "The passage says one sunshield can block the Sun, the Earth, and the Moon at the same time. This is possible because all three lie in roughly the same direction, as seen from the telescope."
+  }
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "제한 삼체 문제의 가정으로 옳은 것은?",
+   "choices": [
+    "세 천체의 질량이 모두 같다",
+    "세 번째 물체의 질량이 매우 작아서 큰 두 천체의 운동에 영향을 주지 않는다",
+    "큰 두 천체는 서로 멈춰 있다",
+    "세 번째 물체는 중력을 받지 않는다"
+   ],
+   "answer": 1,
+   "explain": "제한 삼체 문제에서는 큰 두 천체가 서로의 둘레를 원 궤도로 돌고, 질량이 아주 작은 세 번째 물체는 그 운동을 바꾸지 못한다고 가정해요."
+  },
+  {
+   "type": "mc",
+   "q": "L4와 L5가 안정하려면 큰 천체의 질량이 작은 천체 질량의 몇 배 이상이어야 할까요? (대략)",
+   "choices": [
+    "약 2배",
+    "약 5배",
+    "약 25배",
+    "약 1000배"
+   ],
+   "answer": 2,
+   "explain": "라우스의 조건에 따르면 질량비가 약 25(정확히는 약 24.96)보다 커야 해요. 태양–지구(약 33만 배), 지구–달(약 81배) 모두 만족해요."
+  },
+  {
+   "type": "num",
+   "q": "JWST는 지구에서 약 $1.5\\times10^{6}$ km 떨어져 있어요. 전파 속도 $3.0\\times10^{5}$ km/s로 지구에서 보낸 신호가 JWST에 도착하는 시간을 구하세요. (단위: 초)",
+   "answer": 5.0,
+   "tol": 0.02,
+   "unit": "s",
+   "explain": "$t=d/c=1.5\\times10^{6}/3.0\\times10^{5}=5.0$ s예요."
+  }
+ ],
+ "further": [
+  {
+   "title": "NASA — James Webb Space Telescope",
+   "url": "https://science.nasa.gov/mission/webb/",
+   "lang": "en"
+  },
+  {
+   "title": "Wikipedia — Lagrange point",
+   "url": "https://en.wikipedia.org/wiki/Lagrange_point",
+   "lang": "en"
+  },
+  {
+   "title": "Wikipedia — James Webb Space Telescope",
+   "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+   "lang": "en"
+  }
+ ]
+}
