@@ -1,0 +1,183 @@
+{
+  "day": 54,
+  "title": "궤도 섭동과 우주 쓰레기",
+  "title_en": "Perturbations and Space Debris",
+  "level": 4,
+  "minutes": 20,
+  "summary": "지구의 불룩한 모양(J2)과 희박한 대기가 궤도를 어떻게 바꾸는지, 그리고 우주 쓰레기가 왜 위험한지 배워요.",
+  "objectives": [
+    "J2 섭동이 궤도면을 회전시키는 원리와 태양동기궤도와의 관계를 설명할 수 있다.",
+    "대기 항력이 궤도를 낮추면서 속도를 높이는 이유를 에너지로 설명할 수 있다.",
+    "우주 쓰레기의 충돌 위험과 케슬러 증후군, 대책을 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "perturbation",
+      "pron": "ˌpɜːrtərˈbeɪʃn",
+      "pos": "n.",
+      "ko": "섭동",
+      "def": "a small force that slightly changes the motion of an object from its ideal path",
+      "ex": "Atmospheric drag is a perturbation that slowly lowers a satellite's orbit.",
+      "ex_ko": "대기 항력은 위성의 궤도를 서서히 낮추는 섭동이에요."
+    },
+    {
+      "en": "oblate",
+      "pron": "ˈɑːbleɪt",
+      "pos": "adj.",
+      "ko": "편평한(극 쪽이 눌린)",
+      "def": "flattened at the poles and bulging at the equator",
+      "ex": "The Earth is slightly oblate because it spins.",
+      "ex_ko": "지구는 자전하기 때문에 약간 편평해요."
+    },
+    {
+      "en": "nodal regression",
+      "pron": "ˈnoʊdl rɪˈɡreʃn",
+      "pos": "n.",
+      "ko": "교점 후퇴",
+      "def": "the slow westward drift of an orbit's ascending node caused by the bulge of the Earth",
+      "ex": "Nodal regression turns the orbital plane of the station by about five degrees per day.",
+      "ex_ko": "교점 후퇴 때문에 정거장의 궤도면은 하루에 약 5도씩 돌아요."
+    },
+    {
+      "en": "orbital decay",
+      "pron": "ˈɔːrbɪtl dɪˈkeɪ",
+      "pos": "n.",
+      "ko": "궤도 감쇠",
+      "def": "the gradual loss of altitude of an orbiting object, usually because of drag",
+      "ex": "Orbital decay is faster when the Sun is active.",
+      "ex_ko": "태양이 활발하면 궤도 감쇠가 더 빨라요."
+    },
+    {
+      "en": "space debris",
+      "pron": "speɪs dəˈbriː",
+      "pos": "n.",
+      "ko": "우주 쓰레기",
+      "def": "human-made objects in orbit that no longer serve any useful purpose",
+      "ex": "Even a tiny piece of space debris can damage a satellite.",
+      "ex_ko": "아주 작은 우주 쓰레기 조각도 위성을 손상시킬 수 있어요."
+    },
+    {
+      "en": "Kessler syndrome",
+      "pron": "ˈkeslər ˈsɪndroʊm",
+      "pos": "n.",
+      "ko": "케슬러 증후군",
+      "def": "a chain reaction in which collisions create debris that causes more collisions",
+      "ex": "Scientists worry that Kessler syndrome could make some orbits unusable.",
+      "ex_ko": "과학자들은 케슬러 증후군 때문에 일부 궤도를 쓸 수 없게 될까 봐 걱정해요."
+    },
+    {
+      "en": "deorbit",
+      "pron": "diːˈɔːrbɪt",
+      "pos": "v.",
+      "ko": "궤도를 이탈시키다",
+      "def": "to make a spacecraft leave its orbit, usually to burn up in the atmosphere",
+      "ex": "The operator will deorbit the satellite at the end of its mission.",
+      "ex_ko": "운영자는 임무가 끝나면 그 위성을 궤도에서 내릴 거예요."
+    },
+    {
+      "en": "graveyard orbit",
+      "pron": "ˈɡreɪvjɑːrd ˈɔːrbɪt",
+      "pos": "n.",
+      "ko": "폐기 궤도",
+      "def": "an orbit above geostationary altitude where old satellites are placed to clear useful space",
+      "ex": "The old satellite was moved to a graveyard orbit.",
+      "ex_ko": "그 낡은 위성은 폐기 궤도로 옮겨졌어요."
+    }
+  ],
+  "reading": {
+    "title": "Keeping Orbits Clean",
+    "en": "No orbit is perfectly simple. Engineers call every small force that disturbs a satellite a perturbation. The Earth is slightly oblate, and its equatorial bulge slowly turns the orbital plane. In the lowest orbits, thin air also causes orbital decay, so a satellite must fire its engine now and then to stay up.\n\nThe larger problem is space debris. Old rocket stages, dead satellites, and tiny fragments travel at speeds near seven kilometers per second. When two objects collide, each one creates hundreds of new pieces. Experts fear the Kessler syndrome, a chain reaction in which every collision makes the next one more likely, even if no one launches anything new.\n\nFor this reason, designers now plan the end of a mission before the launch. A satellite in low orbit should deorbit within a few years. A satellite in geostationary orbit is lifted to a graveyard orbit, where it will not block useful positions. Clean orbits are not a luxury; they are the foundation of future space activity.",
+    "ko": "어떤 궤도도 완벽하게 단순하지는 않아요. 엔지니어들은 위성을 흔드는 모든 작은 힘을 섭동이라고 불러요. 지구는 약간 편평해서 적도의 불룩한 부분이 궤도면을 천천히 돌려요. 가장 낮은 궤도에서는 희박한 공기도 궤도 감쇠를 일으키기 때문에, 위성은 때때로 엔진을 켜서 고도를 유지해야 해요.\n\n더 큰 문제는 우주 쓰레기예요. 낡은 로켓 단, 죽은 위성, 작은 파편은 초속 7 km에 가까운 속도로 날아요. 두 물체가 충돌하면 각각이 수백 개의 새 조각을 만들어요. 전문가들은 케슬러 증후군, 즉 아무도 새로 발사하지 않아도 충돌 하나하나가 다음 충돌을 더 일어나기 쉽게 만드는 연쇄 반응을 걱정해요.\n\n이 때문에 설계자들은 이제 발사 전에 임무의 끝을 계획해요. 낮은 궤도의 위성은 몇 년 안에 궤도를 이탈해야 해요. 정지궤도의 위성은 쓸모 있는 자리를 막지 않도록 폐기 궤도로 올려요. 깨끗한 궤도는 사치가 아니라 미래 우주 활동의 토대예요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "J2 섭동의 원인으로 가장 알맞은 것은?",
+      "choices": [
+        "지구의 적도 쪽이 불룩한 편평한 모양",
+        "달의 인력",
+        "지구 자기장",
+        "태양풍의 압력"
+      ],
+      "answer": 0,
+      "explain": "J2는 지구가 자전 때문에 적도 쪽으로 불룩하다는 사실을 나타내는 계수예요. 이 불룩한 띠의 추가 인력이 궤도면을 천천히 회전시켜요."
+    },
+    {
+      "type": "ox",
+      "q": "대기 항력을 받는 원 궤도 위성은 고도가 낮아지면서 속도가 줄어든다.",
+      "answer": false,
+      "explain": "원 궤도 속도는 $v=\\sqrt{\\mu/r}$이므로 낮은 궤도일수록 빨라요. 항력이 에너지를 빼앗아 고도가 낮아지고, 그 결과 속도는 오히려 증가해요."
+    },
+    {
+      "type": "num",
+      "q": "고도 800 km 근처의 원 궤도($\\mu=398600\\ \\text{km}^3/\\text{s}^2$, $R_E=6378$ km)에서 서로 반대 방향으로 도는 두 물체가 정면으로 만날 때 상대 속도를 구하세요. (단위: km/s, 숫자만 입력)",
+      "answer": 14.9,
+      "tol": 0.02,
+      "unit": "km/s",
+      "explain": "$v=\\sqrt{398600/7178}=7.45$ km/s이고, 정면 충돌의 상대 속도는 $2v\\approx14.9$ km/s예요."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage and choose the best answer.\n\n\"When a satellite breaks into pieces, each fragment keeps moving in orbit at high speed. Because many of these pieces are too small to track, they remain a hidden danger for other spacecraft for years.\"\n\nWhat is the main danger described in the passage?",
+      "choices": [
+        "Small fragments are hard to track but can still hit other spacecraft.",
+        "Fragments fall to Earth immediately and cause damage.",
+        "Fragments lose speed and stop in space.",
+        "Fragments make satellites heavier."
+      ],
+      "answer": 0,
+      "explain": "The passage says many pieces are too small to track yet remain in orbit at high speed for years, so they are a hidden danger to other spacecraft."
+    }
+  ],
+  "test": [
+    {
+      "type": "mc",
+      "q": "케슬러 증후군에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "충돌로 생긴 파편이 더 많은 충돌을 일으키는 연쇄 반응",
+        "대기 항력 때문에 위성이 모두 한꺼번에 추락하는 현상",
+        "태양동기궤도에서만 생기는 통신 장애",
+        "지구 자전이 느려지는 현상"
+      ],
+      "answer": 0,
+      "explain": "케슬러 증후군은 파편 밀도가 높아져 충돌이 파편을 낳고, 그 파편이 다시 충돌을 일으키는 연쇄 반응이에요."
+    },
+    {
+      "type": "num",
+      "q": "고도 400 km($a=6778$ km), 경사각 $51.6°$의 원 궤도에서 $\\dot\\Omega=-\\tfrac32J_2(R_E/a)^2n\\cos i$를 계산하세요. $J_2=1.08263\\times10^{-3}$, $R_E=6378.137$ km, $\\mu=398600\\ \\text{km}^3/\\text{s}^2$. 하루당 변화량의 크기(절댓값)를 구하세요. (단위: °/day, 숫자만 입력)",
+      "answer": 5.0,
+      "tol": 0.03,
+      "unit": "°/day",
+      "explain": "$n=\\sqrt{\\mu/a^3}$을 쓰고 $\\cos51.6°=0.621$을 곱해 하루(86400 s)로 환산하면 약 $5.0$ °/day예요."
+    },
+    {
+      "type": "mc",
+      "q": "정지궤도 위성을 임무 종료 후 약 300 km 높은 궤도로 올려 보내는 이유는?",
+      "choices": [
+        "정지궤도 자리를 비워 다른 위성과의 충돌을 막기 위해",
+        "그 높이에서는 대기 항력으로 위성이 곧 떨어지기 때문에",
+        "추진제를 모두 소모하기 위해",
+        "태양동기궤도로 바꾸기 위해"
+      ],
+      "answer": 0,
+      "explain": "정지궤도에는 대기 항력이 없어 위성이 영원히 머물러요. 그래서 폐기 궤도로 올려 쓸모 있는 자리를 비워요."
+    }
+  ],
+  "further": [
+    {
+      "title": "NASA — Orbital Debris Program Office",
+      "url": "https://orbitaldebris.jsc.nasa.gov/",
+      "lang": "en"
+    },
+    {
+      "title": "ESA — Space debris",
+      "url": "https://www.esa.int/Space_Safety/Space_Debris",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Kessler syndrome",
+      "url": "https://en.wikipedia.org/wiki/Kessler_syndrome",
+      "lang": "en"
+    }
+  ]
+}
