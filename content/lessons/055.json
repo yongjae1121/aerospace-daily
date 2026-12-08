@@ -1,0 +1,177 @@
+{
+ "day": 55,
+ "title": "케이스 스터디: 다누리의 달 여행",
+ "title_en": "Case Study: Danuri's Ballistic Lunar Transfer",
+ "level": 4,
+ "minutes": 22,
+ "summary": "다누리가 약 4.5개월 걸려 달에 간 이유를 탄도형 달 전이(BLT)와 달 궤도 진입 연료 계산으로 이해해요.",
+ "objectives": [
+  "직접 전이와 탄도형 달 전이(BLT)의 차이를 시간과 연료 관점에서 설명할 수 있다.",
+  "달 궤도 진입에 필요한 감속량을 접근 속도로 계산할 수 있다.",
+  "다누리의 임무 궤도와 주요 성과를 설명할 수 있다."
+ ],
+ "vocab": [
+  {
+   "en": "ballistic lunar transfer",
+   "pron": "bəˈlɪstɪk ˈluːnər ˈtrænsfɜːr",
+   "pos": "n.",
+   "ko": "탄도형 달 전이",
+   "def": "a slow path to the Moon that uses the gravity of the Sun and Earth to save fuel",
+   "ex": "A ballistic lunar transfer takes months but needs less fuel.",
+   "ex_ko": "탄도형 달 전이는 몇 달이 걸리지만 연료가 덜 들어요."
+  },
+  {
+   "en": "lunar orbit insertion",
+   "pron": "ˈluːnər ˈɔːrbɪt ɪnˈsɜːrʃn",
+   "pos": "n.",
+   "ko": "달 궤도 진입(기동)",
+   "def": "an engine burn that slows a spacecraft so the Moon's gravity can hold it",
+   "ex": "Lunar orbit insertion is one of the riskiest moments of a Moon mission.",
+   "ex_ko": "달 궤도 진입은 달 탐사 임무에서 가장 위험한 순간 중 하나예요."
+  },
+  {
+   "en": "orbiter",
+   "pron": "ˈɔːrbɪtər",
+   "pos": "n.",
+   "ko": "궤도선",
+   "def": "a spacecraft that circles a planet or moon but does not land",
+   "ex": "The orbiter photographed the whole surface of the Moon.",
+   "ex_ko": "그 궤도선은 달 표면 전체를 촬영했어요."
+  },
+  {
+   "en": "gravitational capture",
+   "pron": "ˌɡrævɪˈteɪʃənl ˈkæptʃər",
+   "pos": "n.",
+   "ko": "중력 포획",
+   "def": "the moment when a body is caught by the gravity of a planet or moon",
+   "ex": "Gravitational capture happens when the spacecraft is slow enough relative to the Moon.",
+   "ex_ko": "중력 포획은 우주선이 달에 대해 충분히 느릴 때 일어나요."
+  },
+  {
+   "en": "course correction",
+   "pron": "kɔːrs kəˈrekʃn",
+   "pos": "n.",
+   "ko": "경로 수정",
+   "def": "a short engine burn that adjusts the path of a spacecraft",
+   "ex": "A small course correction kept the probe on target.",
+   "ex_ko": "작은 경로 수정 덕분에 탐사선은 목표 경로를 유지했어요."
+  },
+  {
+   "en": "polar orbit",
+   "pron": "ˈpoʊlər ˈɔːrbɪt",
+   "pos": "n.",
+   "ko": "극궤도",
+   "def": "an orbit that passes over both poles of a planet or moon",
+   "ex": "A polar orbit lets a satellite see every part of the surface.",
+   "ex_ko": "극궤도에서는 위성이 표면의 모든 곳을 볼 수 있어요."
+  },
+  {
+   "en": "permanently shadowed region",
+   "pron": "ˈpɜːrmənəntli ˈʃædoʊd ˈriːdʒən",
+   "pos": "n.",
+   "ko": "영구 음영 지역",
+   "def": "a place, such as a deep crater, that never receives sunlight",
+   "ex": "Ice may survive in a permanently shadowed region near the lunar pole.",
+   "ex_ko": "달 극지방의 영구 음영 지역에는 얼음이 남아 있을 수 있어요."
+  },
+  {
+   "en": "instrument",
+   "pron": "ˈɪnstrəmənt",
+   "pos": "n.",
+   "ko": "관측 장비",
+   "def": "a device carried on a spacecraft to measure or photograph something",
+   "ex": "Each instrument on the orbiter studies a different property of the Moon.",
+   "ex_ko": "궤도선의 각 관측 장비는 달의 서로 다른 성질을 연구해요."
+  }
+ ],
+ "reading": {
+  "title": "The Long Way to the Moon",
+  "en": "Going to the Moon does not always mean taking the fastest road. The Apollo crews flew a direct transfer and arrived in about three days, but their rockets were huge. For a small robotic orbiter, engineers often choose a ballistic lunar transfer instead. The spacecraft travels far beyond the Moon, where the gravity of the Sun helps to bend its path, and then falls back toward the Earth–Moon system.\n\nThe journey is much slower, but the benefits are clear. When the spacecraft finally meets the Moon, it moves slowly relative to it, so gravitational capture is easier. The lunar orbit insertion burn can be smaller, and the saved fuel can be used for extra instruments or a longer mission. A few small course corrections along the way keep the path accurate.\n\nKorea's first lunar orbiter, Danuri, followed this idea. After about four and a half months, it settled into a polar orbit about one hundred kilometers above the surface. From there, it studied the Moon's surface, including permanently shadowed regions that sunlight never reaches.",
+  "ko": "달에 간다고 해서 항상 가장 빠른 길을 택하는 것은 아니에요. 아폴로 승무원들은 직접 전이로 날아 약 사흘 만에 도착했지만, 그들의 로켓은 거대했어요. 작은 무인 궤도선에는 엔지니어들이 대신 탄도형 달 전이를 택하는 경우가 많아요. 우주선은 달보다 훨씬 먼 곳까지 가는데, 그곳에서는 태양의 중력이 경로를 휘는 데 도움을 주고, 우주선은 다시 지구-달 계 쪽으로 떨어져 와요.\n\n여행은 훨씬 느리지만 이점은 분명해요. 우주선이 마침내 달을 만날 때 달에 대해 느리게 움직이므로 중력 포획이 더 쉬워요. 달 궤도 진입 분사를 더 작게 할 수 있고, 아낀 연료는 추가 관측 장비나 더 긴 임무에 쓸 수 있어요. 가는 도중의 몇 번의 작은 경로 수정이 경로를 정확하게 유지해 줘요.\n\n한국 최초의 달 궤도선 다누리는 이 아이디어를 따랐어요. 약 4개월 반 뒤에 다누리는 표면 위 약 100 km의 극궤도에 자리 잡았어요. 그곳에서 다누리는 햇빛이 결코 닿지 않는 영구 음영 지역을 포함해 달 표면을 연구했어요."
+ },
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "탄도형 달 전이(BLT)가 직접 전이보다 연료를 아끼는 가장 중요한 이유는?",
+   "choices": [
+    "달에 도착할 때 달에 대한 상대 속도가 작아 진입 분사가 줄어서",
+    "로켓 엔진의 비추력이 커져서",
+    "달의 중력이 더 강해져서",
+    "지구 대기권을 통과하지 않아서"
+   ],
+   "answer": 0,
+   "explain": "BLT는 멀리 돌며 태양 중력을 이용해 달에 느리게 접근하므로 달 궤도 진입(LOI)에 필요한 감속량이 줄어들어요. 대신 비행 시간이 길어져요."
+  },
+  {
+   "type": "ox",
+   "q": "BLT는 직접 전이보다 비행 시간이 짧다.",
+   "answer": false,
+   "explain": "직접 전이는 약 5일이지만 다누리의 BLT는 약 4.5개월이 걸렸어요. 시간을 내주고 연료를 아끼는 방식이에요."
+  },
+  {
+   "type": "num",
+   "q": "달 위 고도 100 km 원 궤도($r=1837.4$ km, $\\mu_M=4902.8\\ \\text{km}^3/\\text{s}^2$)에 접근 속도 $v_\\infty=0.8$ km/s로 오는 탐사선이 원 궤도에 들어가려면 근월점에서 감속해야 해요. 필요한 $\\Delta v$는? (단위: km/s, 숫자만 입력)",
+   "answer": 0.81,
+   "tol": 0.03,
+   "unit": "km/s",
+   "explain": "$v_p=\\sqrt{0.8^2+2\\times4902.8/1837.4}=2.445$ km/s, $v_c=\\sqrt{4902.8/1837.4}=1.634$ km/s이므로 $\\Delta v\\approx0.81$ km/s예요."
+  },
+  {
+   "type": "mc",
+   "q": "Read the passage and choose the best answer.\n\n\"A ballistic lunar transfer takes months, but the spacecraft arrives at the Moon moving slowly relative to it. As a result, the engine burn needed for capture is smaller.\"\n\nWhat is the main advantage described?",
+   "choices": [
+    "Less fuel is needed for the capture burn.",
+    "The trip is faster than a direct transfer.",
+    "The spacecraft never needs any engine.",
+    "The Moon's gravity becomes weaker."
+   ],
+   "answer": 0,
+   "explain": "The passage says that a slow arrival makes the capture burn smaller, so less fuel is used. The trip is slower, not faster."
+  }
+ ],
+ "test": [
+  {
+   "type": "num",
+   "q": "지구 근처에서 달로 직접 전이하는 호만형 타원(근지점 6678 km, 원지점 384400 km)의 비행 시간은 반 바퀴예요. 몇 일일까요? ($\\mu_E=398600\\ \\text{km}^3/\\text{s}^2$, 단위: 일, 숫자만 입력)",
+   "answer": 4.98,
+   "tol": 0.02,
+   "unit": "일",
+   "explain": "$a=195539$ km이므로 $T/2=\\pi\\sqrt{a^3/\\mu}=4.30\\times10^5$ s $\\approx4.98$일이에요."
+  },
+  {
+   "type": "mc",
+   "q": "달 궤도 진입 때 접근 속도 $v_\\infty$를 줄이면 어떻게 되는가?",
+   "choices": [
+    "진입에 필요한 감속량 $\\Delta v$가 줄어든다",
+    "감속량이 늘어난다",
+    "달의 $\\mu$가 변한다",
+    "궤도 주기가 길어진다"
+   ],
+   "answer": 0,
+   "explain": "$\\Delta v=\\sqrt{v_\\infty^2+2\\mu_M/r_p}-\\sqrt{\\mu_M/r_p}$에서 $v_\\infty$가 작을수록 첫 항이 작아져 $\\Delta v$가 줄어요."
+  },
+  {
+   "type": "ox",
+   "q": "극궤도는 달의 모든 지역을 관측하기에 알맞다.",
+   "answer": true,
+   "explain": "극궤도는 양쪽 극 위를 지나고, 달이 자전하는 동안 아래 표면이 계속 바뀌므로 모든 지역을 볼 수 있어요."
+  }
+ ],
+ "further": [
+  {
+   "title": "KARI — 달 탐사 다누리",
+   "url": "https://www.kari.re.kr/",
+   "lang": "ko"
+  },
+  {
+   "title": "NASA — ShadowCam",
+   "url": "https://www.nasa.gov/",
+   "lang": "en"
+  },
+  {
+   "title": "Wikipedia — Danuri",
+   "url": "https://en.wikipedia.org/wiki/Danuri",
+   "lang": "en"
+  }
+ ]
+}
