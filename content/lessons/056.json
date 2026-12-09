@@ -1,0 +1,40 @@
+{
+  "day": 56,
+  "title": "노즐과 초음속 흐름",
+  "title_en": "Nozzles and Supersonic Flow",
+  "level": 4,
+  "minutes": 22,
+  "summary": "좁아졌다 넓어지는 드 라발 노즐이 연소 가스를 어떻게 초음속으로 가속하는지, 목의 초킹과 면적-마하 관계로 이해해요.",
+  "objectives": ["아음속과 초음속에서 단면적 변화가 속도에 주는 영향이 반대임을 설명할 수 있다.", "목에서의 초킹을 설명하고 초킹 질량 유량을 계산할 수 있다.", "면적-마하 관계로 노즐 출구 면적과 마하수를 계산할 수 있다."],
+  "vocab": [
+    {"en": "nozzle", "pron": "ˈnɒzəl", "pos": "n.", "ko": "노즐", "def": "a shaped tube that makes a gas or liquid flow out faster", "ex": "The rocket nozzle turns hot gas into a fast jet.", "ex_ko": "로켓 노즐은 뜨거운 가스를 빠른 분류로 바꿔요."},
+    {"en": "throat", "pron": "θrəʊt", "pos": "n.", "ko": "(노즐의) 목", "def": "the narrowest part of a nozzle", "ex": "The flow reaches the speed of sound at the throat.", "ex_ko": "흐름은 목에서 음속에 도달해요."},
+    {"en": "choked flow", "pron": "tʃəʊkt fləʊ", "pos": "n.", "ko": "초킹된 흐름", "def": "a flow whose mass flow rate cannot increase because the throat is at Mach 1", "ex": "Choked flow keeps the fuel supply steady even if the outside pressure drops.", "ex_ko": "초킹된 흐름 덕에 바깥 압력이 떨어져도 공급량이 일정해요."},
+    {"en": "converging", "pron": "kənˈvɜːdʒɪŋ", "pos": "adj.", "ko": "수축하는, 좁아지는", "def": "becoming narrower toward one end", "ex": "The converging section speeds up the subsonic gas.", "ex_ko": "수축부는 아음속 가스를 가속해요."},
+    {"en": "diverging", "pron": "daɪˈvɜːdʒɪŋ", "pos": "adj.", "ko": "확대하는, 넓어지는", "def": "becoming wider toward one end", "ex": "A diverging nozzle accelerates supersonic flow.", "ex_ko": "확대 노즐은 초음속 흐름을 가속해요."},
+    {"en": "cross-section", "pron": "ˈkrɒs sekʃən", "pos": "n.", "ko": "단면", "def": "the shape you see when you cut straight through an object", "ex": "The cross-section of the duct grows toward the exit.", "ex_ko": "관의 단면은 출구로 갈수록 커져요."},
+    {"en": "sonic", "pron": "ˈsɒnɪk", "pos": "adj.", "ko": "음속의", "def": "moving at exactly the speed of sound", "ex": "Sonic flow at the throat fixes the mass flow rate.", "ex_ko": "목의 음속 흐름이 질량 유량을 정해요."},
+    {"en": "expand", "pron": "ɪkˈspænd", "pos": "v.", "ko": "팽창하다", "def": "to become larger in volume or size", "ex": "Hot gas expands and cools as it moves through the nozzle.", "ex_ko": "뜨거운 가스는 노즐을 지나며 팽창하고 식어요."}
+  ],
+  "reading": {
+    "title": "Why Rocket Nozzles Flare Open",
+    "en": "A rocket nozzle looks simple, but its shape hides a surprising piece of physics. Inside the combustion chamber, the gas is hot, dense, and almost motionless. To turn that pressure into speed, the gas must pass through a nozzle that first narrows and then widens again.\n\nIn the converging section, the flow speeds up just as water does in a pinched hose. At the throat, the narrowest point, the gas reaches the speed of sound. Engineers call this choked flow, because the mass flow rate can no longer increase, no matter how low the outside pressure becomes. Beyond the throat, something unexpected happens. In supersonic flow, a wider cross-section makes the gas move faster, not slower. The gas can expand quickly, so its density falls faster than its speed rises.\n\nThis is why the diverging bell of a rocket engine looks so large. The bigger the bell, the more the gas can expand, and the higher its exit speed becomes. A nozzle is therefore not just a pipe. It is a carefully shaped machine that converts the heat of burning propellant into the motion that lifts a rocket.",
+    "ko": "로켓 노즐은 단순해 보이지만, 그 모양에는 놀라운 물리가 숨어 있어요. 연소실 안의 가스는 뜨겁고 밀도가 높으며 거의 움직이지 않아요. 이 압력을 속도로 바꾸려면 가스가 먼저 좁아졌다가 다시 넓어지는 노즐을 지나가야 해요.\n\n수축부에서는 호스를 꽉 쥐었을 때의 물처럼 흐름이 빨라져요. 가장 좁은 곳인 목에서는 가스가 음속에 도달해요. 엔지니어들은 이를 초킹된 흐름이라고 불러요. 바깥 압력이 아무리 낮아져도 질량 유량이 더는 늘지 않기 때문이에요. 목을 지나면 뜻밖의 일이 일어나요. 초음속 흐름에서는 단면이 넓어질수록 가스가 느려지는 것이 아니라 빨라져요. 가스가 빠르게 팽창할 수 있어서, 속도가 오르는 것보다 밀도가 더 빨리 떨어지기 때문이에요.\n\n그래서 로켓 엔진의 확대된 종 모양 부분이 그렇게 커 보여요. 종이 클수록 가스가 더 많이 팽창할 수 있고, 배기 속도도 더 커져요. 따라서 노즐은 단순한 관이 아니라, 타는 추진제의 열을 로켓을 들어 올리는 운동으로 바꾸는 정교하게 설계된 기계예요."
+  },
+  "quiz": [
+    {"type": "mc", "q": "초음속 흐름($M>1$)에서 관의 단면적이 **늘어나면** 흐름의 속도는 어떻게 될까요?", "choices": ["증가한다", "감소한다", "변하지 않는다", "음속으로 고정된다"], "answer": 0, "explain": "$dA/A=(M^2-1)\\,dV/V$에서 $M>1$이면 $M^2-1>0$이므로 $dA$와 $dV$의 부호가 같아요. 단면적이 늘면 속도도 늘어요."},
+    {"type": "ox", "q": "로켓 노즐의 목에서 초킹이 일어나면, 노즐 뒤쪽 압력을 더 낮춰도 목을 지나는 질량 유량은 늘지 않는다.", "answer": true, "explain": "목에서 $M=1$이 되면 하류의 압력 변화가 상류로 전달되지 못해요. 질량 유량은 $p_0$, $T_0$, $A^*$로만 정해져요."},
+    {"type": "num", "q": "공기($\\gamma=1.4$)가 드 라발 노즐의 목에서 $M=1$로 흐르고, 출구에서 $M=3$이 되도록 설계해요. 출구 면적은 목 면적의 몇 배일까요? (면적-마하 관계를 쓰고, 숫자만 입력)", "answer": 4.23, "tol": 0.02, "unit": "배", "explain": "$\\dfrac{A}{A^*}=\\dfrac{1}{3}\\left[\\dfrac{2}{2.4}(1+0.2\\times9)\\right]^3=\\dfrac{1}{3}(2.3333)^3=4.235$배예요."},
+    {"type": "mc", "q": "Read the passage and choose the best answer.\n\n\"In a de Laval nozzle, the gas first passes through a converging section and reaches sonic speed at the throat. After that, it enters a diverging section, where the supersonic flow keeps accelerating as the nozzle widens.\"\n\nWhat happens to the gas speed in the diverging section?", "choices": ["It keeps increasing because the flow is supersonic.", "It decreases because the area grows.", "It stays exactly at the speed of sound.", "It drops to zero at the exit."], "answer": 0, "explain": "The passage says the supersonic flow keeps accelerating as the nozzle widens, so the speed increases in the diverging section."}
+  ],
+  "test": [
+    {"type": "num", "q": "연소실 조건이 $p_0=2$ MPa, $T_0=600$ K, 목 면적 $A^*=5\\times10^{-4}\\ \\text{m}^2$인 공기 노즐($\\gamma=1.4$, $R=287\\ \\text{J/(kg·K)}$)이 초킹돼 있어요. 질량 유량은? (단위: kg/s, 숫자만 입력)", "answer": 1.65, "tol": 0.02, "unit": "kg/s", "explain": "$\\dot m=\\dfrac{p_0A^*}{\\sqrt{T_0}}\\sqrt{\\dfrac{\\gamma}{R}}(0.5787)=\\dfrac{2\\times10^6\\times5\\times10^{-4}}{\\sqrt{600}}\\sqrt{\\dfrac{1.4}{287}}(0.5787)\\approx1.65$ kg/s예요."},
+    {"type": "mc", "q": "연소실 압력이 일정할 때, 같은 노즐의 목 면적 $A^*$를 2배로 키우면 초킹 유량은 어떻게 변할까요? (다른 조건은 그대로)", "choices": ["2배가 된다", "절반이 된다", "4배가 된다", "변하지 않는다"], "answer": 0, "explain": "초킹 유량 $\\dot m\\propto p_0A^*/\\sqrt{T_0}$이므로 $A^*$에 비례해요. 면적이 2배면 유량도 2배예요."},
+    {"type": "ox", "q": "공기($\\gamma=1.4$)에서 목이 초킹되려면 목 직전(연소실)의 압력이 목 압력의 약 1.9배 이상이어야 한다.", "answer": true, "explain": "임계 압력비 $p^*/p_0=0.528$이므로 $p_0/p^*\\approx1.89$예요. 이 값 이상이면 목이 $M=1$이 돼요."}
+  ],
+  "further": [
+    {"title": "NASA Glenn — Area Mach Number Relation", "url": "https://www.grc.nasa.gov/www/k-12/airplane/areamach.html", "lang": "en"},
+    {"title": "NASA Glenn — Rocket Thrust", "url": "https://www.grc.nasa.gov/www/k-12/rocket/rktthsum.html", "lang": "en"},
+    {"title": "Wikipedia — De Laval nozzle", "url": "https://en.wikipedia.org/wiki/De_Laval_nozzle", "lang": "en"}
+  ]
+}
