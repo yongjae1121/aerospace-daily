@@ -1,0 +1,177 @@
+{
+  "day": 57,
+  "title": "팽창비와 고도",
+  "title_en": "Expansion Ratio and Altitude",
+  "level": 4,
+  "minutes": 22,
+  "summary": "노즐의 팽창비가 고도에 따라 추력에 어떤 영향을 주는지, 과팽창·유동 박리·진공용 노즐·에어로스파이크까지 알아봐요.",
+  "objectives": [
+    "팽창비와 출구 압력의 관계를 설명할 수 있다.",
+    "과팽창과 과소팽창이 압력 추력에 주는 영향을 계산할 수 있다.",
+    "유동 박리가 1단 노즐의 팽창비를 제한하는 이유를 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "expansion ratio",
+      "pron": "ɪkˈspænʃən ˈreɪʃiəʊ",
+      "pos": "n.",
+      "ko": "팽창비",
+      "def": "the ratio of the nozzle exit area to the throat area",
+      "ex": "A larger expansion ratio lowers the exit pressure of the gas.",
+      "ex_ko": "팽창비가 크면 가스의 출구 압력이 낮아져요."
+    },
+    {
+      "en": "overexpanded",
+      "pron": "ˌəʊvər ɪkˈspændɪd",
+      "pos": "adj.",
+      "ko": "과팽창된",
+      "def": "expanded so much that the exit pressure is lower than the outside pressure",
+      "ex": "An overexpanded nozzle loses thrust near the ground.",
+      "ex_ko": "과팽창된 노즐은 지상 근처에서 추력을 잃어요."
+    },
+    {
+      "en": "underexpanded",
+      "pron": "ˌʌndər ɪkˈspændɪd",
+      "pos": "adj.",
+      "ko": "과소팽창된",
+      "def": "not expanded enough, so the exit pressure is higher than the outside pressure",
+      "ex": "At high altitude, a sea-level nozzle becomes underexpanded.",
+      "ex_ko": "높은 고도에서 해면용 노즐은 과소팽창 상태가 돼요."
+    },
+    {
+      "en": "flow separation",
+      "pron": "fləʊ ˌsepəˈreɪʃən",
+      "pos": "n.",
+      "ko": "유동 박리",
+      "def": "the moment when a flow leaves the wall of a surface instead of following it",
+      "ex": "Flow separation can shake a nozzle with a strong side force.",
+      "ex_ko": "유동 박리는 강한 횡하중으로 노즐을 흔들 수 있어요."
+    },
+    {
+      "en": "aerospike",
+      "pron": "ˈeərəʊspaɪk",
+      "pos": "n.",
+      "ko": "에어로스파이크",
+      "def": "a nozzle with a central spike that lets the outside air shape the exhaust",
+      "ex": "An aerospike adjusts to altitude on its own.",
+      "ex_ko": "에어로스파이크는 고도에 스스로 맞춰져요."
+    },
+    {
+      "en": "plume",
+      "pron": "pluːm",
+      "pos": "n.",
+      "ko": "배기 분류(플룸)",
+      "def": "the long stream of hot gas that leaves an engine",
+      "ex": "The plume widened as the rocket climbed into thinner air.",
+      "ex_ko": "로켓이 옅은 공기로 올라가자 배기 분류가 넓어졌어요."
+    },
+    {
+      "en": "nozzle extension",
+      "pron": "ˈnɒzəl ɪkˈstenʃən",
+      "pos": "n.",
+      "ko": "노즐 연장부",
+      "def": "an extra section added to a nozzle to make it longer",
+      "ex": "A nozzle extension can be folded during launch and opened in space.",
+      "ex_ko": "노즐 연장부는 발사 때 접었다가 우주에서 펼 수 있어요."
+    },
+    {
+      "en": "exit pressure",
+      "pron": "ˈeksɪt ˈpreʃər",
+      "pos": "n.",
+      "ko": "출구 압력",
+      "def": "the pressure of the gas at the end of the nozzle",
+      "ex": "Engineers compare the exit pressure with the ambient pressure.",
+      "ex_ko": "엔지니어는 출구 압력을 주변 압력과 비교해요."
+    }
+  ],
+  "reading": {
+    "title": "One Nozzle, Many Altitudes",
+    "en": "A rocket nozzle is designed for one situation, but a rocket flies through many. On the pad, the outside air presses hard on the exhaust. High above the ground, that pressure almost disappears. An engineer must therefore choose the expansion ratio of the nozzle with care.\n\nIf the nozzle is too large for the ground, the gas becomes overexpanded and its exit pressure drops below the pressure of the air. In the worst case, flow separation begins. The exhaust leaves the wall unevenly, and the resulting side force can shake the whole engine. For this reason, first-stage engines use a modest bell that works safely at sea level, even though it is not perfect at altitude.\n\nUpper stages enjoy more freedom. In a vacuum there is nothing to push back, so designers add a very large nozzle, sometimes a folding nozzle extension, to squeeze out every bit of speed from the plume.\n\nSome inventors dream of a better answer. An aerospike lets the surrounding air form the outer edge of the exhaust, so the nozzle adjusts itself as the rocket climbs. The idea is elegant, but cooling the spike has proved difficult.",
+    "ko": "로켓 노즐은 한 가지 상황에 맞춰 설계되지만, 로켓은 여러 상황을 지나 비행해요. 발사대에서는 바깥 공기가 배기 가스를 세게 눌러요. 지상에서 높이 올라가면 그 압력은 거의 사라져요. 그래서 엔지니어는 노즐의 팽창비를 신중하게 골라야 해요.\n\n노즐이 지상에서 쓰기에 너무 크면 가스가 과팽창되어 출구 압력이 공기의 압력보다 낮아져요. 최악의 경우에는 유동 박리가 시작돼요. 배기 가스가 벽에서 고르지 않게 떨어져 나가고, 그 결과 생기는 횡하중이 엔진 전체를 흔들 수 있어요. 이런 이유로 1단 엔진은 고도에서 완벽하지는 않더라도 해면에서 안전하게 작동하는 적당한 크기의 종 모양을 써요.\n\n상단 엔진은 더 자유로워요. 진공에서는 되밀어 내는 것이 없기 때문에 설계자는 아주 큰 노즐을 달고, 때로는 접이식 노즐 연장부를 달아서 배기 분류의 속도를 최대한 짜내요.\n\n어떤 발명가들은 더 나은 답을 꿈꿔요. 에어로스파이크는 주변 공기가 배기의 바깥 경계를 만들게 해서, 로켓이 올라가면 노즐이 스스로 조정돼요. 아이디어는 우아하지만, 스파이크를 냉각하기가 어렵다는 것이 드러났어요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "노즐 출구 압력이 주변 대기압보다 **높은** 상태를 무엇이라고 할까요?",
+      "choices": [
+        "과소팽창",
+        "과팽창",
+        "적정 팽창",
+        "초킹"
+      ],
+      "answer": 0,
+      "explain": "$p_e>p_a$이면 가스가 아직 팽창할 여지를 남기고 나가는 과소팽창이에요. $p_e<p_a$는 과팽창, $p_e=p_a$는 적정 팽창이에요."
+    },
+    {
+      "type": "ox",
+      "q": "질량 유량과 배기 속도가 같을 때, 출구 압력이 $p_e>0$인 엔진은 해면보다 진공에서 추력이 더 크다.",
+      "answer": true,
+      "explain": "$F=\\dot m v_e+(p_e-p_a)A_e$에서 $p_a$가 줄면 $(p_e-p_a)A_e$가 커져요. 해면 대기압은 약 101 kPa이고 진공은 0이라서 진공 추력이 더 커요."
+    },
+    {
+      "type": "num",
+      "q": "질량 유량 $\\dot m=100\\ \\text{kg/s}$, $v_e=3000\\ \\text{m/s}$, $p_e=60\\ \\text{kPa}$, $A_e=0.8\\ \\text{m}^2$인 엔진의 해면($p_a=101\\,325\\ \\text{Pa}$) 추력은 몇 kN일까요? (숫자만 입력)",
+      "answer": 266.94,
+      "tol": 0.01,
+      "unit": "kN",
+      "explain": "$F=100\\times3000+(60\\,000-101\\,325)\\times0.8=300\\,000-33\\,060=266\\,940\\ \\text{N}\\approx266.9\\ \\text{kN}$. 압력 추력이 음수라서 이 엔진은 해면에서 과팽창이에요."
+    },
+    {
+      "type": "mc",
+      "q": "According to the passage, why do first-stage engines use a modest nozzle size?",
+      "choices": [
+        "Because a very large nozzle may cause flow separation at sea level.",
+        "Because they never fly through thin air.",
+        "Because a large nozzle makes the plume colder and slower to ignite.",
+        "Because an aerospike cannot be built at all."
+      ],
+      "answer": 0,
+      "explain": "지문에서 노즐이 지상에서 너무 크면 과팽창과 유동 박리가 시작되어 횡하중이 엔진을 흔들 수 있다고 했어요. 그래서 1단은 해면에서 안전한 크기를 써요."
+    }
+  ],
+  "test": [
+    {
+      "type": "mc",
+      "q": "우주(진공)에서 쓰는 상단 엔진 노즐이 1단 엔진보다 훨씬 큰 가장 중요한 이유는 무엇일까요?",
+      "choices": [
+        "진공에서는 유동 박리 걱정이 없어서 팽창비를 크게 키워 $v_e$를 높일 수 있어서",
+        "진공에서는 노즐이 클수록 연소실 압력이 낮아져서",
+        "진공에서는 초킹이 일어나지 않아서",
+        "진공에서는 질량 유량이 저절로 늘어나서"
+      ],
+      "answer": 0,
+      "explain": "진공에서는 바깥 압력이 거의 0이라 과팽창으로 인한 박리 위험이 없어요. 팽창비를 키우면 $v_e$와 $p_eA_e$가 모두 이득이라 큰 노즐이 유리해요."
+    },
+    {
+      "type": "num",
+      "q": "출구 압력 $p_e=30\\ \\text{kPa}$, 출구 면적 $A_e=2\\ \\text{m}^2$인 노즐이 해면($p_a=101\\,325\\ \\text{Pa}$)에서 압력 추력 항 때문에 잃는 추력은 몇 kN일까요? (크기만, 숫자만 입력)",
+      "answer": 142.65,
+      "tol": 0.01,
+      "unit": "kN",
+      "explain": "압력 추력 항은 $(p_e-p_a)A_e=(30\\,000-101\\,325)\\times2=-142\\,650\\ \\text{N}$이에요. 크기는 약 142.65 kN이고, 음수이므로 추력이 그만큼 줄어요."
+    },
+    {
+      "type": "ox",
+      "q": "에어로스파이크 노즐은 바깥쪽 경계를 대기압이 만들기 때문에, 이론상 고도에 따라 팽창비가 스스로 조정된다.",
+      "answer": true,
+      "explain": "에어로스파이크는 가운데 스파이크 바깥면으로 가스를 흘리고 바깥 경계는 주변 대기가 정해요. 대기압이 낮아지면 배기가 더 퍼져서 고도 보상이 돼요."
+    }
+  ],
+  "further": [
+    {
+      "title": "NASA Glenn — Rocket Thrust",
+      "url": "https://www.grc.nasa.gov/www/k-12/rocket/rktth1.html",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Aerospike engine",
+      "url": "https://en.wikipedia.org/wiki/Aerospike_engine",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Rocket engine nozzle",
+      "url": "https://en.wikipedia.org/wiki/Rocket_engine_nozzle",
+      "lang": "en"
+    }
+  ]
+}
