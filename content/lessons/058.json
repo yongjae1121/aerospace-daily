@@ -1,0 +1,181 @@
+{
+  "day": 58,
+  "title": "특성 속도와 추력 계수",
+  "title_en": "Characteristic Velocity and Thrust Coefficient",
+  "level": 4,
+  "minutes": 22,
+  "summary": "엔진 성능을 연소실의 몫(특성 속도 c*)과 노즐의 몫(추력 계수 C_F)으로 나누어 F = C_F p_c A_t와 비추력을 분석해요.",
+  "objectives": [
+    "특성 속도 $c^*$와 추력 계수 $C_F$의 의미를 설명할 수 있다.",
+    "$F=C_Fp_cA_t$와 $I_{sp}=C_Fc^*/g_0$를 이용해 엔진 성능을 계산할 수 있다.",
+    "실측값과 이론값을 비교해 문제가 연소실에 있는지 노즐에 있는지 판단할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "characteristic velocity",
+      "pron": "ˌkærəktəˈrɪstɪk vəˈlɒsəti",
+      "pos": "n.",
+      "ko": "특성 속도",
+      "def": "a number that shows how well propellant burns in the chamber",
+      "ex": "The characteristic velocity depends on the propellant and the combustion.",
+      "ex_ko": "특성 속도는 추진제와 연소에 따라 달라져요."
+    },
+    {
+      "en": "thrust coefficient",
+      "pron": "θrʌst ˌkəʊɪˈfɪʃənt",
+      "pos": "n.",
+      "ko": "추력 계수",
+      "def": "a number that shows how well a nozzle turns chamber pressure into thrust",
+      "ex": "A larger nozzle gives a higher thrust coefficient in a vacuum.",
+      "ex_ko": "진공에서는 큰 노즐이 더 높은 추력 계수를 줘요."
+    },
+    {
+      "en": "chamber pressure",
+      "pron": "ˈtʃeɪmbə ˈpreʃə",
+      "pos": "n.",
+      "ko": "연소실 압력",
+      "def": "the pressure of the hot gas inside the combustion chamber",
+      "ex": "The engine runs at a chamber pressure of seven megapascals.",
+      "ex_ko": "그 엔진은 7 MPa의 연소실 압력에서 작동해요."
+    },
+    {
+      "en": "throat area",
+      "pron": "θrəʊt ˈeəriə",
+      "pos": "n.",
+      "ko": "목 면적",
+      "def": "the area of the narrowest part of a nozzle",
+      "ex": "Thrust grows in proportion to the throat area.",
+      "ex_ko": "추력은 목 면적에 비례해서 커져요."
+    },
+    {
+      "en": "specific heat ratio",
+      "pron": "spəˈsɪfɪk hiːt ˈreɪʃiəʊ",
+      "pos": "n.",
+      "ko": "비열비",
+      "def": "the ratio of two heat capacities of a gas, written as gamma",
+      "ex": "Hot exhaust gas has a specific heat ratio of about 1.2.",
+      "ex_ko": "뜨거운 배기가스의 비열비는 약 1.2예요."
+    },
+    {
+      "en": "combustion efficiency",
+      "pron": "kəmˈbʌstʃən ɪˈfɪʃənsi",
+      "pos": "n.",
+      "ko": "연소 효율",
+      "def": "how close the real burning is to the ideal burning",
+      "ex": "Poor mixing lowers the combustion efficiency of an engine.",
+      "ex_ko": "혼합이 나쁘면 엔진의 연소 효율이 떨어져요."
+    },
+    {
+      "en": "static test",
+      "pron": "ˈstætɪk test",
+      "pos": "n.",
+      "ko": "정적 시험",
+      "def": "a test in which an engine fires while fixed to the ground",
+      "ex": "The new engine passed its first static test last week.",
+      "ex_ko": "새 엔진은 지난주 첫 정적 시험을 통과했어요."
+    },
+    {
+      "en": "performance",
+      "pron": "pəˈfɔːməns",
+      "pos": "n.",
+      "ko": "성능",
+      "def": "how well a machine does its job",
+      "ex": "Engineers measure the performance of an engine with several numbers.",
+      "ex_ko": "엔지니어들은 여러 숫자로 엔진의 성능을 재요."
+    }
+  ],
+  "reading": {
+    "title": "Two Numbers Behind Every Engine",
+    "en": "After an engine test, engineers rarely look at thrust alone. A single number hides too much, so they split the performance into two parts. The first is the characteristic velocity, which depends on the propellant and on how well it burns in the chamber. A poor injector or an uneven mixture lowers it, even if the nozzle is perfect.\n\nThe second part is the thrust coefficient, which measures how well the nozzle turns the chamber pressure into force. It depends on the shape of the nozzle and on the air around it, so it rises as the rocket climbs. Multiplying the two numbers gives the effective exhaust velocity, and from it the specific impulse.\n\nThis method is useful because it points to the problem. If the measured characteristic velocity is two percent too low, the team checks the combustion. If the thrust coefficient is low, they inspect the nozzle. During every static test, the same simple calculation guides the next improvement.",
+    "ko": "엔진 시험이 끝나면 엔지니어들은 추력만 보는 경우가 드물어요. 숫자 하나에는 너무 많은 것이 가려져 있어서, 성능을 두 부분으로 나누어요. 첫째는 특성 속도로, 추진제와 연소실 안에서 얼마나 잘 타는지에 달려 있어요. 인젝터가 나쁘거나 혼합이 고르지 않으면 노즐이 완벽해도 이 값은 낮아져요.\n\n둘째는 추력 계수로, 노즐이 연소실 압력을 얼마나 잘 힘으로 바꾸는지를 재요. 이 값은 노즐의 모양과 주변 공기에 따라 달라져서, 로켓이 올라갈수록 커져요. 두 숫자를 곱하면 유효 배기 속도가 되고, 여기서 비추력을 구해요.\n\n이 방법이 유용한 까닭은 문제가 어디 있는지 알려 주기 때문이에요. 실측 특성 속도가 2% 낮으면 팀은 연소를 점검하고, 추력 계수가 낮으면 노즐을 살펴봐요. 정적 시험을 할 때마다 이런 간단한 계산이 다음 개선을 이끌어요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "특성 속도 $c^*$를 크게 좌우하는 것은 무엇일까요?",
+      "choices": [
+        "추진제의 종류와 연소의 품질",
+        "노즐 출구의 면적",
+        "발사 지점의 대기압",
+        "노즐 확대부의 길이만"
+      ],
+      "answer": 0,
+      "explain": "$c^*=p_cA_t/\\dot m$은 연소실의 성적표로, 연소 온도·가스의 성질·연소 품질로 정해져요. 팽창비나 대기압은 $C_F$에 영향을 줘요."
+    },
+    {
+      "type": "num",
+      "q": "연소실 압력 $p_c=5$ MPa, 목 면적 $A_t=0.02\\ \\text{m}^2$, 질량 유량 $\\dot m=60$ kg/s인 엔진의 특성 속도 $c^*$는 몇 m/s일까요?",
+      "answer": 1666.7,
+      "tol": 0.02,
+      "unit": "m/s",
+      "explain": "$p_cA_t=5\\times10^6\\times0.02=100{,}000$ N이에요. $c^*=100{,}000/60\\approx1{,}667$ m/s예요."
+    },
+    {
+      "type": "num",
+      "q": "추력 계수 $C_F=1.45$, 연소실 압력 $p_c=10$ MPa, 목 면적 $A_t=0.03\\ \\text{m}^2$인 엔진의 추력은 몇 kN일까요?",
+      "answer": 435,
+      "tol": 0.02,
+      "unit": "kN",
+      "explain": "$F=C_Fp_cA_t=1.45\\times10\\times10^6\\times0.03=435{,}000$ N $=435$ kN이에요."
+    },
+    {
+      "type": "mc",
+      "q": "According to the passage, what does a low characteristic velocity usually suggest?",
+      "choices": [
+        "A problem with the combustion, such as a poor injector or uneven mixing.",
+        "A nozzle that is too large for the sea level.",
+        "A rocket that is flying too high.",
+        "A tank that holds too little propellant."
+      ],
+      "answer": 0,
+      "explain": "지문에서 특성 속도는 추진제와 연소 품질에 달려 있고, 인젝터가 나쁘거나 혼합이 고르지 않으면 낮아진다고 했어요. 노즐 문제는 추력 계수에서 나타나요."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "정적 시험에서 추력 840 kN, 연소실 압력 12 MPa, 목 면적 $0.04\\ \\text{m}^2$를 얻었어요. 이 엔진의 추력 계수 $C_F$는 얼마일까요? (숫자만 입력)",
+      "answer": 1.75,
+      "tol": 0.02,
+      "unit": "",
+      "explain": "$p_cA_t=12\\times10^6\\times0.04=480{,}000$ N이에요. $C_F=840{,}000/480{,}000=1.75$예요."
+    },
+    {
+      "type": "num",
+      "q": "특성 속도 $c^*=1{,}800$ m/s, 추력 계수 $C_F=1.55$인 엔진의 비추력은 몇 초일까요? ($g_0=9.80665\\ \\text{m/s}^2$)",
+      "answer": 284.5,
+      "tol": 0.02,
+      "unit": "s",
+      "explain": "$c=C_Fc^*=1.55\\times1800=2{,}790$ m/s이고, $I_{sp}=c/g_0=2790/9.80665\\approx284.5$ s예요."
+    },
+    {
+      "type": "mc",
+      "q": "같은 엔진이 해면에서 진공으로 올라갈 때, $c^*$와 $C_F$는 어떻게 변할까요? (연소 조건은 같다고 가정해요.)",
+      "choices": [
+        "$c^*$는 그대로이고 $C_F$는 커진다",
+        "$c^*$는 커지고 $C_F$는 그대로이다",
+        "둘 다 작아진다",
+        "$c^*$는 작아지고 $C_F$는 커진다"
+      ],
+      "answer": 0,
+      "explain": "$c^*$는 연소실의 성질이라 대기압과 무관해요. 반면 $p_a$가 줄면 압력 추력 항이 커져서 $C_F$가 올라가요. 그래서 비추력도 올라가요."
+    }
+  ],
+  "further": [
+    {
+      "title": "NASA Glenn — Rocket Thrust",
+      "url": "https://www.grc.nasa.gov/www/k-12/rocket/rktth1.html",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Characteristic velocity",
+      "url": "https://en.wikipedia.org/wiki/Characteristic_velocity",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Specific impulse",
+      "url": "https://en.wikipedia.org/wiki/Specific_impulse",
+      "lang": "en"
+    }
+  ]
+}
