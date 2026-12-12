@@ -1,0 +1,44 @@
+{
+  "day": 59,
+  "title": "고체 로켓 모터",
+  "title_en": "Solid Rocket Motors",
+  "level": 4,
+  "minutes": 22,
+  "summary": "연료와 산화제를 굳힌 고체 로켓 모터가 어떻게 타고, 그레인 모양이 추력 곡선을 어떻게 정하는지 배워요. 하이브리드 로켓도 만나요.",
+  "objectives": [
+    "연소 속도 법칙 $r=ap_c^n$과 압력 지수의 의미를 설명할 수 있다.",
+    "그레인 형상에 따른 점증형·중립형·점감형 추력 곡선을 구분할 수 있다.",
+    "연소 시간과 질량 유량을 계산하고 하이브리드 로켓의 특징을 설명할 수 있다."
+  ],
+  "vocab": [
+    {"en": "grain", "pron": "ɡreɪn", "pos": "n.", "ko": "(추진제) 그레인", "def": "the solid block of propellant inside a rocket motor", "ex": "The grain burns from the inner surface outward.", "ex_ko": "그레인은 안쪽 표면에서 바깥쪽으로 타 들어가요."},
+    {"en": "burn rate", "pron": "bɜːrn reɪt", "pos": "n.", "ko": "연소 속도", "def": "the speed at which a burning surface moves into the propellant", "ex": "The burn rate rises when chamber pressure increases.", "ex_ko": "연소실 압력이 오르면 연소 속도가 빨라져요."},
+    {"en": "casing", "pron": "ˈkeɪsɪŋ", "pos": "n.", "ko": "케이스, 외피", "def": "the strong outer shell that holds the propellant and pressure", "ex": "The steel casing must survive very high pressure.", "ex_ko": "강철 케이스는 매우 높은 압력을 견뎌야 해요."},
+    {"en": "web", "pron": "web", "pos": "n.", "ko": "(그레인의) 웨브, 연소 두께", "def": "the thickness of propellant that must burn before it is gone", "ex": "A thicker web gives a longer burn time.", "ex_ko": "웨브가 두꺼울수록 연소 시간이 길어요."},
+    {"en": "progressive", "pron": "prəˈɡresɪv", "pos": "adj.", "ko": "점증형의", "def": "increasing step by step over time", "ex": "A progressive grain produces more thrust as it burns.", "ex_ko": "점증형 그레인은 타면서 추력이 커져요."},
+    {"en": "regressive", "pron": "rɪˈɡresɪv", "pos": "adj.", "ko": "점감형의", "def": "decreasing step by step over time", "ex": "A regressive grain has less burning area near the end.", "ex_ko": "점감형 그레인은 끝 무렵에 연소 면적이 줄어요."},
+    {"en": "hybrid rocket", "pron": "ˈhaɪbrɪd ˈrɒkɪt", "pos": "n.", "ko": "하이브리드 로켓", "def": "a rocket that burns a solid fuel with a liquid or gas oxidizer", "ex": "A hybrid rocket can be shut down by closing a valve.", "ex_ko": "하이브리드 로켓은 밸브를 닫아 끌 수 있어요."},
+    {"en": "throttle", "pron": "ˈθrɒtl", "pos": "n. / v.", "ko": "추력 조절(하다)", "def": "to change the thrust of an engine by controlling its flow", "ex": "Engineers can throttle the engine down during landing.", "ex_ko": "착륙 중에는 엔진 추력을 낮출 수 있어요."}
+  ],
+  "reading": {
+    "title": "Solid and Hybrid Motors",
+    "en": "A solid rocket motor is simple in shape but careful in design. Inside a strong steel casing sits the grain, a hardened mixture of fuel and oxidizer. When an igniter lights the surface, the grain begins to burn layer by layer. The burn rate depends on pressure: when the chamber pressure rises, the surface retreats faster and more gas is produced.\n\nThe shape of the hole in the middle of the grain controls the thrust over time. A progressive design gives more thrust as the burning area grows, while a regressive design does the opposite. The thickness of propellant between the hole and the casing, called the web, decides how long the motor will burn. Once started, however, a solid motor cannot be switched off or throttled.\n\nA hybrid rocket tries to solve this problem. It stores a solid fuel in the chamber and sends a liquid oxidizer through it. If the valve closes, the flame stops. Hybrid rockets are therefore safer and easier to control, but the solid fuel burns slowly, and designers must work hard to reach high thrust.",
+    "ko": "고체 로켓 모터는 모양은 단순하지만 설계는 세심해야 해요. 튼튼한 강철 케이스 안에는 연료와 산화제를 굳힌 혼합물인 그레인이 들어 있어요. 점화기가 표면에 불을 붙이면 그레인은 한 겹씩 타 들어가요. 연소 속도는 압력에 달려 있어요. 연소실 압력이 오르면 표면이 더 빨리 후퇴하고 가스가 더 많이 만들어져요.\n\n그레인 가운데 구멍의 모양이 시간에 따른 추력을 정해요. 점증형 설계는 연소 면적이 커지면서 추력이 커지고, 점감형 설계는 그 반대예요. 구멍과 케이스 사이의 추진제 두께, 즉 웨브가 모터가 얼마나 오래 탈지를 정해요. 하지만 한번 시작하면 고체 모터는 끄거나 추력을 조절할 수 없어요.\n\n하이브리드 로켓은 이 문제를 풀어 보려는 시도예요. 연소실에 고체 연료를 넣어 두고 액체 산화제를 그 속으로 흘려 보내요. 밸브를 닫으면 불꽃이 멈춰요. 그래서 하이브리드 로켓은 더 안전하고 제어하기 쉽지만, 고체 연료가 천천히 타기 때문에 높은 추력을 내려면 설계자가 많은 노력을 해야 해요."
+  },
+  "quiz": [
+    {"type": "mc", "q": "고체 모터의 압력 지수 $n$이 안정한 연소를 위해 만족해야 하는 조건은 무엇일까요?", "choices": ["$n<1$", "$n=1$", "$n>1$", "$n$은 음수여야 한다"], "answer": 0, "explain": "$p_c\\propto(A_b/A_t)^{1/(1-n)}$이므로 $n<1$이어야 압력이 균형을 찾아요. $n\\ge1$이면 압력이 계속 올라 케이스가 위험해져요."},
+    {"type": "num", "q": "어떤 추진제의 연소 속도는 7 MPa에서 6.0 mm/s이고 $n=0.35$예요. 연소실 압력이 14 MPa일 때 연소 속도는 얼마일까요?", "answer": 7.65, "tol": 0.02, "unit": "mm/s", "explain": "$r_2=6.0\\times(14/7)^{0.35}=6.0\\times2^{0.35}\\approx7.65$ mm/s예요."},
+    {"type": "ox", "q": "가운데에 원통형 구멍이 뚫린 그레인은 타면서 연소 면적이 커지므로 점증형 추력 곡선이 나온다.", "answer": true, "explain": "구멍이 넓어질수록 타는 면의 둘레가 커져서 $A_b$가 늘고 추력이 올라가요."},
+    {"type": "mc", "q": "According to the passage, why are hybrid rockets easier to control than solid motors?", "choices": ["Closing the oxidizer valve stops the flame.", "They use no fuel at all.", "Their steel casing is much thinner.", "They always burn faster than solid motors."], "answer": 0, "explain": "지문에서 하이브리드 로켓은 산화제 밸브를 닫으면 불꽃이 멈추기 때문에 안전하고 제어하기 쉽다고 했어요."}
+  ],
+  "test": [
+    {"type": "num", "q": "연소 표면적 $A_b$가 1.5배로 늘었어요. 노즐 목 면적과 $n=0.4$는 그대로일 때, 평형 연소실 압력은 몇 배가 될까요? (숫자만 입력)", "answer": 1.97, "tol": 0.02, "unit": "배", "explain": "$p_c\\propto(A_b/A_t)^{1/(1-n)}$이므로 $1.5^{1/0.6}=1.5^{1.667}\\approx1.97$배예요."},
+    {"type": "num", "q": "웨브 두께가 0.25 m이고 평균 연소 속도가 5 mm/s일 때, 연소 시간은 몇 초일까요?", "answer": 50, "tol": 0.02, "unit": "s", "explain": "$t_b=\\text{web}/r=0.25\\text{ m}/0.005\\text{ m/s}=50$ s예요."},
+    {"type": "mc", "q": "하이브리드 로켓이 고체 모터보다 가지는 가장 큰 장점은 무엇일까요?", "choices": ["산화제 흐름을 조절해 추력을 줄이거나 끌 수 있다.", "연소 속도가 항상 훨씬 빠르다.", "케이스가 필요 없다.", "연료가 액체라서 보관이 어렵다."], "answer": 0, "explain": "산화제 밸브를 닫으면 불이 꺼지고, 열면 추력을 조절할 수 있어요. 연료가 천천히 타는 것은 오히려 단점이에요."}
+  ],
+  "further": [
+    {"title": "NASA Glenn — Solid Rocket Engine", "url": "https://www.grc.nasa.gov/www/k-12/rocket/srockth.html", "lang": "en"},
+    {"title": "Wikipedia — Solid-propellant rocket", "url": "https://en.wikipedia.org/wiki/Solid-propellant_rocket", "lang": "en"},
+    {"title": "Wikipedia — Hybrid-propellant rocket", "url": "https://en.wikipedia.org/wiki/Hybrid-propellant_rocket", "lang": "en"}
+  ]
+}
