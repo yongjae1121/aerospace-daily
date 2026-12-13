@@ -1,0 +1,177 @@
+{
+  "day": 60,
+  "title": "액체 로켓 엔진의 구성",
+  "title_en": "Anatomy of a Liquid Rocket Engine",
+  "level": 4,
+  "minutes": 22,
+  "summary": "탱크·밸브·인젝터·연소실·노즐로 이어지는 액체 로켓 엔진의 구성과 점화 방식을 따라가며, 인젝터 구멍 크기를 직접 계산해 봐요.",
+  "objectives": [
+    "액체 로켓 엔진의 주요 구성 요소와 역할을 순서대로 설명할 수 있다.",
+    "인젝터 유량식 $\\dot m=C_dA\\sqrt{2\\rho\\Delta p}$를 이용해 구멍 크기와 유량을 계산할 수 있다.",
+    "점화 방식과 하드 스타트가 생기는 이유를 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "injector",
+      "pron": "ɪnˈdʒektər",
+      "pos": "n.",
+      "ko": "인젝터, 분사기",
+      "def": "a plate with many small holes that sprays propellants into the combustion chamber",
+      "ex": "The injector breaks the liquid into tiny droplets.",
+      "ex_ko": "인젝터는 액체를 작은 방울로 쪼개요."
+    },
+    {
+      "en": "valve",
+      "pron": "vælv",
+      "pos": "n.",
+      "ko": "밸브",
+      "def": "a device that opens or closes to control the flow of a fluid",
+      "ex": "The engine starts when the main valve opens.",
+      "ex_ko": "주 밸브가 열리면 엔진이 시동돼요."
+    },
+    {
+      "en": "feed line",
+      "pron": "fiːd laɪn",
+      "pos": "n.",
+      "ko": "공급 배관",
+      "def": "a pipe that carries propellant from the tank to the engine",
+      "ex": "A leak in the feed line can stop the engine.",
+      "ex_ko": "공급 배관이 새면 엔진이 멈출 수 있어요."
+    },
+    {
+      "en": "atomize",
+      "pron": "ˈætəmaɪz",
+      "pos": "v.",
+      "ko": "미립화하다",
+      "def": "to break a liquid into very small droplets",
+      "ex": "The injector must atomize the fuel before it burns.",
+      "ex_ko": "인젝터는 연료가 타기 전에 미립화해야 해요."
+    },
+    {
+      "en": "igniter",
+      "pron": "ɪɡˈnaɪtər",
+      "pos": "n.",
+      "ko": "점화기",
+      "def": "a device that starts a fire in an engine",
+      "ex": "The igniter produces a small flame at startup.",
+      "ex_ko": "점화기는 시동할 때 작은 불꽃을 만들어요."
+    },
+    {
+      "en": "manifold",
+      "pron": "ˈmænɪfoʊld",
+      "pos": "n.",
+      "ko": "매니폴드, 분배관",
+      "def": "a chamber that spreads a fluid evenly to many small openings",
+      "ex": "The manifold feeds hundreds of holes in the injector.",
+      "ex_ko": "매니폴드는 인젝터의 수백 개 구멍에 액체를 공급해요."
+    },
+    {
+      "en": "pressurant",
+      "pron": "ˈpreʃərənt",
+      "pos": "n.",
+      "ko": "가압가스",
+      "def": "a gas used to push propellant out of a tank",
+      "ex": "Helium is a common pressurant for rocket tanks.",
+      "ex_ko": "헬륨은 로켓 탱크의 흔한 가압가스예요."
+    },
+    {
+      "en": "hard start",
+      "pron": "hɑːrd stɑːrt",
+      "pos": "n.",
+      "ko": "하드 스타트(급격한 시동)",
+      "def": "a violent engine start caused by late ignition",
+      "ex": "A hard start can damage the chamber.",
+      "ex_ko": "하드 스타트는 연소실을 손상시킬 수 있어요."
+    }
+  ],
+  "reading": {
+    "title": "How a Liquid Engine Starts",
+    "en": "Starting a liquid rocket engine is a careful sequence, not a single push of a button. First, the pressurant pushes fuel and oxidizer through the feed lines toward the engine. A valve then opens, and the liquids flow into a manifold, which spreads them evenly across the injector.\n\nThe injector has hundreds of tiny holes. Its job is to atomize the liquids so that the droplets mix quickly and burn efficiently. If the pressure drop across the holes is too small, small changes in chamber pressure can disturb the flow, and the engine may become unstable.\n\nIgnition must happen at exactly the right moment. An igniter produces a flame before the main flow arrives, so the first propellant that enters is burned at once. If the flame is late, the chamber fills with unburned liquid, and when it finally lights, the pressure rises violently. Engineers call this event a hard start, and it can destroy an engine in a fraction of a second. For this reason, test teams repeat the start sequence many times on the ground before any flight.",
+    "ko": "액체 로켓 엔진의 시동은 버튼 한 번으로 끝나는 일이 아니라 신중하게 짜인 순서예요. 먼저 가압가스가 연료와 산화제를 공급 배관을 통해 엔진 쪽으로 밀어 보내요. 그다음 밸브가 열리면 액체가 매니폴드로 흘러 들어가고, 매니폴드는 그것을 인젝터 전체에 고르게 퍼뜨려요.\n\n인젝터에는 아주 작은 구멍이 수백 개 있어요. 인젝터의 일은 액체를 미립화해서 방울이 빠르게 섞이고 효율적으로 타게 하는 거예요. 구멍 앞뒤의 압력 강하가 너무 작으면 연소실 압력이 조금만 변해도 유량이 흔들리고, 엔진이 불안정해질 수 있어요.\n\n점화는 정확히 알맞은 순간에 일어나야 해요. 점화기는 주 유량이 도착하기 전에 불꽃을 만들어서, 처음 들어온 추진제가 곧바로 타게 해요. 불꽃이 늦으면 연소실에 타지 않은 액체가 가득 차고, 마침내 불이 붙을 때 압력이 폭발적으로 올라가요. 엔지니어들은 이것을 하드 스타트라고 부르며, 엔진은 눈 깜짝할 사이에 부서질 수 있어요. 그래서 시험팀은 비행 전에 지상에서 시동 순서를 수없이 반복해요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "인젝터가 하는 일로 가장 알맞지 않은 것은 무엇일까요?",
+      "choices": [
+        "추진제를 미립화해서 섞는다",
+        "추진제의 유량을 정한다",
+        "배기가스를 초음속으로 가속한다",
+        "연료와 산화제를 연소실 안에서 만나게 한다"
+      ],
+      "answer": 2,
+      "explain": "배기가스를 초음속으로 가속하는 것은 노즐의 역할이에요. 인젝터는 유량을 정하고 추진제를 미립화·혼합해요."
+    },
+    {
+      "type": "num",
+      "q": "추력 200 kN, 비추력 280 s인 엔진의 전체 추진제 질량 유량은 약 몇 kg/s일까요? ($g_0=9.81\\ \\text{m/s}^2$)",
+      "answer": 72.8,
+      "tol": 0.02,
+      "unit": "kg/s",
+      "explain": "$\\dot m=F/(I_{sp}g_0)=200000/(280\\times9.81)\\approx72.8$ kg/s예요."
+    },
+    {
+      "type": "ox",
+      "q": "인젝터의 압력 강하를 너무 작게 설계하면 연소실 압력이 흔들릴 때 유량도 함께 흔들려 연소 불안정이 생기기 쉽다.",
+      "answer": true,
+      "explain": "압력 강하가 작으면 연소실 압력 변화가 유량에 크게 영향을 줘요. 그래서 보통 $p_c$의 15~25%를 압력 강하로 잡아요."
+    },
+    {
+      "type": "mc",
+      "q": "According to the passage, why is a hard start dangerous?",
+      "choices": [
+        "Unburned liquid fills the chamber and then ignites violently.",
+        "The injector holes become too large.",
+        "The pressurant runs out of the tank.",
+        "The nozzle throat closes completely."
+      ],
+      "answer": 0,
+      "explain": "지문에 따르면 점화가 늦으면 타지 않은 액체가 연소실에 가득 찼다가 한꺼번에 타서 압력이 폭발적으로 오르기 때문에 위험해요."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "액체산소($\\rho=1141\\ \\text{kg/m}^3$)가 지름 2 mm인 인젝터 구멍 하나를 통과해요. 압력 강하는 1.2 MPa, $C_d=0.7$이에요. 이 구멍의 질량 유량은 약 몇 kg/s일까요?",
+      "answer": 0.115,
+      "tol": 0.02,
+      "unit": "kg/s",
+      "explain": "$A=\\pi(0.002)^2/4=3.14\\times10^{-6}\\ \\text{m}^2$예요. $\\dot m=C_dA\\sqrt{2\\rho\\Delta p}=0.7\\times3.14\\times10^{-6}\\times\\sqrt{2\\times1141\\times1.2\\times10^6}\\approx0.115$ kg/s예요."
+    },
+    {
+      "type": "mc",
+      "q": "하드 스타트를 막기 위한 시동 순서의 원칙으로 가장 알맞은 것은 무엇일까요?",
+      "choices": [
+        "불씨를 먼저 만들고 추진제를 나중에 넣는다",
+        "추진제를 먼저 가득 채우고 불씨를 나중에 만든다",
+        "산화제만 먼저 가득 채운다",
+        "점화기를 끄고 시동한다"
+      ],
+      "answer": 0,
+      "explain": "불씨가 이미 있는 곳으로 추진제가 천천히 들어가야 부드럽게 타요. 추진제가 먼저 차면 한꺼번에 타서 하드 스타트가 돼요."
+    },
+    {
+      "type": "ox",
+      "q": "연료와 산화제를 한 탱크에 미리 섞어 두면 안전하고 편리하므로 액체 엔진에서는 보통 그렇게 한다.",
+      "answer": false,
+      "explain": "미리 섞어 두면 작은 불꽃에도 탱크 전체가 폭발할 수 있어요. 그래서 따로 담았다가 연소실에서만 만나게 해요."
+    }
+  ],
+  "further": [
+    {
+      "title": "NASA Glenn — Liquid Rocket Engine",
+      "url": "https://www.grc.nasa.gov/www/k-12/rocket/lrockth.html",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Liquid-propellant rocket",
+      "url": "https://en.wikipedia.org/wiki/Liquid-propellant_rocket",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Rocket engine",
+      "url": "https://en.wikipedia.org/wiki/Rocket_engine",
+      "lang": "en"
+    }
+  ]
+}
