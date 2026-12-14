@@ -1,0 +1,44 @@
+{
+  "day": 61,
+  "title": "추진제 조합",
+  "title_en": "Propellant Combinations",
+  "level": 4,
+  "minutes": 20,
+  "summary": "케로신, 액체수소, 메탄, 하이퍼골릭까지 추진제 조합의 장단점을 비교하고, 혼합비로 유량과 탱크 부피를 계산해 봐요.",
+  "objectives": [
+    "추진제를 고르는 기준(비추력, 밀도, 저장성, 취급)을 설명할 수 있다.",
+    "LOX/케로신, LOX/LH2, LOX/메탄, 하이퍼골릭 조합의 특징을 비교할 수 있다.",
+    "혼합비 O/F로 산화제·연료의 유량과 탱크 부피를 계산할 수 있다."
+  ],
+  "vocab": [
+    {"en": "hypergolic", "pron": "ˌhaɪpərˈɡɒlɪk", "pos": "adj.", "ko": "자연 발화하는", "def": "describing propellants that ignite on contact with each other", "ex": "Hypergolic propellants need no igniter.", "ex_ko": "하이퍼골릭 추진제는 점화기가 필요 없어요."},
+    {"en": "storable", "pron": "ˈstɔːrəbl", "pos": "adj.", "ko": "저장 가능한", "def": "able to be kept as a liquid at normal temperature for a long time", "ex": "Storable propellants suit long space missions.", "ex_ko": "저장성 추진제는 긴 우주 임무에 알맞아요."},
+    {"en": "bipropellant", "pron": "ˌbaɪˈprɒpələnt", "pos": "n.", "ko": "이원 추진제", "def": "a rocket propellant made of a separate fuel and oxidizer", "ex": "Most large engines burn a bipropellant.", "ex_ko": "대형 엔진 대부분은 이원 추진제를 태워요."},
+    {"en": "mixture ratio", "pron": "ˈmɪkstʃər ˈreɪʃioʊ", "pos": "n.", "ko": "혼합비", "def": "the mass of oxidizer divided by the mass of fuel", "ex": "The mixture ratio of this engine is about six.", "ex_ko": "이 엔진의 혼합비는 약 6이에요."},
+    {"en": "methane", "pron": "ˈmeθeɪn", "pos": "n.", "ko": "메탄", "def": "a light gas used as a rocket fuel when cooled to a liquid", "ex": "Methane burns cleaner than kerosene.", "ex_ko": "메탄은 케로신보다 깨끗하게 타요."},
+    {"en": "hydrazine", "pron": "ˈhaɪdrəziːn", "pos": "n.", "ko": "하이드라진", "def": "a toxic liquid fuel used in many spacecraft thrusters", "ex": "Hydrazine is common in satellite thrusters.", "ex_ko": "하이드라진은 위성 추력기에 흔히 쓰여요."},
+    {"en": "coking", "pron": "ˈkoʊkɪŋ", "pos": "n.", "ko": "코킹, 탄소 침적", "def": "the buildup of carbon deposits inside a hot engine", "ex": "Coking can block narrow cooling channels.", "ex_ko": "코킹은 좁은 냉각 유로를 막을 수 있어요."},
+    {"en": "toxic", "pron": "ˈtɒksɪk", "pos": "adj.", "ko": "독성이 있는", "def": "poisonous and harmful to living things", "ex": "Toxic fuels require special protective suits.", "ex_ko": "독성 연료는 특별한 방호복이 필요해요."}
+  ],
+  "reading": {
+    "title": "Choosing What to Burn",
+    "en": "Choosing a propellant is one of the first and hardest decisions in rocket design. Engineers who want a long-lived satellite often pick a storable hypergolic pair, because it ignites on contact and can wait in the tank for years. The price is a lower efficiency and a toxic fuel, so ground crews must wear protective suits when they handle hydrazine.\n\nLarge launch vehicles prefer other bipropellant combinations. Kerosene is dense and cheap, but burning it leaves soot, and coking can damage an engine that is meant to fly again. Liquid hydrogen gives the best performance, yet it fills a huge tank. Methane sits between these two choices, which is why many new reusable engines use it.\n\nIn every case, the mixture ratio matters. A designer does not simply choose the ratio that burns perfectly; instead, the team looks for the value that gives the best result for the whole vehicle, including tank size and cooling. No single propellant wins everywhere, and that is why rockets with different missions burn different things.",
+    "ko": "추진제를 고르는 일은 로켓 설계에서 가장 먼저, 그리고 가장 어려운 결정 중 하나예요. 오래 쓸 위성을 만드는 엔지니어는 저장성이 좋은 하이퍼골릭 조합을 고르는 경우가 많아요. 닿자마자 불이 붙고, 탱크 안에서 몇 년 동안도 기다릴 수 있기 때문이에요. 대가는 낮은 효율과 독성 연료예요. 그래서 지상 요원은 하이드라진을 다룰 때 방호복을 입어야 해요.\n\n대형 발사체는 다른 이원 추진제 조합을 선호해요. 케로신은 밀도가 높고 값이 싸지만, 타면서 그을음이 생겨서 다시 날아야 하는 엔진에는 코킹이 손상을 줄 수 있어요. 액체수소는 성능이 가장 좋지만 아주 큰 탱크를 채워요. 메탄은 이 두 선택의 중간에 있어서 새로 나오는 재사용 엔진 중에 메탄을 쓰는 것이 많아요.\n\n어떤 경우든 혼합비가 중요해요. 설계자는 완전히 타는 비율을 그냥 고르지 않아요. 대신 탱크 크기와 냉각까지 포함해서 발사체 전체에 가장 이득인 값을 찾아요. 모든 곳에서 이기는 추진제는 없고, 그래서 임무가 다른 로켓은 서로 다른 것을 태워요."
+  },
+  "quiz": [
+    {"type": "mc", "q": "액체수소 탱크가 같은 질량의 케로신 탱크보다 훨씬 커지는 가장 직접적인 이유는 무엇일까요?", "choices": ["액체수소의 밀도가 매우 낮기 때문", "액체수소의 비추력이 낮기 때문", "액체수소는 산화제가 필요 없기 때문", "액체수소는 독성이 강하기 때문"], "answer": 0, "explain": "액체수소의 밀도는 약 71 kg/m³로 케로신(약 810 kg/m³)보다 10배 이상 낮아요. 같은 질량이라도 부피가 훨씬 커져요."},
+    {"type": "num", "q": "LOX/메탄 엔진의 전체 추진제 질량 유량이 400 kg/s이고 혼합비 O/F는 3.6이에요. 액체산소 질량 유량은 약 몇 kg/s일까요?", "answer": 313, "tol": 0.02, "unit": "kg/s", "explain": "$\\dot m_o=\\dot m\\dfrac{O/F}{1+O/F}=400\\times\\dfrac{3.6}{4.6}\\approx313$ kg/s예요."},
+    {"type": "ox", "q": "하이퍼골릭 추진제는 서로 닿으면 저절로 불이 붙기 때문에 별도의 점화기 없이 여러 번 재점화하기 쉽다.", "answer": true, "explain": "닿으면 바로 점화되므로 밸브를 여는 것만으로 시동돼요. 그래서 재점화에 유리해요."},
+    {"type": "mc", "q": "Read the passage and answer.\n\"Hydrogen gives the highest specific impulse, but its density is so low that the tank must be very large. For this reason, hydrogen engines are most often used on upper stages.\"\nWhy are hydrogen engines usually used on upper stages?", "choices": ["Because hydrogen is cheaper than kerosene", "Because a very large tank is a heavier burden on a first stage", "Because hydrogen cannot be ignited on the ground", "Because upper stages need less specific impulse"], "answer": 1, "explain": "지문은 수소의 밀도가 낮아 탱크가 매우 커진다고 말해요. 크고 무거운 탱크를 첫 단이 들어 올리는 것은 부담이라서 상단에 쓰는 거예요. 수소가 더 싸다거나(A), 지상에서 점화할 수 없다거나(C), 상단이 비추력을 덜 필요로 한다는(D) 내용은 없어요."}
+  ],
+  "test": [
+    {"type": "num", "q": "LOX($1141\\ \\text{kg/m}^3$)와 액체 메탄($422\\ \\text{kg/m}^3$)을 O/F = 3.6으로 쓰는 추진제 50톤을 싣는 데 필요한 전체 탱크 부피는 약 몇 m³일까요?", "answer": 60.05, "tol": 0.02, "unit": "m³", "explain": "혼합 밀도는 $\\rho=\\dfrac{1+O/F}{O/F/\\rho_o+1/\\rho_f}=\\dfrac{4.6}{3.6/1141+1/422}\\approx833$ kg/m³예요. $V=50000/833\\approx60.0\\ \\text{m}^3$예요. 산화제와 연료로 나눠 계산해도 $39{,}130/1141+10{,}870/422\\approx34.3+25.8\\approx60.1\\ \\text{m}^3$로 같아요."},
+    {"type": "mc", "q": "수소와 산소의 이론 혼합비(화학량론비)는 O/F = 8인데도 실제 LOX/LH2 엔진은 약 6으로 운전해요. 그 이유로 가장 알맞은 것은 무엇일까요?", "choices": ["연료를 더 넣으면 배기가스의 평균 분자량이 낮아져 비추력이 올라가기 때문", "산소가 너무 비싸기 때문", "O/F = 8에서는 불이 붙지 않기 때문", "수소가 많으면 밀도가 높아지기 때문"], "answer": 0, "explain": "연료(수소)를 과잉으로 넣으면 가벼운 수소가 배기에 남아 평균 분자량이 낮아지고 배기 속도와 비추력이 올라요. 밀도는 오히려 낮아져요."},
+    {"type": "mc", "q": "케로신 엔진을 재사용하려 할 때 특별히 신경 써야 하는 문제는 무엇일까요?", "choices": ["연소 후 그을음이 쌓이는 코킹", "극저온 때문에 배관이 얼어붙는 문제", "점화기가 없어서 시동할 수 없는 문제", "밀도가 너무 낮아서 탱크가 커지는 문제"], "answer": 0, "explain": "케로신은 탈 때 그을음이 생겨서 엔진 내부, 특히 좁은 냉각 유로에 쌓이는 코킹이 재사용 때 문제가 돼요. 케로신은 극저온이 아니고 밀도도 높아요."}
+  ],
+  "further": [
+    {"title": "NASA Glenn — Rocket Propellants", "url": "https://www.grc.nasa.gov/www/k-12/rocket/rktpropl.html", "lang": "en"},
+    {"title": "Wikipedia — Rocket propellant", "url": "https://en.wikipedia.org/wiki/Rocket_propellant", "lang": "en"},
+    {"title": "Wikipedia — Hypergolic propellant", "url": "https://en.wikipedia.org/wiki/Hypergolic_propellant", "lang": "en"}
+  ]
+}
