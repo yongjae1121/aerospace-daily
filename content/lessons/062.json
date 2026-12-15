@@ -1,0 +1,179 @@
+{
+  "day": 62,
+  "title": "극저온 추진제",
+  "title_en": "Cryogenic Propellants",
+  "level": 4,
+  "minutes": 20,
+  "summary": "액체산소·액체수소가 왜 계속 끓어 넘치는지, 단열과 칠다운, 과냉각 추진제로 어떻게 다루는지 숫자로 배워요.",
+  "objectives": [
+    "극저온 추진제의 끓는점과 보일오프가 생기는 이유를 설명할 수 있다.",
+    "열 유입량과 증발열로 보일오프 손실을 어림 계산할 수 있다.",
+    "단열, 칠다운, 과냉각 추진제의 목적을 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "cryogenic",
+      "pron": "ˌkraɪəˈdʒɛnɪk",
+      "pos": "adj.",
+      "ko": "극저온의",
+      "def": "relating to very low temperatures, usually below minus 150 degrees Celsius",
+      "ex": "Cryogenic fuels must be kept extremely cold.",
+      "ex_ko": "극저온 연료는 아주 차갑게 유지해야 해요."
+    },
+    {
+      "en": "boiling point",
+      "pron": "ˈbɔɪlɪŋ pɔɪnt",
+      "pos": "n.",
+      "ko": "끓는점",
+      "def": "the temperature at which a liquid turns into a gas",
+      "ex": "The boiling point of liquid hydrogen is about 20 kelvin.",
+      "ex_ko": "액체수소의 끓는점은 약 20 켈빈이에요."
+    },
+    {
+      "en": "boil-off",
+      "pron": "ˈbɔɪl ɒf",
+      "pos": "n.",
+      "ko": "보일오프, 증발 손실",
+      "def": "the loss of liquid that turns into gas because heat enters a tank",
+      "ex": "Boil-off wastes propellant while a rocket waits on the pad.",
+      "ex_ko": "보일오프는 로켓이 발사대에서 기다리는 동안 추진제를 낭비해요."
+    },
+    {
+      "en": "insulation",
+      "pron": "ˌɪnsjəˈleɪʃn",
+      "pos": "n.",
+      "ko": "단열(재)",
+      "def": "material that slows the flow of heat",
+      "ex": "Thick foam insulation covers the cold tank.",
+      "ex_ko": "두꺼운 단열 폼이 차가운 탱크를 덮고 있어요."
+    },
+    {
+      "en": "chilldown",
+      "pron": "ˈtʃɪl daʊn",
+      "pos": "n.",
+      "ko": "칠다운, 예냉",
+      "def": "the process of cooling hot metal parts before cold liquid flows through them",
+      "ex": "Chilldown of the feed line takes several minutes.",
+      "ex_ko": "공급 배관의 칠다운은 몇 분이 걸려요."
+    },
+    {
+      "en": "subcooled",
+      "pron": "sʌbˈkuːld",
+      "pos": "adj.",
+      "ko": "과냉각된",
+      "def": "cooled to a temperature below the normal boiling point while still liquid",
+      "ex": "Subcooled oxygen is denser than oxygen at its boiling point.",
+      "ex_ko": "과냉각된 산소는 끓는점의 산소보다 밀도가 높아요."
+    },
+    {
+      "en": "vapor",
+      "pron": "ˈveɪpər",
+      "pos": "n.",
+      "ko": "증기",
+      "def": "the gas form of a substance that is normally a liquid",
+      "ex": "Cold vapor leaves the tank through a relief valve.",
+      "ex_ko": "차가운 증기가 안전 밸브로 빠져나가요."
+    },
+    {
+      "en": "vent",
+      "pron": "vɛnt",
+      "pos": "v. / n.",
+      "ko": "배출하다, 배출구",
+      "def": "to let gas escape from a closed space",
+      "ex": "The crew must vent the tank to lower its pressure.",
+      "ex_ko": "요원들은 압력을 낮추려고 탱크를 배기해야 해요."
+    }
+  ],
+  "reading": {
+    "title": "Keeping Rocket Fuel Cold",
+    "en": "Liquid hydrogen and liquid oxygen are called cryogenic propellants because they exist as liquids only at extremely low temperatures. The boiling point of hydrogen is about twenty kelvin, so even a small amount of heat makes it turn into vapor. This slow loss, known as boil-off, is a constant problem while a rocket waits on the launch pad.\n\nEngineers fight it in several ways. A thick layer of insulation slows the heat that enters through the tank wall. When pressure rises because of the growing vapor, crews vent the tank so that it does not burst. Before loading begins, they perform a careful chilldown of the pipes and pumps; if hot metal touched the liquid suddenly, a large part of the propellant would evaporate in a moment.\n\nSome teams go one step further and use subcooled oxygen. Because the liquid is colder than its normal boiling point, it is denser, and a tank of the same size can hold more mass. The method gives the rocket extra performance, but the ground crew must then load the propellant very close to the launch time.",
+    "ko": "액체수소와 액체산소는 아주 낮은 온도에서만 액체로 존재하기 때문에 극저온 추진제라고 불러요. 수소의 끓는점은 약 20 켈빈이어서, 열이 조금만 들어와도 증기로 변해요. 보일오프라고 하는 이 느린 손실은 로켓이 발사대에서 기다리는 동안 계속되는 문제예요.\n\n엔지니어들은 여러 방법으로 이에 맞서요. 두꺼운 단열층이 탱크 벽으로 들어오는 열을 늦춰요. 증기가 늘어서 압력이 올라가면 요원들이 탱크가 터지지 않도록 배기해요. 주입을 시작하기 전에는 배관과 펌프를 조심스럽게 칠다운해요. 뜨거운 금속이 갑자기 액체에 닿으면 추진제의 많은 부분이 순식간에 증발해 버리기 때문이에요.\n\n일부 팀은 한 걸음 더 나아가 과냉각된 산소를 써요. 액체가 정상 끓는점보다 더 차가워서 밀도가 높기 때문에, 같은 크기의 탱크에 더 많은 질량을 담을 수 있어요. 이 방법은 로켓에 추가 성능을 주지만, 그만큼 지상 요원은 발사 시각에 아주 가깝게 추진제를 주입해야 해요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "액체수소 탱크가 발사 전에 계속 증기를 내보내야 하는 가장 근본적인 이유는 무엇일까요?",
+      "choices": [
+        "외부 열이 계속 들어와 끓는점이 매우 낮은 수소를 증발시키기 때문",
+        "수소가 탱크 안에서 스스로 연소하기 때문",
+        "수소의 밀도가 너무 높아 탱크가 터지기 때문",
+        "수소는 증기가 되어야만 엔진에서 쓰이기 때문"
+      ],
+      "answer": 0,
+      "explain": "수소는 끓는점이 약 20 K라 주변과 온도 차가 매우 커요. 단열해도 들어오는 열이 조금씩 수소를 증발시키고, 압력이 오르면 배출해야 해요."
+    },
+    {
+      "type": "num",
+      "q": "액체산소 탱크로 평균 2000 W의 열이 들어와요. 액체산소의 증발열을 213 kJ/kg이라 할 때, 한 시간 동안 증발하는 산소는 약 몇 kg일까요? (모든 열이 증발에 쓰인다고 가정)",
+      "answer": 33.8,
+      "tol": 0.02,
+      "unit": "kg",
+      "explain": "$\\dot m=\\dot Q/h_{fg}=2000/213000\\approx9.39\\times10^{-3}$ kg/s예요. 1시간은 3600 s이므로 $9.39\\times10^{-3}\\times3600\\approx33.8$ kg이에요."
+    },
+    {
+      "type": "ox",
+      "q": "칠다운은 추진제를 넣기 전에 뜨거운 금속 배관과 탱크를 식히는 과정으로, 이 과정에서 추진제 일부가 증발해 사라진다.",
+      "answer": true,
+      "explain": "뜨거운 금속이 극저온 액체에 닿으면 금속이 내놓는 열이 액체를 증발시켜요. 그래서 칠다운 때 추진제를 일부 쓰게 돼요."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage and answer.\n\"Subcooled oxygen is colder than its normal boiling point, so it is denser. A tank of the same size can therefore hold more oxygen, but it must be loaded close to launch time.\"\nWhy must subcooled oxygen be loaded close to launch time?",
+      "choices": [
+        "Because it warms up again if it waits too long",
+        "Because it is too cold to flow through pipes",
+        "Because it burns only at the moment of launch",
+        "Because denser liquid needs a bigger tank"
+      ],
+      "answer": 0,
+      "explain": "지문은 과냉각 산소가 같은 크기의 탱크에 더 많이 들어간다고 말하고, 발사 시각 가까이 주입해야 한다고 해요. 기다리면 열이 들어와 다시 데워지기 때문에 이 이점이 사라져요. 다른 보기는 지문에 근거가 없어요."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "질량 150 kg인 금속 배관을 293 K에서 90 K까지 식혀요. 평균 비열은 0.4 kJ/(kg·K), 액체산소의 증발열은 213 kJ/kg이고, 금속이 내놓는 열이 모두 LOX를 증발시킨다고 가정해요. 증발하는 LOX는 약 몇 kg일까요?",
+      "answer": 57.2,
+      "tol": 0.02,
+      "unit": "kg",
+      "explain": "$Q=mc\\Delta T=150\\times0.4\\times203=12{,}180$ kJ예요. $m_{\\text{LOX}}=12{,}180/213\\approx57.2$ kg이에요."
+    },
+    {
+      "type": "num",
+      "q": "부피 30 m³인 탱크에 정상 끓는점의 LOX(1141 kg/m³)를 채우는 대신 과냉각해서 밀도가 1250 kg/m³가 되었다고 해요. 더 실을 수 있는 LOX는 약 몇 kg일까요?",
+      "answer": 3270,
+      "tol": 0.02,
+      "unit": "kg",
+      "explain": "$\\Delta m=V(\\rho_2-\\rho_1)=30\\times(1250-1141)=30\\times109=3270$ kg이에요. 약 9.6% 더 싣는 셈이에요."
+    },
+    {
+      "type": "mc",
+      "q": "극저온 탱크의 다층 단열재(MLI)가 주로 줄이는 열 전달 방식은 무엇일까요?",
+      "choices": [
+        "복사",
+        "음파",
+        "중력",
+        "자기장"
+      ],
+      "answer": 0,
+      "explain": "얇고 반짝이는 막을 여러 겹 쌓으면 복사로 들어오는 열이 반사돼요. 우주처럼 진공이라 대류가 없는 곳에서 특히 효과적이에요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Cryogenics",
+      "url": "https://en.wikipedia.org/wiki/Cryogenics",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Liquid hydrogen",
+      "url": "https://en.wikipedia.org/wiki/Liquid_hydrogen",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Boil-off gas",
+      "url": "https://en.wikipedia.org/wiki/Boil-off_gas",
+      "lang": "en"
+    }
+  ]
+}
