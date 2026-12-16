@@ -1,0 +1,188 @@
+{
+  "day": 63,
+  "title": "가압식 엔진과 터보펌프",
+  "title_en": "Pressure-Fed Engines and Turbopumps",
+  "level": 4,
+  "minutes": 22,
+  "summary": "가스로 탱크를 누르는 가압식과, 터빈이 펌프를 돌리는 터보펌프 방식을 비교하고, 탱크 무게·펌프 동력·캐비테이션을 숫자로 따져 봐요.",
+  "objectives": [
+    "가압식과 펌프 공급식의 장단점을 탱크 질량과 연결해 설명할 수 있다.",
+    "터보펌프의 구성(터빈·축·펌프)과 펌프 동력을 계산할 수 있다.",
+    "캐비테이션이 생기는 조건과 이를 막는 방법을 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "pressure-fed",
+      "pron": "ˈprɛʃər fɛd",
+      "pos": "adj.",
+      "ko": "가압식의",
+      "def": "using gas pressure in the tank to push propellant into the engine",
+      "ex": "The small spacecraft used a pressure-fed engine with no pumps.",
+      "ex_ko": "그 작은 우주선은 펌프가 없는 가압식 엔진을 썼어요."
+    },
+    {
+      "en": "turbopump",
+      "pron": "ˈtɜːrboʊ pʌmp",
+      "pos": "n.",
+      "ko": "터보펌프",
+      "def": "a pump driven by a turbine, used to move propellants at high pressure",
+      "ex": "The turbopump spins at tens of thousands of revolutions per minute.",
+      "ex_ko": "터보펌프는 분당 수만 회전으로 돌아요."
+    },
+    {
+      "en": "pump",
+      "pron": "pʌmp",
+      "pos": "n. / v.",
+      "ko": "펌프; 퍼 올리다",
+      "def": "a machine that raises the pressure of a liquid and moves it",
+      "ex": "The pump forces fuel into the combustion chamber.",
+      "ex_ko": "펌프는 연료를 연소실로 밀어 넣어요."
+    },
+    {
+      "en": "turbine",
+      "pron": "ˈtɜːrbaɪn",
+      "pos": "n.",
+      "ko": "터빈",
+      "def": "a machine with blades that spins when hot gas or liquid flows through it",
+      "ex": "Hot gas flows through the turbine and makes the shaft rotate.",
+      "ex_ko": "뜨거운 가스가 터빈을 지나며 축을 돌려요."
+    },
+    {
+      "en": "impeller",
+      "pron": "ɪmˈpɛlər",
+      "pos": "n.",
+      "ko": "임펠러",
+      "def": "the rotating part of a pump that throws liquid outward",
+      "ex": "The impeller adds speed to the liquid as it spins.",
+      "ex_ko": "임펠러는 돌면서 액체에 속도를 더해요."
+    },
+    {
+      "en": "cavitation",
+      "pron": "ˌkævɪˈteɪʃən",
+      "pos": "n.",
+      "ko": "캐비테이션",
+      "def": "the formation of vapor bubbles in a liquid when its pressure drops too low",
+      "ex": "Cavitation can damage the blades of a pump.",
+      "ex_ko": "캐비테이션은 펌프 날개를 손상시킬 수 있어요."
+    },
+    {
+      "en": "inducer",
+      "pron": "ɪnˈduːsər",
+      "pos": "n.",
+      "ko": "인듀서",
+      "def": "a slow axial stage in front of a pump that raises inlet pressure and resists cavitation",
+      "ex": "An inducer lets the main impeller turn faster without cavitation.",
+      "ex_ko": "인듀서 덕분에 메인 임펠러는 캐비테이션 없이 더 빨리 돌 수 있어요."
+    },
+    {
+      "en": "bubble",
+      "pron": "ˈbʌbəl",
+      "pos": "n.",
+      "ko": "기포",
+      "def": "a small round pocket of gas or vapor inside a liquid",
+      "ex": "A vapor bubble collapses with a small shock wave.",
+      "ex_ko": "증기 기포는 작은 충격파를 내며 찌그러져요."
+    },
+    {
+      "en": "shaft",
+      "pron": "ʃæft",
+      "pos": "n.",
+      "ko": "축",
+      "def": "a long rotating rod that carries power from one part to another",
+      "ex": "One shaft connects the turbine to the pump.",
+      "ex_ko": "하나의 축이 터빈과 펌프를 연결해요."
+    }
+  ],
+  "reading": {
+    "title": "Two Ways to Feed an Engine",
+    "en": "A small spacecraft engine and a large rocket engine solve the same problem in different ways. The spacecraft engine is often pressure-fed: a tank of helium pushes the propellants toward the chamber, and no moving parts are needed. This design is simple and reliable, but the tanks must be strong enough to hold high pressure, so they become heavy when the vehicle is large.\n\nA big launch vehicle therefore keeps its tanks at low pressure and uses a turbopump instead. A turbine, driven by hot gas, turns a shaft, and the shaft spins a pump. Inside the pump, an impeller throws the liquid outward and raises its pressure by many megapascals. The device is small, yet it may use as much power as dozens of cars.\n\nThe weakest point is the pump inlet. If the pressure there falls below the vapor pressure, tiny bubbles appear, and the effect is called cavitation. When the bubbles collapse, they hit the metal like small hammers. To reduce the risk, engineers place an inducer in front of the main impeller. It raises the pressure gently, so that the pump can run fast without damage.",
+    "ko": "작은 우주선 엔진과 큰 로켓 엔진은 같은 문제를 서로 다른 방법으로 풀어요. 우주선 엔진은 흔히 가압식이에요. 헬륨 탱크가 추진제를 연소실 쪽으로 밀어 주고, 움직이는 부품이 필요 없어요. 이 설계는 단순하고 믿음직하지만, 탱크가 높은 압력을 견뎌야 하므로 발사체가 커지면 무거워져요.\n\n그래서 큰 발사체는 탱크를 저압으로 유지하고 대신 터보펌프를 써요. 뜨거운 가스가 돌리는 터빈이 축을 돌리고, 그 축이 펌프를 돌려요. 펌프 안에서는 임펠러가 액체를 바깥으로 던져 압력을 수 메가파스칼이나 올려요. 장치는 작지만 자동차 수십 대만큼의 동력을 쓸 수도 있어요.\n\n가장 약한 곳은 펌프 입구예요. 거기서 압력이 증기압 아래로 떨어지면 작은 기포가 생기는데, 이 현상이 캐비테이션이에요. 기포가 터질 때는 작은 망치처럼 금속을 때려요. 위험을 줄이려고 엔지니어들은 메인 임펠러 앞에 인듀서를 달아요. 인듀서가 압력을 부드럽게 올려 주기 때문에 펌프가 손상 없이 빠르게 돌 수 있어요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "큰 1단 로켓이 가압식 대신 터보펌프를 쓰는 가장 큰 이유는 무엇일까요?",
+      "choices": [
+        "탱크를 저압으로 유지해 탱크 질량을 크게 줄일 수 있기 때문",
+        "펌프가 추진제를 더 차갑게 만들어 주기 때문",
+        "가압식은 연소실 압력을 만들 수 없기 때문",
+        "터보펌프는 추진제를 쓰지 않기 때문"
+      ],
+      "answer": 0,
+      "explain": "탱크 벽 질량은 압력에 비례($m=\\tfrac32\\rho pV/\\sigma$)해요. 가압식은 탱크가 연소실 압력보다 높은 압력을 견뎌야 하므로 큰 로켓에서는 너무 무거워져요. 펌프를 쓰면 탱크는 저압으로 가볍게 만들 수 있어요."
+    },
+    {
+      "type": "num",
+      "q": "액체산소(밀도 1141 kg/m³)를 질량 유량 200 kg/s로 12 MPa 올려 보내는 펌프가 있어요. 효율이 0.75라면 필요한 동력은 약 몇 MW일까요? ($P=\\dot m\\,\\Delta p/(\\rho\\,\\eta)$)",
+      "answer": 2.8,
+      "tol": 0.02,
+      "unit": "MW",
+      "explain": "$P=\\dfrac{200\\times12\\times10^{6}}{1141\\times0.75}\\approx2.80\\times10^{6}$ W예요. 즉 약 2.80 MW예요."
+    },
+    {
+      "type": "ox",
+      "q": "캐비테이션은 펌프 입구의 압력이 그 온도의 증기압보다 낮아질 때 기포가 생기는 현상이에요.",
+      "answer": true,
+      "explain": "맞아요. 압력이 증기압 아래로 떨어지면 액체가 국소적으로 끓어 증기 기포가 생기고, 이 기포가 터지면서 펌프 날개를 손상시켜요."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage and answer.\n\"An inducer is placed in front of the main impeller. It raises the pressure gently, so that the pump can run fast without cavitation.\"\nWhat is the purpose of the inducer?",
+      "choices": [
+        "To let the main pump spin fast without cavitation",
+        "To cool the propellant below its boiling point",
+        "To burn the propellant before it enters the chamber",
+        "To make the tank walls thicker"
+      ],
+      "answer": 0,
+      "explain": "지문은 인듀서가 압력을 부드럽게 올려서 펌프가 캐비테이션 없이 빠르게 돌 수 있게 한다고 말해요. 나머지 보기는 지문에 없는 내용이에요."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "부피 0.5 m³인 구형 알루미늄 탱크(밀도 2800 kg/m³, 허용 응력 350 MPa)가 2 MPa의 압력을 견뎌야 해요. 얇은 벽 구형 탱크로 가정할 때 벽의 질량은 약 몇 kg일까요? ($m=\\tfrac32\\,\\rho\\,p\\,V/\\sigma$)",
+      "answer": 12.0,
+      "tol": 0.02,
+      "unit": "kg",
+      "explain": "$m=1.5\\times\\dfrac{2800\\times2\\times10^{6}\\times0.5}{350\\times10^{6}}=12.0$ kg예요."
+    },
+    {
+      "type": "mc",
+      "q": "터보펌프의 메인 임펠러 앞에 인듀서를 다는 주된 이유는 무엇일까요?",
+      "choices": [
+        "입구 압력을 조금 올려 캐비테이션 없이 펌프를 더 빠르게 돌리기 위해",
+        "추진제에 열을 더해 증발시키기 위해",
+        "펌프 출구 압력을 낮추기 위해",
+        "터빈의 회전 방향을 바꾸기 위해"
+      ],
+      "answer": 0,
+      "explain": "인듀서는 느린 축류형 날개로, 증기가 생기는 환경에서도 압력을 조금 올려 줘요. 덕분에 메인 임펠러가 캐비테이션 없이 높은 속도로 돌 수 있어요."
+    },
+    {
+      "type": "num",
+      "q": "액체수소(밀도 71 kg/m³)를 질량 유량 40 kg/s로 10 MPa 올려 보내는 펌프의 효율이 0.70이에요. 필요한 동력은 약 몇 MW일까요?",
+      "answer": 8.05,
+      "tol": 0.02,
+      "unit": "MW",
+      "explain": "$P=\\dfrac{40\\times10\\times10^{6}}{71\\times0.70}\\approx8.05\\times10^{6}$ W예요. 수소는 밀도가 낮아 부피 유량이 커서, 질량 유량이 작아도 큰 동력이 필요해요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Pressure-fed engine",
+      "url": "https://en.wikipedia.org/wiki/Pressure-fed_engine",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Turbopump",
+      "url": "https://en.wikipedia.org/wiki/Turbopump",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Cavitation",
+      "url": "https://en.wikipedia.org/wiki/Cavitation",
+      "lang": "en"
+    }
+  ]
+}
