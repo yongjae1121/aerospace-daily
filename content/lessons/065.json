@@ -1,0 +1,179 @@
+{
+  "day": 65,
+  "title": "다단 연소 사이클",
+  "title_en": "The Staged-Combustion Cycle",
+  "level": 4,
+  "minutes": 22,
+  "summary": "터빈을 돌린 가스를 주 연소실에서 끝까지 태우는 클로즈드 사이클의 원리, 높은 압력이라는 대가, 산화제 과잉과 연료 과잉의 차이를 RD-180과 RS-25로 배워요.",
+  "objectives": [
+    "다단 연소 사이클이 가스 발생기 사이클보다 비추력이 높은 이유를 설명할 수 있다.",
+    "터빈 입구(예연소기) 압력을 계산할 수 있다.",
+    "산화제 과잉과 연료 과잉 방식의 차이와 대표 엔진을 말할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "closed cycle",
+      "pron": "kloʊzd ˈsaɪkəl",
+      "pos": "n.",
+      "ko": "클로즈드 사이클",
+      "def": "an engine design in which turbine gas is sent on to the main chamber",
+      "ex": "A closed cycle wastes no propellant on the turbine.",
+      "ex_ko": "클로즈드 사이클은 터빈에 추진제를 낭비하지 않아요."
+    },
+    {
+      "en": "preburner",
+      "pron": "priːˈbɜːrnər",
+      "pos": "n.",
+      "ko": "예연소기",
+      "def": "a small combustor that burns part of the propellant before the main chamber",
+      "ex": "The preburner makes hot gas that drives the turbine.",
+      "ex_ko": "예연소기는 터빈을 돌리는 뜨거운 가스를 만들어요."
+    },
+    {
+      "en": "staged combustion",
+      "pron": "steɪdʒd kəmˈbʌstʃən",
+      "pos": "n.",
+      "ko": "다단 연소",
+      "def": "burning propellant in two steps, first in a preburner and then in the main chamber",
+      "ex": "Staged combustion gives high performance but needs very high pressure.",
+      "ex_ko": "다단 연소는 성능이 높지만 아주 높은 압력이 필요해요."
+    },
+    {
+      "en": "oxidizer-rich",
+      "pron": "ˈɒksɪdaɪzər rɪtʃ",
+      "pos": "adj.",
+      "ko": "산화제 과잉의",
+      "def": "containing more oxidizer than the ideal mixture needs",
+      "ex": "Oxidizer-rich gas can attack metal parts.",
+      "ex_ko": "산화제 과잉 가스는 금속 부품을 공격할 수 있어요."
+    },
+    {
+      "en": "corrosion",
+      "pron": "kəˈroʊʒən",
+      "pos": "n.",
+      "ko": "부식",
+      "def": "damage to metal caused by a chemical reaction",
+      "ex": "Hot oxygen can cause corrosion in a turbine.",
+      "ex_ko": "뜨거운 산소는 터빈에 부식을 일으킬 수 있어요."
+    },
+    {
+      "en": "hot gas",
+      "pron": "hɒt ɡæs",
+      "pos": "n.",
+      "ko": "고온 가스",
+      "def": "gas made by burning propellant, often used to spin a turbine",
+      "ex": "The hot gas leaves the turbine and enters the main chamber.",
+      "ex_ko": "고온 가스는 터빈을 나와 주 연소실로 들어가요."
+    },
+    {
+      "en": "metallurgy",
+      "pron": "ˈmɛtəlɜːrdʒi",
+      "pos": "n.",
+      "ko": "야금학",
+      "def": "the science and technology of metals and their properties",
+      "ex": "Advanced metallurgy made the Soviet oxygen-rich engines possible.",
+      "ex_ko": "발전된 야금학이 소련의 산화제 과잉 엔진을 가능하게 했어요."
+    },
+    {
+      "en": "pressure ratio",
+      "pron": "ˈprɛʃər ˈreɪʃioʊ",
+      "pos": "n.",
+      "ko": "압력비",
+      "def": "the inlet pressure divided by the outlet pressure",
+      "ex": "A higher pressure ratio lets the turbine extract more power.",
+      "ex_ko": "압력비가 높을수록 터빈은 더 많은 동력을 뽑아낼 수 있어요."
+    }
+  ],
+  "reading": {
+    "title": "Burning Twice",
+    "en": "Some rocket engines burn their propellant in two steps. This idea is called staged combustion. First, a preburner burns a small part of one propellant with a large part of the other. The hot gas spins the turbine, and then, instead of being thrown away, it flows into the main chamber. There the rest of the propellant joins it, and the burning is completed.\n\nBecause nothing is wasted, this closed cycle gives a higher specific impulse than an open design. The price is pressure. The gas leaving the turbine must still be able to enter a chamber that is already at very high pressure, so every pump and pipe must be stronger. The hot gas can also be dangerous. In an oxidizer-rich preburner, the flow is full of oxygen, and corrosion or even fire can start inside the metal parts.\n\nEarly in the space age, Soviet engineers solved this problem with new alloys and careful manufacturing. Their skill in metallurgy produced engines such as the NK-33, and later the RD-180. Today, staged combustion is a sign of an advanced rocket program.",
+    "ko": "어떤 로켓 엔진은 추진제를 두 단계로 태워요. 이 아이디어를 다단 연소라고 해요. 먼저 예연소기가 한쪽 추진제의 일부를 다른 쪽 추진제의 많은 양과 함께 태워요. 그 뜨거운 가스가 터빈을 돌린 뒤, 버려지는 대신 주 연소실로 흘러가요. 거기서 나머지 추진제가 합류해 연소가 마무리돼요.\n\n아무것도 낭비되지 않기 때문에, 이 클로즈드 사이클은 오픈 방식보다 높은 비추력을 줘요. 대가는 압력이에요. 터빈을 떠난 가스가 이미 압력이 아주 높은 연소실로 들어갈 수 있어야 하므로 모든 펌프와 배관이 더 튼튼해야 해요. 뜨거운 가스는 위험할 수도 있어요. 산화제 과잉 예연소기에서는 흐름이 산소로 가득해서, 금속 부품 안에서 부식이나 심지어 화재가 시작될 수 있어요.\n\n우주 시대 초기에 소련 엔지니어들은 새로운 합금과 정교한 제조로 이 문제를 풀었어요. 그들의 야금학 실력은 NK-33 같은 엔진을, 그리고 나중에 RD-180을 낳았어요. 오늘날 다단 연소는 앞선 로켓 프로그램의 상징이에요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "다단 연소 사이클이 가스 발생기 사이클보다 비추력이 높은 가장 직접적인 이유는 무엇일까요?",
+      "choices": [
+        "터빈을 지난 가스도 주 연소실에서 끝까지 타서 주 노즐로 나가기 때문",
+        "주 연소실 온도가 더 낮아서",
+        "터빈이 필요 없어서",
+        "펌프 압력이 더 낮아서"
+      ],
+      "answer": 0,
+      "explain": "클로즈드 사이클에서는 터빈을 지난 가스가 버려지지 않고 주 연소실로 들어가 나머지 추진제와 함께 완전히 연소돼 주 노즐로 배출돼요. 그래서 버려지는 추진제로 인한 비추력 손실이 없어요."
+    },
+    {
+      "type": "num",
+      "q": "연소실 압력 20 MPa, 주 분사기의 압력 강하는 연소실 압력의 15%, 터빈 압력비는 1.5예요. 터빈 입구(예연소기) 압력은 약 몇 MPa일까요?",
+      "answer": 34.5,
+      "tol": 0.02,
+      "unit": "MPa",
+      "explain": "터빈 출구 압력 $=20\\times1.15=23$ MPa이고, 터빈 입구는 $23\\times1.5=34.5$ MPa예요."
+    },
+    {
+      "type": "ox",
+      "q": "RS-25(우주왕복선 주엔진)는 산화제 과잉 예연소기를 쓰는 엔진이에요.",
+      "answer": false,
+      "explain": "RS-25는 연료(액체수소) 과잉 예연소기를 쓰는 다단 연소 엔진이에요. 산화제 과잉 방식의 대표 엔진은 RD-180과 NK-33이에요."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage and answer.\n\"The gas leaving the turbine must still be able to enter a chamber that is already at very high pressure, so every pump and pipe must be stronger.\"\nWhat is the main price of staged combustion according to this sentence?",
+      "choices": [
+        "Very high pressure in the pumps and pipes",
+        "A lower specific impulse",
+        "More propellant is thrown away",
+        "The engine has no turbine"
+      ],
+      "answer": 0,
+      "explain": "지문은 터빈을 떠난 가스가 고압의 연소실로 들어가야 하므로 모든 펌프와 배관이 더 튼튼해야 한다고 말해요. 즉 대가는 매우 높은 압력이에요. 나머지는 클로즈드 사이클의 장점이거나 지문과 맞지 않아요."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "같은 로켓의 진공 비추력이 다단 연소 엔진은 452 s, 다른 엔진은 439 s예요. 질량비 $m_0/m_f=6$일 때 $\\Delta v$의 차이는 약 몇 m/s일까요? ($g_0=9.80665$ m/s²)",
+      "answer": 228.4,
+      "tol": 0.02,
+      "unit": "m/s",
+      "explain": "$\\Delta v=I_{sp}g_0\\ln6$이므로 차이는 $(452-439)\\times9.80665\\times\\ln6\\approx13\\times9.80665\\times1.7918\\approx228.4$ m/s예요."
+    },
+    {
+      "type": "mc",
+      "q": "다단 연소 사이클에서 가스 발생기 사이클보다 터빈 가스의 유량을 크게 잡아도 되는 이유로 가장 알맞은 것은 무엇일까요?",
+      "choices": [
+        "터빈을 지난 가스가 버려지지 않고 주 연소실에서 추력에 쓰이므로 비추력 손실이 없어서",
+        "터빈 효율이 항상 100%여서",
+        "터빈이 압력을 만들어서",
+        "가스가 차가워서 압력비가 필요 없어서"
+      ],
+      "answer": 0,
+      "explain": "다단 연소에서는 터빈 가스도 결국 주 노즐로 나가 추력을 내요. 그래서 터빈에 많은 유량을 흘려도 비추력이 줄지 않고, 낮은 온도에서도 큰 동력을 얻을 수 있어요."
+    },
+    {
+      "type": "num",
+      "q": "산화제 과잉 예연소기에서 산화제 가스 500 kg/s가 터빈을 지나요. 입구 온도 700 K, 압력비 1.5, 비열비 1.3, 비열 1100 J/(kg·K), 터빈 효율 0.75일 때 터빈 동력은 약 몇 MW일까요? ($P=\\dot m\\,c_pT_{in}\\eta_t[1-PR^{-(\\gamma-1)/\\gamma}]$)",
+      "answer": 25.8,
+      "tol": 0.02,
+      "unit": "MW",
+      "explain": "$1-1.5^{-0.3/1.3}=1-0.9107=0.0893$이에요. $P=500\\times1100\\times700\\times0.75\\times0.0893\\approx2.58\\times10^7$ W, 즉 약 25.8 MW예요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Staged combustion cycle",
+      "url": "https://en.wikipedia.org/wiki/Staged_combustion_cycle",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — RS-25",
+      "url": "https://en.wikipedia.org/wiki/RS-25",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — RD-180",
+      "url": "https://en.wikipedia.org/wiki/RD-180",
+      "lang": "en"
+    }
+  ]
+}
