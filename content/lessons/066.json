@@ -1,0 +1,183 @@
+{
+  "day": 66,
+  "title": "전유량 다단 연소와 익스팬더 사이클",
+  "title_en": "Full-Flow and Expander Cycles",
+  "level": 4,
+  "minutes": 22,
+  "summary": "연료와 산화제 전량이 터빈을 지나는 전유량 다단 연소(랩터)와, 극저온 연료를 벽에서 데워 터빈을 돌리는 익스팬더 사이클(RL10)의 원리와 한계를 비교해요.",
+  "objectives": [
+    "전유량 다단 연소 사이클의 구성과 장점을 설명할 수 있다.",
+    "익스팬더 사이클이 터빈을 돌리는 원리와 추력 한계의 이유를 말할 수 있다.",
+    "추력과 비추력으로 추진제 유량을, 열량으로 연료의 가열량을 계산할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "full-flow",
+      "pron": "fʊl floʊ",
+      "pos": "adj.",
+      "ko": "전유량의",
+      "def": "describing a cycle in which all of both propellants pass through the turbines",
+      "ex": "A full-flow engine sends every kilogram of propellant through a turbine.",
+      "ex_ko": "전유량 엔진은 모든 추진제를 터빈에 통과시켜요."
+    },
+    {
+      "en": "expander cycle",
+      "pron": "ɪkˈspændər ˈsaɪkəl",
+      "pos": "n.",
+      "ko": "익스팬더 사이클",
+      "def": "an engine cycle in which heated fuel gas drives the turbine without burning first",
+      "ex": "The expander cycle is simple because it has no preburner.",
+      "ex_ko": "익스팬더 사이클은 예연소기가 없어서 단순해요."
+    },
+    {
+      "en": "heat exchanger",
+      "pron": "hiːt ɪksˈtʃeɪndʒər",
+      "pos": "n.",
+      "ko": "열교환기",
+      "def": "a device that moves heat from one fluid to another",
+      "ex": "A heat exchanger warms the cold fuel before it reaches the turbine.",
+      "ex_ko": "열교환기는 차가운 연료를 터빈에 닿기 전에 데워요."
+    },
+    {
+      "en": "vaporize",
+      "pron": "ˈveɪpəraɪz",
+      "pos": "v.",
+      "ko": "기화하다",
+      "def": "to change from a liquid into a gas",
+      "ex": "Liquid hydrogen vaporizes when it absorbs heat from the wall.",
+      "ex_ko": "액체수소는 벽의 열을 흡수하면 기화해요."
+    },
+    {
+      "en": "seal",
+      "pron": "siːl",
+      "pos": "n. / v.",
+      "ko": "실, 밀봉(하다)",
+      "def": "a part that stops fluid or gas from leaking between two places",
+      "ex": "A failed seal could let oxygen-rich gas reach the fuel side.",
+      "ex_ko": "실이 고장 나면 산소가 풍부한 가스가 연료 쪽으로 샐 수 있어요."
+    },
+    {
+      "en": "thrust level",
+      "pron": "θrʌst ˈlɛvəl",
+      "pos": "n.",
+      "ko": "추력 수준",
+      "def": "the size of the thrust that an engine produces",
+      "ex": "The expander cycle works best at a modest thrust level.",
+      "ex_ko": "익스팬더 사이클은 중간 정도의 추력 수준에서 가장 잘 맞아요."
+    },
+    {
+      "en": "durability",
+      "pron": "ˌdʊrəˈbɪləti",
+      "pos": "n.",
+      "ko": "내구성",
+      "def": "the ability to last a long time without being damaged",
+      "ex": "Cooler turbine gas improves the durability of a reusable engine.",
+      "ex_ko": "더 차가운 터빈 가스는 재사용 엔진의 내구성을 높여요."
+    },
+    {
+      "en": "complexity",
+      "pron": "kəmˈplɛksəti",
+      "pos": "n.",
+      "ko": "복잡성",
+      "def": "the state of having many parts that are connected in difficult ways",
+      "ex": "The complexity of two preburners makes the engine hard to build.",
+      "ex_ko": "예연소기가 두 개라서 엔진을 만들기가 어려워요."
+    }
+  ],
+  "reading": {
+    "title": "Two Ways to Spin a Turbine",
+    "en": "Rocket engineers have invented many ways to power a turbopump, and two of them sit at opposite ends of a scale. The full-flow design is the most complicated. It uses two preburners, so every drop of oxidizer and fuel passes through a turbine before it reaches the main chamber. The gas in the chamber is already a vapor, which helps the combustion stay smooth. The complexity is high, but the turbines run cooler, and that improves durability for an engine that must fly again and again.\n\nThe expander cycle is the opposite idea. It does not burn anything to make turbine gas. Instead, cold liquid hydrogen flows through the walls of the nozzle, absorbs heat, and vaporizes. The expanding gas then spins the turbine. The result is a very simple and reliable machine, and it is the reason the RL10 has flown for decades.\n\nThere is a catch, however. The heat that the walls can collect grows more slowly than the thrust level of the engine. For this reason, a large expander engine would not get enough energy, and designers choose other cycles for giant first stages. A good engineer does not ask which cycle is best, but which one fits the mission.",
+    "ko": "로켓 엔지니어들은 터보펌프에 동력을 주는 여러 방법을 만들어 왔고, 그중 둘은 스펙트럼의 양 끝에 있어요. 전유량 설계는 가장 복잡해요. 예연소기가 두 개라서 산화제와 연료 한 방울까지 모두 주 연소실에 닿기 전에 터빈을 지나요. 연소실 안의 가스는 이미 증기 상태여서 연소가 부드럽게 이어져요. 복잡성은 높지만 터빈이 더 차갑게 돌아서, 몇 번이고 다시 날아야 하는 엔진의 내구성이 좋아져요.\n\n익스팬더 사이클은 정반대의 발상이에요. 터빈 가스를 만들려고 아무것도 태우지 않아요. 대신 차가운 액체수소가 노즐 벽 속을 흐르며 열을 흡수하고 기화해요. 팽창하는 가스가 터빈을 돌려요. 결과는 매우 단순하고 믿을 만한 기계이고, RL10이 수십 년 동안 날아온 이유예요.\n\n그러나 함정이 있어요. 벽이 모을 수 있는 열은 엔진의 추력 수준보다 더 느리게 늘어나요. 그래서 큰 익스팬더 엔진은 충분한 에너지를 얻지 못하고, 설계자들은 거대한 1단에는 다른 사이클을 골라요. 좋은 엔지니어는 어떤 사이클이 최고인지 묻지 않고, 어떤 사이클이 임무에 맞는지를 물어요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "전유량 다단 연소 사이클의 특징으로 알맞은 것은 무엇일까요?",
+      "choices": [
+        "예연소기가 두 개이고 연료·산화제 전량이 터빈을 지난 뒤 주 연소실로 들어간다",
+        "터빈 가스를 엔진 밖으로 버린다",
+        "예연소기 없이 연소실 벽의 열로만 터빈을 돌린다",
+        "산화제만 터빈을 지난다"
+      ],
+      "answer": 0,
+      "explain": "전유량 방식은 산화제 과잉 예연소기와 연료 과잉 예연소기를 모두 두어, 산화제와 연료 모두 전량이 각각의 터빈을 지나 주 연소실로 들어가요. 터빈 가스를 버리는 것은 가스 발생기 사이클, 벽의 열로 터빈을 돌리는 것은 익스팬더 사이클이에요."
+    },
+    {
+      "type": "num",
+      "q": "액체수소가 1.5 kg/s로 흘러 벽에서 열을 받아 150 K 올랐어요. 평균 비열을 14.3 kJ/(kg·K)로 볼 때, 흡수한 열은 약 몇 MW일까요?",
+      "answer": 3.22,
+      "tol": 0.02,
+      "unit": "MW",
+      "explain": "$Q=\\dot m\\,c_p\\,\\Delta T=1.5\\times14.3\\times150=3{,}217.5$ kW이고, 약 3.22 MW예요."
+    },
+    {
+      "type": "ox",
+      "q": "RL10은 가스 발생기에서 연료를 태워 터빈을 돌리는 엔진이에요.",
+      "answer": false,
+      "explain": "RL10은 익스팬더 사이클 엔진이에요. 액체수소를 벽에서 데워 기화시키고, 그 기체의 팽창으로 터빈을 돌려요. 연소로 터빈 가스를 만들지 않아요."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage and answer.\n\"The heat that the walls can collect grows more slowly than the thrust level of the engine.\"\nWhat is the main problem for a very large expander engine?",
+      "choices": [
+        "It cannot get enough heat to drive the turbine",
+        "It burns too much oxygen",
+        "The turbine must run too hot",
+        "It needs two preburners"
+      ],
+      "answer": 0,
+      "explain": "지문은 벽이 모을 수 있는 열이 추력 수준보다 느리게 늘어난다고 말해요. 따라서 큰 익스팬더 엔진은 터빈을 돌릴 에너지를 충분히 얻지 못해요. 나머지 보기는 지문과 맞지 않아요."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "추력 2.3 MN, 비추력 330 s인 메탄/액체산소 엔진의 혼합비(O/F)가 3.6이에요. 산화제 질량유량은 약 몇 kg/s일까요? ($g_0=9.80665$ m/s²)",
+      "answer": 556.2,
+      "tol": 0.02,
+      "unit": "kg/s",
+      "explain": "총 유량 $\\dot m=F/(I_{sp}g_0)=2.3\\times10^6/(330\\times9.80665)\\approx710.7$ kg/s이고, 산화제 비율은 $3.6/4.6\\approx0.7826$이므로 $\\dot m_{ox}\\approx556.2$ kg/s예요."
+    },
+    {
+      "type": "mc",
+      "q": "전유량 방식에서 터빈을 상대적으로 낮은 온도로 돌릴 수 있는 이유로 가장 알맞은 것은 무엇일까요?",
+      "choices": [
+        "터빈을 지나는 가스의 유량이 전체 추진제 유량이라서, 같은 동력을 더 차가운 가스로 얻을 수 있어서",
+        "터빈이 연소실 밖에 있어서",
+        "터빈 효율이 100%여서",
+        "추진제를 터빈에 보내지 않아서"
+      ],
+      "answer": 0,
+      "explain": "터빈 동력은 유량과 온도(그리고 압력비)에 의존해요. 유량이 전체로 늘어나면 같은 동력을 더 낮은 온도로 얻을 수 있어서 터빈이 덜 뜨겁고 수명이 길어져요."
+    },
+    {
+      "type": "mc",
+      "q": "익스팬더 사이클이 큰 추력의 1단 엔진에 잘 쓰이지 않는 이유로 가장 알맞은 것은 무엇일까요?",
+      "choices": [
+        "추력이 커질수록 필요한 동력에 비해 벽에서 얻는 열이 부족해지기 때문",
+        "터빈이 필요 없기 때문",
+        "액체수소가 너무 뜨겁기 때문",
+        "비추력이 너무 낮기 때문"
+      ],
+      "answer": 0,
+      "explain": "벽에서 흡수하는 열은 벽 면적에 비례하는데, 추력과 필요한 터빈 동력은 그보다 빠르게 늘어요. 그래서 엔진이 클수록 열이 모자라요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Full-flow staged combustion cycle",
+      "url": "https://en.wikipedia.org/wiki/Full-flow_staged_combustion_cycle",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Expander cycle",
+      "url": "https://en.wikipedia.org/wiki/Expander_cycle_(rocket)",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — RL10",
+      "url": "https://en.wikipedia.org/wiki/RL10",
+      "lang": "en"
+    }
+  ]
+}
