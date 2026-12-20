@@ -1,0 +1,179 @@
+{
+  "day": 67,
+  "title": "연소실 냉각",
+  "title_en": "Cooling the Combustion Chamber",
+  "level": 4,
+  "minutes": 20,
+  "summary": "3,500 K 가스가 녹는점 1,358 K 구리 벽을 어떻게 견딜까요? 재생·막·삭마·복사 냉각의 원리와 숫자를 살펴봐요.",
+  "objectives": [
+    "열유속과 $\\Delta T=qt/k$로 벽 온도차를 계산할 수 있다.",
+    "재생·막·삭마·복사 냉각의 원리와 장단점을 구분할 수 있다.",
+    "복사 열유속 $\\varepsilon\\sigma T^4$을 계산하고 어떤 곳에 쓰이는지 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "regenerative cooling",
+      "pron": "rɪˈdʒenərətɪv ˈkuːlɪŋ",
+      "pos": "n.",
+      "ko": "재생 냉각",
+      "def": "A method that cools an engine wall with the propellant that will later burn in it.",
+      "ex": "Regenerative cooling lets the fuel carry heat from the wall back into the combustion chamber.",
+      "ex_ko": "재생 냉각 덕분에 연료가 벽의 열을 연소실로 다시 가져가요."
+    },
+    {
+      "en": "coolant",
+      "pron": "ˈkuːlənt",
+      "pos": "n.",
+      "ko": "냉각제",
+      "def": "A liquid or gas that carries heat away from a hot surface.",
+      "ex": "Liquid hydrogen is an excellent coolant because it can absorb a lot of heat.",
+      "ex_ko": "액체수소는 많은 열을 흡수할 수 있어서 훌륭한 냉각제예요."
+    },
+    {
+      "en": "heat flux",
+      "pron": "hiːt flʌks",
+      "pos": "n.",
+      "ko": "열유속",
+      "def": "The amount of heat that passes through each unit of area every second.",
+      "ex": "The heat flux is highest at the throat of the nozzle.",
+      "ex_ko": "열유속은 노즐의 목에서 가장 커요."
+    },
+    {
+      "en": "ablative",
+      "pron": "əˈbleɪtɪv",
+      "pos": "adj.",
+      "ko": "삭마의",
+      "def": "Describing a material that burns or wears away slowly to carry heat off.",
+      "ex": "The motor uses an ablative nozzle that is lost a little at a time during the burn.",
+      "ex_ko": "그 모터는 연소 중에 조금씩 닳아 없어지는 삭마 노즐을 써요."
+    },
+    {
+      "en": "thermal conductivity",
+      "pron": "ˈθɜːrməl ˌkɒndʌkˈtɪvəti",
+      "pos": "n.",
+      "ko": "열전도율",
+      "def": "A number that shows how easily heat moves through a material.",
+      "ex": "Copper has high thermal conductivity, so heat passes through it quickly.",
+      "ex_ko": "구리는 열전도율이 높아서 열이 빠르게 통과해요."
+    },
+    {
+      "en": "melting point",
+      "pron": "ˈmeltɪŋ pɔɪnt",
+      "pos": "n.",
+      "ko": "녹는점",
+      "def": "The temperature at which a solid becomes a liquid.",
+      "ex": "The gas in the chamber is far hotter than the melting point of the wall.",
+      "ex_ko": "연소실 가스는 벽의 녹는점보다 훨씬 뜨거워요."
+    },
+    {
+      "en": "radiate",
+      "pron": "ˈreɪdieɪt",
+      "pos": "v.",
+      "ko": "복사하다, 방출하다",
+      "def": "To send out heat or light in all directions as waves.",
+      "ex": "A glowing nozzle extension can radiate heat into space.",
+      "ex_ko": "붉게 달아오른 노즐 확장부는 열을 우주로 복사할 수 있어요."
+    },
+    {
+      "en": "erode",
+      "pron": "ɪˈroʊd",
+      "pos": "v.",
+      "ko": "침식되다, 깎여 나가다",
+      "def": "To be worn away slowly by flow, heat, or friction.",
+      "ex": "The throat of an unprotected nozzle would erode within seconds.",
+      "ex_ko": "보호되지 않은 노즐의 목은 몇 초 안에 깎여 나갈 거예요."
+    }
+  ],
+  "reading": {
+    "title": "Keeping an Engine from Melting",
+    "en": "Inside a rocket engine the gas can reach about 3,500 kelvin, far above the melting point of the metal that holds it. Engineers solve this problem by carrying the heat away faster than it arrives. The heat flux is greatest at the throat, so the cooling system must work hardest there.\n\nThe most common solution is regenerative cooling. Thin channels run through the chamber wall, and a coolant, usually the fuel itself, flows through them. Because copper alloys have high thermal conductivity, the heat passes quickly from the hot gas into the liquid. The warmed fuel then enters the injector and burns, so the energy is not wasted. Some engines also add a thin film of fuel along the wall, which keeps the hottest gas away from the metal.\n\nOther designs accept some damage. An ablative nozzle is made of a material that slowly erodes and carries heat away as it wears. It is simple and cheap, but it cannot be used again. At the far end of a vacuum nozzle, where the heat is weaker, the metal can simply glow and radiate its heat into space. Each method is a trade-off between weight, cost, and how many times the engine must fly.",
+    "ko": "로켓 엔진 안의 가스는 약 3,500 켈빈에 이를 수 있어서, 그것을 담고 있는 금속의 녹는점보다 훨씬 높아요. 엔지니어들은 열이 들어오는 것보다 더 빨리 열을 치워서 이 문제를 풀어요. 열유속은 목에서 가장 크기 때문에, 냉각 장치는 그곳에서 가장 열심히 일해야 해요.\n\n가장 흔한 해법은 재생 냉각이에요. 연소실 벽 속에 가는 채널이 지나가고, 냉각제(보통 연료 자신)가 그 안을 흘러요. 구리 합금은 열전도율이 높아서 열이 뜨거운 가스에서 액체로 빠르게 전달돼요. 데워진 연료는 인젝터로 들어가 연소하므로 에너지가 낭비되지 않아요. 어떤 엔진은 벽을 따라 연료의 얇은 막을 더해서 가장 뜨거운 가스를 금속에서 떼어 놓기도 해요.\n\n다른 설계는 어느 정도의 손상을 받아들여요. 삭마 노즐은 서서히 깎여 나가면서 열을 가져가는 재료로 만들어요. 단순하고 싸지만 다시 쓸 수 없어요. 열이 약한 진공 노즐의 끝부분에서는 금속이 그냥 붉게 달아올라 열을 우주로 복사하게 둘 수 있어요. 각 방법은 무게, 비용, 엔진이 몇 번 날아야 하는지 사이의 트레이드오프예요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "추진제를 냉각제로 써서 벽을 식힌 뒤, 데워진 그 추진제를 연소실에서 태우는 방식은 무엇일까요?",
+      "choices": [
+        "재생 냉각",
+        "삭마 냉각",
+        "복사 냉각",
+        "막 냉각"
+      ],
+      "answer": 0,
+      "explain": "재생 냉각은 벽에서 흡수한 열이 연료와 함께 연소실로 되돌아와서 '재생'이라는 이름이 붙었어요. 삭마는 재료가 닳으며, 복사는 열을 빛으로 내보내며, 막 냉각은 벽을 따라 차가운 막을 깔아서 식혀요."
+    },
+    {
+      "type": "num",
+      "q": "방사율 $\\varepsilon=0.8$인 노즐 확장부가 1,600 K로 달아올랐어요. 복사로 내보내는 열유속은 약 몇 kW/m²일까요? ($\\sigma=5.67\\times10^{-8}$ W/(m²K⁴), 숫자만 입력)",
+      "answer": 297,
+      "tol": 0.02,
+      "unit": "kW/m²",
+      "explain": "$q=\\varepsilon\\sigma T^4=0.8\\times5.67\\times10^{-8}\\times1600^4\\approx2.97\\times10^5$ W/m²이고, 약 297 kW/m²예요."
+    },
+    {
+      "type": "ox",
+      "q": "삭마 냉각 노즐은 재료가 닳아 없어지며 열을 가져가므로, 보통 여러 번 재사용하는 엔진에 가장 적합해요.",
+      "answer": false,
+      "explain": "삭마 냉각은 재료가 소모되는 방식이라 재사용에 불리해요. 고체 모터 노즐처럼 한 번 쓰는 곳에 적합해요."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage: 'The warmed fuel then enters the injector and burns, so the energy is not wasted.' Why is regenerative cooling described this way?",
+      "choices": [
+        "The heat taken from the wall returns to the chamber with the fuel.",
+        "The fuel is thrown away after it cools the wall.",
+        "The wall is made of a material that burns away.",
+        "The fuel is cooled again before it reaches the injector."
+      ],
+      "answer": 0,
+      "explain": "Regenerative cooling sends the warmed fuel into the injector, so the heat it absorbed goes back into the combustion process instead of being lost. The other choices describe different ideas."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "최대 열유속이 $q=250$ kW/m²인 노즐 끝이 복사만으로 식어요. 방사율이 $\\varepsilon=0.9$이면 평형 온도는 약 몇 K일까요? ($\\sigma=5.67\\times10^{-8}$ W/(m²K⁴), 숫자만 입력)",
+      "answer": 1488,
+      "tol": 0.02,
+      "unit": "K",
+      "explain": "평형에서 $q=\\varepsilon\\sigma T^4$이므로 $T=(q/\\varepsilon\\sigma)^{1/4}=(250000/(0.9\\times5.67\\times10^{-8}))^{1/4}\\approx1488$ K예요."
+    },
+    {
+      "type": "num",
+      "q": "케로신 20 kg/s가 냉각 채널을 지나며 100 K 올랐어요. 평균 비열을 2.0 kJ/(kg·K)로 볼 때 벽에서 흡수한 열은 약 몇 MW일까요?",
+      "answer": 4,
+      "tol": 0.02,
+      "unit": "MW",
+      "explain": "$Q=\\dot m\\,c_p\\,\\Delta T=20\\times2.0\\times100=4000$ kW이고, 4 MW예요."
+    },
+    {
+      "type": "mc",
+      "q": "벽 양면의 온도차 $\\Delta T=qt/k$를 줄이려면 어떻게 해야 할까요? (열유속은 같다고 가정해요)",
+      "choices": [
+        "벽을 얇게 하고 열전도율이 높은 재료를 쓴다",
+        "벽을 두껍게 하고 열전도율이 낮은 재료를 쓴다",
+        "벽을 두껍게 하고 열전도율이 높은 재료를 쓴다",
+        "벽을 얇게 하고 열전도율이 낮은 재료를 쓴다"
+      ],
+      "answer": 0,
+      "explain": "$\\Delta T=qt/k$이므로 $t$가 작고 $k$가 클수록 온도차가 작아요. 그래서 연소실 벽에는 얇은 구리 합금을 써요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Regenerative cooling (rocket)",
+      "url": "https://en.wikipedia.org/wiki/Regenerative_cooling_(rocket)",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Rocket engine nozzle",
+      "url": "https://en.wikipedia.org/wiki/Rocket_engine_nozzle",
+      "lang": "en"
+    },
+    {
+      "title": "NASA — Rocket Thrust",
+      "url": "https://www.grc.nasa.gov/www/k-12/rocket/rktthsum.html",
+      "lang": "en"
+    }
+  ]
+}
