@@ -1,0 +1,44 @@
+{
+  "day": 68,
+  "title": "추력 벡터 제어와 스로틀링",
+  "title_en": "Thrust Vector Control and Throttling",
+  "level": 4,
+  "minutes": 20,
+  "summary": "엔진을 기울여 로켓의 방향을 잡는 짐벌, 제트 베인, 2차 분사와 추력을 낮추기 어려운 이유, 착륙에 필요한 깊은 스로틀을 배워요.",
+  "objectives": [
+    "짐벌 각도에서 옆 힘과 토크를 계산할 수 있다.",
+    "짐벌, 제트 베인, 2차 분사의 원리와 장단점을 비교할 수 있다.",
+    "스로틀링이 어려운 이유와 착륙에 깊은 스로틀이 필요한 이유를 설명할 수 있다."
+  ],
+  "vocab": [
+    {"en": "thrust vector control", "pron": "θrʌst ˈvektər kənˈtroʊl", "pos": "n.", "ko": "추력 벡터 제어", "def": "A way to steer a rocket by changing the direction of its engine thrust.", "ex": "Thrust vector control keeps the rocket pointed along its planned path.", "ex_ko": "추력 벡터 제어는 로켓이 계획한 경로를 따라 향하도록 해요."},
+    {"en": "gimbal", "pron": "ˈɡɪmbəl", "pos": "n. / v.", "ko": "짐벌(로 움직이다)", "def": "A pivot that lets an engine tilt in one or more directions.", "ex": "The engine can gimbal five degrees in any direction.", "ex_ko": "그 엔진은 어느 방향으로든 5도 기울일 수 있어요."},
+    {"en": "actuator", "pron": "ˈæktʃueɪtər", "pos": "n.", "ko": "작동기", "def": "A device that moves a part when it receives a command.", "ex": "A hydraulic actuator pushes the engine to the commanded angle.", "ex_ko": "유압 작동기가 엔진을 명령받은 각도로 밀어요."},
+    {"en": "jet vane", "pron": "dʒet veɪn", "pos": "n.", "ko": "제트 베인", "def": "A heat-resistant fin placed in the exhaust to bend the flow.", "ex": "The missile uses a jet vane to turn right after launch.", "ex_ko": "그 미사일은 발사 직후 방향을 틀려고 제트 베인을 써요."},
+    {"en": "secondary injection", "pron": "ˈsekənderi ɪnˈdʒekʃən", "pos": "n.", "ko": "2차 분사", "def": "Injecting fluid into the nozzle flow from the side to create a sideways force.", "ex": "Secondary injection steers the booster without any moving parts.", "ex_ko": "2차 분사는 움직이는 부품 없이 부스터를 조종해요."},
+    {"en": "turndown ratio", "pron": "ˈtɜːrndaʊn ˈreɪʃioʊ", "pos": "n.", "ko": "턴다운 비", "def": "The ratio between the highest and lowest thrust an engine can safely produce.", "ex": "An engine with a turndown ratio of 2.5 can run at forty percent thrust.", "ex_ko": "턴다운 비가 2.5인 엔진은 추력 40퍼센트로 작동할 수 있어요."},
+    {"en": "attitude", "pron": "ˈætɪtuːd", "pos": "n.", "ko": "자세", "def": "The direction a vehicle points in space.", "ex": "The computer corrects the attitude of the rocket many times each second.", "ex_ko": "컴퓨터는 로켓의 자세를 1초에 여러 번 보정해요."},
+    {"en": "hydraulic", "pron": "haɪˈdrɔːlɪk", "pos": "adj.", "ko": "유압의", "def": "Using the pressure of a liquid to move something.", "ex": "A hydraulic system moves the nozzle during flight.", "ex_ko": "유압 장치가 비행 중에 노즐을 움직여요."}
+  ],
+  "reading": {
+    "title": "Steering Without Air",
+    "en": "A rocket in the upper atmosphere cannot steer like an airplane, because there is almost no air for a rudder to push against. Instead, engineers use thrust vector control. The simplest method is to gimbal the engine: a hydraulic actuator tilts the whole engine by a few degrees, and the thrust then pushes the vehicle sideways as well as forward. The flight computer checks the attitude of the rocket many times each second and sends new commands to the actuator.\n\nSome vehicles cannot use this method. A small missile may have no room for a moving engine, so its designers place a jet vane in the exhaust, and the hot gas is bent by the vane. Another option is secondary injection, in which liquid is sprayed into the nozzle from one side.\n\nControlling the size of the thrust is also difficult. A landing rocket is almost empty, so even a single engine may be too strong. Engineers describe the lowest thrust with the turndown ratio. If it is too small, the vehicle cannot hover, and it must time its landing burn very carefully.",
+    "ko": "대기 상층부의 로켓은 비행기처럼 조종할 수 없어요. 방향타가 밀어낼 공기가 거의 없기 때문이에요. 대신 엔지니어들은 추력 벡터 제어를 써요. 가장 간단한 방법은 엔진을 짐벌로 움직이는 거예요. 유압 작동기가 엔진 전체를 몇 도 기울이면, 추력이 기체를 앞으로 밀 뿐 아니라 옆으로도 밀어요. 비행 컴퓨터는 로켓의 자세를 1초에 여러 번 확인하고 작동기에 새 명령을 보내요.\n\n어떤 비행체는 이 방법을 쓸 수 없어요. 작은 미사일에는 움직이는 엔진을 넣을 공간이 없을 수 있어서, 설계자는 배기 속에 제트 베인을 두고 뜨거운 가스를 베인으로 꺾어요. 또 다른 선택은 2차 분사로, 노즐 한쪽에서 액체를 뿜어 넣는 방법이에요.\n\n추력의 크기를 조절하는 것도 어려워요. 착륙하는 로켓은 거의 비어 있어서 엔진 한 기도 너무 셀 수 있어요. 엔지니어들은 가장 낮은 추력을 턴다운 비로 나타내요. 이 값이 너무 작으면 기체가 호버할 수 없고, 착륙 연소 시간을 아주 정확히 맞춰야 해요."
+  },
+  "quiz": [
+    {"type": "mc", "q": "엔진 전체를 짐벌에 달아 기울여서 로켓의 방향을 바꾸는 이유로 가장 알맞은 것은?", "choices": ["추력의 일부가 옆 힘이 되어 질량중심 둘레의 토크를 만들기 때문이에요.", "엔진이 기울면 배기 속도가 훨씬 빨라지기 때문이에요.", "엔진이 기울면 공기 저항이 사라지기 때문이에요.", "엔진이 기울면 질량중심이 엔진 밖으로 나가기 때문이에요."], "answer": 0, "explain": "추력이 중심선에서 θ만큼 기울면 옆 힘 F sinθ가 생기고, 이 힘이 질량중심에서 떨어진 곳에 작용해 회전 토크가 돼요. 배기 속도와 공기 저항은 이것과 상관이 없어요."},
+    {"type": "num", "q": "추력 600 kN인 엔진을 중심선에서 4° 기울였어요. 생기는 옆 힘은 약 몇 kN일까요? (숫자만 입력)", "answer": 41.9, "tol": 0.02, "unit": "kN", "explain": "$F_\\text{side}=F\\sin\\theta=600\\times\\sin4°\\approx600\\times0.0698\\approx41.9$ kN이에요."},
+    {"type": "ox", "q": "2차 분사는 노즐에 움직이는 부품 없이 옆 힘을 만들 수 있는 방법이에요.", "answer": true, "explain": "노즐 한쪽에 유체를 뿜으면 그쪽 흐름에 충격파가 생겨 압력이 달라지고, 그 차이가 옆 힘을 만들어요. 가동 부품이 없는 것이 장점이에요."},
+    {"type": "mc", "q": "Read the passage: 'A landing rocket is almost empty, so even a single engine may be too strong.' What problem does this cause?", "choices": ["Even at its lowest thrust, the engine may still push upward harder than the weight, so the rocket cannot hover.", "The engine cannot be started again after the first burn.", "The rocket becomes too heavy to land.", "The fuel always freezes in the tank."], "answer": 0, "explain": "A nearly empty rocket weighs little, so the engine's minimum thrust can still exceed its weight. Then the rocket cannot stay in the air at one height, and it must time the landing burn very carefully."}
+  ],
+  "test": [
+    {"type": "num", "q": "착륙 직전 1단 질량이 22 t이고, 엔진 한 기의 최대 추력은 845 kN이에요. 중력가속도는 9.81 m/s²로 해요. 이 기체가 호버(추력 = 무게)하려면 엔진을 최대 추력의 몇 %까지 낮춰야 할까요? (숫자만 입력)", "answer": 25.5, "tol": 0.02, "unit": "%", "explain": "무게는 $22000\\times9.81=215820$ N이에요. 필요한 비율은 $215820/845000\\approx0.2554$이므로 약 25.5%예요. 최소 추력이 40%인 엔진이라면 호버할 수 없어요."},
+    {"type": "mc", "q": "추력을 낮출 때 인젝터 압력 차가 문제가 되는 이유는 무엇일까요?", "choices": ["압력 차는 유량의 제곱으로 줄지만 연소실 압력은 유량에 비례해 줄어서, 압력 차의 비율이 작아지고 연소가 불안정해지기 때문이에요.", "압력 차가 커져서 인젝터가 터지기 때문이에요.", "연소실 압력이 오히려 높아져서 노즐이 막히기 때문이에요.", "유량이 줄면 추진제의 끓는점이 낮아지기 때문이에요."], "answer": 0, "explain": "$\\Delta P\\propto\\dot m^2$인데 $P_c\\propto\\dot m$이므로 $\\Delta P/P_c\\propto\\dot m$이에요. 유량을 낮추면 압력 차의 비율이 작아져서 연소 불안정이 생기기 쉬워요."},
+    {"type": "mc", "q": "다음 중 제트 베인 방식의 단점으로 가장 알맞은 것은?", "choices": ["뜨거운 배기에 늘 노출돼서 마모되고 추력 손실이 생겨요.", "엔진 전체를 움직여야 해서 유연 배관이 필요해요.", "분사할 추가 유체를 싣고 가야 해요.", "엔진 추력이 반드시 0이 되어야 작동해요."], "answer": 0, "explain": "제트 베인은 배기 속에 넣은 내열 날개라서 뜨거운 가스에 닳고 추력도 조금 손해 봐요. 엔진 전체를 움직이는 것은 짐벌, 유체를 싣는 것은 2차 분사의 특징이에요."}
+  ],
+  "further": [
+    {"title": "Wikipedia — Thrust vectoring", "url": "https://en.wikipedia.org/wiki/Thrust_vectoring", "lang": "en"},
+    {"title": "Wikipedia — Gimbaled thrust", "url": "https://en.wikipedia.org/wiki/Gimbaled_thrust", "lang": "en"},
+    {"title": "NASA — Rocket Thrust", "url": "https://www.grc.nasa.gov/www/k-12/rocket/rktthsum.html", "lang": "en"}
+  ]
+}
