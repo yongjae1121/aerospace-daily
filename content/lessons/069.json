@@ -1,0 +1,179 @@
+{
+  "day": 69,
+  "title": "케이스 스터디: 누리호",
+  "title_en": "Case Study: Nuri (KSLV-II)",
+  "level": 4,
+  "minutes": 20,
+  "summary": "누리호의 3단 구성, 75톤 엔진 4기 클러스터링, 네 차례 발사 이력과 한국형 발사체가 갖는 의미를 정리해요.",
+  "objectives": [
+    "누리호의 3단 구성과 각 단의 엔진을 설명할 수 있다.",
+    "클러스터링의 어려움과 이륙 추력 대 중량비를 계산할 수 있다.",
+    "누리호의 발사 이력과 의미를 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "launch vehicle",
+      "pron": "lɔːntʃ ˈviːəkəl",
+      "pos": "n.",
+      "ko": "발사체",
+      "def": "A rocket that carries a payload from the ground into space.",
+      "ex": "A launch vehicle must reach orbital speed to place a satellite in orbit.",
+      "ex_ko": "발사체는 위성을 궤도에 올리려면 궤도 속도에 도달해야 해요."
+    },
+    {
+      "en": "indigenous",
+      "pron": "ɪnˈdɪdʒənəs",
+      "pos": "adj.",
+      "ko": "자체 개발의, 토착의",
+      "def": "Developed or made in the country that uses it, not bought from abroad.",
+      "ex": "Korea built an indigenous launch vehicle called Nuri.",
+      "ex_ko": "한국은 누리호라는 자체 개발 발사체를 만들었어요."
+    },
+    {
+      "en": "liftoff",
+      "pron": "ˈlɪftɔːf",
+      "pos": "n.",
+      "ko": "이륙(발사 순간)",
+      "def": "The moment when a rocket leaves the launch pad.",
+      "ex": "At liftoff, the thrust must be greater than the weight.",
+      "ex_ko": "이륙 순간에는 추력이 무게보다 커야 해요."
+    },
+    {
+      "en": "telemetry",
+      "pron": "təˈlemətri",
+      "pos": "n.",
+      "ko": "원격 측정 자료",
+      "def": "Data sent by radio from a vehicle to the ground during flight.",
+      "ex": "Engineers watched the telemetry to check each engine.",
+      "ex_ko": "엔지니어들은 원격 측정 자료로 각 엔진을 확인했어요."
+    },
+    {
+      "en": "heritage",
+      "pron": "ˈherɪtɪdʒ",
+      "pos": "n.",
+      "ko": "(검증된) 기존 기술 유산",
+      "def": "Earlier designs and flight experience that a new system builds on.",
+      "ex": "The new engine has flight heritage from earlier tests.",
+      "ex_ko": "새 엔진은 이전 시험에서 얻은 비행 경험을 바탕으로 해요."
+    },
+    {
+      "en": "dummy payload",
+      "pron": "ˈdʌmi ˈpeɪloʊd",
+      "pos": "n.",
+      "ko": "모사 탑재체",
+      "def": "A fake load with the same mass as a real satellite, used for a test flight.",
+      "ex": "The first flight carried a dummy payload instead of a real satellite.",
+      "ex_ko": "첫 비행은 실제 위성 대신 모사 탑재체를 실었어요."
+    },
+    {
+      "en": "qualification test",
+      "pron": "ˌkwɒlɪfɪˈkeɪʃən test",
+      "pos": "n.",
+      "ko": "인증 시험",
+      "def": "A test that shows a part is safe and strong enough for flight.",
+      "ex": "Each engine passed a qualification test before launch.",
+      "ex_ko": "각 엔진은 발사 전에 인증 시험을 통과했어요."
+    },
+    {
+      "en": "mass production",
+      "pron": "mæs prəˈdʌkʃən",
+      "pos": "n.",
+      "ko": "양산",
+      "def": "Making many copies of the same product in a factory.",
+      "ex": "Mass production can lower the cost of each rocket.",
+      "ex_ko": "양산은 로켓 한 기당 비용을 낮출 수 있어요."
+    }
+  ],
+  "reading": {
+    "title": "Korea's Own Rocket",
+    "en": "Korea's Nuri is an indigenous launch vehicle, designed and built mostly by Korean engineers. Before liftoff, every engine and tank had to pass a qualification test, because a single weak part can end a mission. The first flight in 2021 carried a dummy payload instead of a real satellite, so that a failure would not destroy valuable equipment.\n\nDuring the flight, telemetry sends hundreds of measurements to the ground every second. After the first launch, engineers studied these data and found why the last stage stopped too early. They fixed the design, and the later flights reached orbit. This pattern is common in rocketry: each result, good or bad, adds to the technical heritage that later teams can use.\n\nThe next goal is mass production. If a company can build rockets regularly, the cost of each launch goes down and more satellites can be launched. For this reason, Nuri is not only a single rocket but also the first step toward a Korean space industry.",
+    "ko": "누리호는 대부분 한국 엔지니어가 설계하고 만든 자체 개발 발사체예요. 이륙하기 전에 모든 엔진과 탱크가 인증 시험을 통과해야 했는데, 약한 부품 하나가 임무를 끝낼 수 있기 때문이에요. 2021년의 첫 비행은 실제 위성 대신 모사 탑재체를 실었어요. 실패해도 값비싼 장비가 파괴되지 않도록 하기 위해서였어요.\n\n비행 중에는 원격 측정 장치가 초당 수백 개의 측정값을 지상으로 보내요. 첫 발사 뒤 엔지니어들은 이 자료를 분석해 마지막 단이 너무 일찍 꺼진 이유를 찾았어요. 설계를 고쳤고, 이후의 비행은 궤도에 도달했어요. 이런 흐름은 로켓 개발에서 흔해요. 좋은 결과든 나쁜 결과든 이후 팀이 쓸 수 있는 기술 자산이 되기 때문이에요.\n\n다음 목표는 양산이에요. 기업이 로켓을 꾸준히 만들 수 있으면 발사 한 번의 비용이 내려가고 더 많은 위성을 쏠 수 있어요. 그래서 누리호는 로켓 한 대일 뿐 아니라 한국 우주 산업으로 가는 첫걸음이기도 해요."
+  },
+  "quiz": [
+    {
+      "type": "num",
+      "q": "누리호 1단의 합계 추력은 약 300톤f이고, 이륙 질량은 약 200톤이에요. 이륙 추력 대 중량비는 얼마일까요? (숫자만 입력)",
+      "answer": 1.5,
+      "tol": 0.02,
+      "unit": "",
+      "explain": "$T/W=300/200=1.5$예요. 1보다 크므로 이륙할 수 있어요."
+    },
+    {
+      "type": "ox",
+      "q": "누리호 1단은 75톤급 엔진 4기를 묶어서 사용해요.",
+      "answer": true,
+      "explain": "1단은 75톤 엔진 4기(약 300톤f), 2단은 1기, 3단은 7톤 엔진 1기예요."
+    },
+    {
+      "type": "mc",
+      "q": "누리호에 쓰이는 추진제 조합은 무엇일까요?",
+      "choices": [
+        "액체산소와 케로신",
+        "액체수소와 액체산소",
+        "하이드라진과 사산화이질소",
+        "고체 추진제만"
+      ],
+      "answer": 0,
+      "explain": "누리호는 세 단 모두 케로신과 액체산소를 써요. Day 61에서 배운 LOX/케로신 조합이에요."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage: 'The first flight carried a dummy payload so that a failure would not destroy valuable equipment.' Why was a dummy payload used?",
+      "choices": [
+        "To avoid losing a real satellite if the test failed.",
+        "To make the rocket lighter.",
+        "To test the satellite's camera.",
+        "To save fuel."
+      ],
+      "answer": 0,
+      "explain": "A dummy payload has the same mass as a satellite but no valuable equipment, so a failed test does not waste a real satellite."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "누리호는 약 1.5톤의 위성을 궤도에 올려요. 이륙 질량이 200톤이라면 탑재체는 이륙 질량의 몇 %일까요? (숫자만 입력)",
+      "answer": 0.75,
+      "tol": 0.02,
+      "unit": "%",
+      "explain": "$1.5/200\\times100=0.75$%예요. 대부분의 질량은 추진제와 구조물이에요."
+    },
+    {
+      "type": "num",
+      "q": "이륙 질량 200톤, 엔진 1기 추력 75톤f일 때, 1단 엔진 4기 중 1기가 꺼지면 남은 추력 대 중량비는 얼마일까요? (숫자만 입력, 소수 둘째 자리까지)",
+      "answer": 1.13,
+      "tol": 0.02,
+      "unit": "",
+      "explain": "남은 추력은 $3\\times75=225$ tf이므로 $225/200=1.125\\approx1.13$이에요."
+    },
+    {
+      "type": "mc",
+      "q": "누리호 개발에서 '클러스터링'이 어려운 이유로 가장 알맞은 것은?",
+      "choices": [
+        "여러 엔진을 동시에 같은 추력으로 점화하고 추진제를 고르게 공급해야 해서",
+        "엔진 수가 많을수록 추력이 줄어서",
+        "케로신이 액체산소와 섞이지 않아서",
+        "1단에는 엔진이 필요 없어서"
+      ],
+      "answer": 0,
+      "explain": "엔진 4기를 한꺼번에 켜면 동기화, 추진제 공급, 짐벌 제어가 모두 복잡해져요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Nuri (rocket)",
+      "url": "https://en.wikipedia.org/wiki/Nuri_(rocket)",
+      "lang": "en"
+    },
+    {
+      "title": "KARI — 한국항공우주연구원",
+      "url": "https://www.kari.re.kr",
+      "lang": "ko"
+    },
+    {
+      "title": "우주항공청 (KASA)",
+      "url": "https://www.kasa.go.kr",
+      "lang": "ko"
+    }
+  ]
+}
