@@ -1,0 +1,179 @@
+{
+  "day": 70,
+  "title": "전기 추진과 미래 추진",
+  "title_en": "Electric and Advanced Propulsion",
+  "level": 4,
+  "minutes": 22,
+  "summary": "전기 추진이 왜 비추력은 높고 추력은 작은지, 이온 엔진과 홀 추력기의 원리를 배우고 핵열 추진과 태양돛까지 살펴봐요.",
+  "objectives": [
+    "이온 엔진과 홀 추력기의 작동 원리를 설명할 수 있다.",
+    "전력, 추력, 배기 속도의 관계 $F=2\\eta P/v_e$를 계산에 쓸 수 있다.",
+    "핵열 추진과 태양돛의 특징을 비교할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "electric propulsion",
+      "pron": "ɪˈlɛktrɪk prəˈpʌlʃən",
+      "pos": "n.",
+      "ko": "전기 추진",
+      "def": "A way of moving a spacecraft by using electric power to accelerate propellant.",
+      "ex": "Electric propulsion saves propellant on long missions.",
+      "ex_ko": "전기 추진은 장기 임무에서 추진제를 아껴 줘요."
+    },
+    {
+      "en": "Hall thruster",
+      "pron": "hɔːl ˈθrʌstər",
+      "pos": "n.",
+      "ko": "홀 추력기",
+      "def": "An electric engine that accelerates plasma with electric and magnetic fields.",
+      "ex": "A Hall thruster keeps the satellite in its proper orbit.",
+      "ex_ko": "홀 추력기가 위성을 제 궤도에 유지해 줘요."
+    },
+    {
+      "en": "xenon",
+      "pron": "ˈziːnɒn",
+      "pos": "n.",
+      "ko": "제논(크세논)",
+      "def": "A heavy, stable gas often used as propellant in electric engines.",
+      "ex": "The tank holds xenon at high pressure.",
+      "ex_ko": "탱크에는 제논이 고압으로 들어 있어요."
+    },
+    {
+      "en": "plasma",
+      "pron": "ˈplæzmə",
+      "pos": "n.",
+      "ko": "플라스마",
+      "def": "A hot gas in which many atoms have lost electrons and carry electric charge.",
+      "ex": "The engine turns xenon gas into plasma.",
+      "ex_ko": "엔진은 제논 기체를 플라스마로 바꿔요."
+    },
+    {
+      "en": "ionize",
+      "pron": "ˈaɪənaɪz",
+      "pos": "v.",
+      "ko": "이온화하다",
+      "def": "To remove electrons from atoms so that they become charged.",
+      "ex": "Electrons collide with xenon atoms and ionize them.",
+      "ex_ko": "전자가 제논 원자와 충돌해서 이온화해요."
+    },
+    {
+      "en": "solar sail",
+      "pron": "ˈsoʊlər seɪl",
+      "pos": "n.",
+      "ko": "태양돛",
+      "def": "A large thin mirror that uses sunlight to push a spacecraft.",
+      "ex": "A solar sail needs no propellant at all.",
+      "ex_ko": "태양돛은 추진제가 전혀 필요 없어요."
+    },
+    {
+      "en": "radiation pressure",
+      "pron": "ˌreɪdiˈeɪʃən ˈprɛʃər",
+      "pos": "n.",
+      "ko": "복사압",
+      "def": "The small force that light exerts when it hits or reflects from a surface.",
+      "ex": "Radiation pressure is tiny, but it never stops pushing.",
+      "ex_ko": "복사압은 아주 작지만 멈추지 않고 밀어요."
+    },
+    {
+      "en": "nuclear thermal",
+      "pron": "ˈnjuːkliər ˈθɜːrməl",
+      "pos": "adj.",
+      "ko": "핵열의",
+      "def": "Using the heat from a nuclear reactor to warm a propellant.",
+      "ex": "A nuclear thermal rocket heats hydrogen in a reactor.",
+      "ex_ko": "핵열 로켓은 원자로에서 수소를 가열해요."
+    }
+  ],
+  "reading": {
+    "title": "A Gentle Push That Never Stops",
+    "en": "Most rockets work by a violent burn that lasts only minutes. Electric propulsion takes a very different path. An engine of this kind uses solar power to ionize xenon, and the resulting plasma is accelerated by electric and magnetic fields. The exhaust leaves several times faster than the gas of a chemical rocket, so the spacecraft needs much less propellant for the same change in speed.\n\nThe price is a tiny thrust. A Hall thruster may push with a force no greater than the weight of a few sheets of paper. Because the push is so weak, the engine must run for months, but a small acceleration that never stops can add thousands of meters per second to a spacecraft's speed. For this reason, electric propulsion is popular for satellites that must stay in orbit for many years.\n\nOther ideas aim at different goals. A nuclear thermal rocket heats hydrogen with a reactor and offers both high thrust and good efficiency, although it has not yet flown. A solar sail needs no propellant because radiation pressure from sunlight provides the push. Each method makes a different compromise, and the best choice depends on the mission.",
+    "ko": "대부분의 로켓은 몇 분밖에 이어지지 않는 격렬한 연소로 움직여요. 전기 추진은 아주 다른 길을 가요. 이런 엔진은 태양광 전력으로 제논을 이온화하고, 만들어진 플라스마를 전기장과 자기장으로 가속해요. 배기가 화학 로켓의 가스보다 몇 배 빠르게 나가므로, 같은 속도 변화를 얻는 데 추진제가 훨씬 적게 들어요.\n\n그 대가는 아주 작은 추력이에요. 홀 추력기는 종이 몇 장의 무게보다 크지 않은 힘으로 밀 수도 있어요. 힘이 너무 약해서 엔진을 몇 달 동안 켜 두어야 하지만, 멈추지 않는 작은 가속은 우주선에 초속 수천 미터의 속도를 더해 줄 수 있어요. 그래서 전기 추진은 여러 해 동안 궤도에 머물러야 하는 위성에 인기가 많아요.\n\n다른 아이디어들은 다른 목표를 겨냥해요. 핵열 로켓은 원자로로 수소를 가열해서 큰 추력과 좋은 효율을 함께 내지만, 아직 비행한 적은 없어요. 태양돛은 햇빛의 복사압이 미는 힘을 주기 때문에 추진제가 필요 없어요. 방식마다 서로 다른 타협을 하며, 가장 좋은 선택은 임무에 따라 달라져요."
+  },
+  "quiz": [
+    {
+      "type": "num",
+      "q": "전기 추진 엔진이 전력 5 kW를 쓰고, 변환 효율은 0.6, 비추력은 2,000초예요. 추력은 몇 mN일까요? ($g_0=9.80665\\ \\text{m/s}^2$, $F=2\\eta P/v_e$ 사용)",
+      "answer": 306,
+      "tol": 0.02,
+      "unit": "mN",
+      "explain": "$v_e=2000\\times9.80665=19613$ m/s이고, $F=2\\times0.6\\times5000/19613\\approx0.306$ N $=306$ mN이에요."
+    },
+    {
+      "type": "ox",
+      "q": "같은 전력에서 배기 속도를 높이면 이온 엔진의 추력도 함께 커져요.",
+      "answer": false,
+      "explain": "$F=2\\eta P/v_e$이므로 전력이 일정할 때 배기 속도가 클수록 추력은 작아져요."
+    },
+    {
+      "type": "mc",
+      "q": "홀 추력기가 이온 엔진과 다른 점으로 알맞은 것은?",
+      "choices": [
+        "격자판 대신 자기장과 전기장으로 플라스마를 가속한다",
+        "추진제를 연소시켜 가스를 만든다",
+        "태양빛의 복사압으로 민다",
+        "원자로로 수소를 가열한다"
+      ],
+      "answer": 0,
+      "explain": "홀 추력기는 자기장에 붙잡힌 전자가 만드는 전기장으로 이온을 가속해서 격자가 필요 없어요. 연소는 화학 로켓, 복사압은 태양돛, 수소 가열은 핵열 추진이에요."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage: 'The price is a tiny thrust, so the engine must run for months.' Why must an electric engine run for such a long time?",
+      "choices": [
+        "Because its thrust is very small, so speed builds up slowly.",
+        "Because it carries too much propellant.",
+        "Because it burns hydrogen and oxygen.",
+        "Because it works only at night."
+      ],
+      "answer": 0,
+      "explain": "A weak thrust gives a tiny acceleration, so the engine must work for months before the speed change becomes large."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "질량 800 kg인 탐사선에 0.1 N의 추력을 200일 동안 계속 줘요. 속도 변화는 몇 m/s일까요? (질량 감소는 무시, 숫자만 입력)",
+      "answer": 2160,
+      "tol": 0.02,
+      "unit": "m/s",
+      "explain": "$a=0.1/800=1.25\\times10^{-4}$ m/s², 200일 $=1.728\\times10^7$ s이므로 $\\Delta v=2160$ m/s예요."
+    },
+    {
+      "type": "num",
+      "q": "완전히 반사하는 태양돛(1,000 m²)이 1 AU에서 받는 힘은 몇 mN일까요? (태양 빛 세기 1,361 W/m², 빛의 속력 $3.0\\times10^8$ m/s, $p=2S/c$ 사용)",
+      "answer": 9.08,
+      "tol": 0.02,
+      "unit": "mN",
+      "explain": "$p=2\\times1361/(3.0\\times10^8)=9.07\\times10^{-6}$ N/m²이고, $F=pA\\approx9.1\\times10^{-3}$ N $=9.1$ mN이에요."
+    },
+    {
+      "type": "mc",
+      "q": "핵열 추진이 화학 로켓보다 비추력이 높은 이유로 가장 알맞은 것은?",
+      "choices": [
+        "분자량이 가장 작은 수소를 원자로 열로 가열해 내보내기 때문",
+        "원자로가 산화제를 만들기 때문",
+        "플라스마를 전기장으로 가속하기 때문",
+        "햇빛을 반사하기 때문"
+      ],
+      "answer": 0,
+      "explain": "배기 속도는 온도가 높고 분자량이 작을수록 커요. 핵열 추진은 연소 없이 수소를 가열해서 배기 속도를 높여요."
+    }
+  ],
+  "further": [
+    {
+      "title": "NASA — Dawn Mission",
+      "url": "https://science.nasa.gov/mission/dawn/",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Hall-effect thruster",
+      "url": "https://en.wikipedia.org/wiki/Hall-effect_thruster",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Solar sail",
+      "url": "https://en.wikipedia.org/wiki/Solar_sail",
+      "lang": "en"
+    }
+  ]
+}
