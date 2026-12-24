@@ -1,0 +1,174 @@
+{
+  "day": 71,
+  "title": "네 가지 힘과 정상 수평 비행",
+  "title_en": "The Four Forces and Steady Level Flight",
+  "level": 3,
+  "minutes": 20,
+  "summary": "양력·중량·추력·항력의 평형으로 수평 비행에 필요한 추력과 속도를 구하고, 날개 하중이 비행기의 성격을 어떻게 정하는지 알아봐요.",
+  "objectives": [
+    "정상 수평 비행의 평형 조건 L=W, T=D를 설명할 수 있다.",
+    "양항비로 수평 비행에 필요한 추력을 계산할 수 있다.",
+    "날개 하중과 양력 계수로 수평 비행 속도를 계산할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "level flight",
+      "pron": "ˈlɛvəl flaɪt",
+      "pos": "n.",
+      "ko": "수평 비행",
+      "def": "flight at a constant altitude, neither climbing nor descending",
+      "ex": "In level flight, lift equals weight.",
+      "ex_ko": "수평 비행에서는 양력이 중량과 같아요."
+    },
+    {
+      "en": "gross weight",
+      "pron": "ɡroʊs weɪt",
+      "pos": "n.",
+      "ko": "총중량",
+      "def": "the total weight of an aircraft including fuel, crew and cargo",
+      "ex": "The gross weight drops as the airplane burns fuel.",
+      "ex_ko": "비행기가 연료를 태우면 총중량이 줄어요."
+    },
+    {
+      "en": "airframe",
+      "pron": "ˈɛrfreɪm",
+      "pos": "n.",
+      "ko": "기체",
+      "def": "the body structure of an aircraft without its engines or systems",
+      "ex": "The airframe is made mostly of aluminum and composites.",
+      "ex_ko": "기체는 주로 알루미늄과 복합재로 만들어요."
+    },
+    {
+      "en": "propeller",
+      "pron": "prəˈpɛlər",
+      "pos": "n.",
+      "ko": "프로펠러",
+      "def": "a rotating device with blades that pushes air backward to create thrust",
+      "ex": "A propeller turns engine power into thrust.",
+      "ex_ko": "프로펠러는 엔진 동력을 추력으로 바꿔요."
+    },
+    {
+      "en": "turbofan",
+      "pron": "ˈtɜːrboʊfæn",
+      "pos": "n.",
+      "ko": "터보팬 엔진",
+      "def": "a jet engine with a large fan that moves air around the core",
+      "ex": "Most airliners use a turbofan engine.",
+      "ex_ko": "대부분의 여객기는 터보팬 엔진을 써요."
+    },
+    {
+      "en": "trim",
+      "pron": "trɪm",
+      "pos": "n. / v.",
+      "ko": "트림(조종면 균형 조정); 균형을 맞추다",
+      "def": "to adjust the controls so the aircraft flies steadily without pilot effort",
+      "ex": "The pilot used trim to hold the nose steady.",
+      "ex_ko": "조종사는 트림으로 기수를 안정되게 유지했어요."
+    },
+    {
+      "en": "design point",
+      "pron": "dɪˈzaɪn pɔɪnt",
+      "pos": "n.",
+      "ko": "설계점",
+      "def": "the flight condition for which a vehicle is optimized",
+      "ex": "The design point of this airliner is a cruise at high altitude.",
+      "ex_ko": "이 여객기의 설계점은 높은 고도의 순항이에요."
+    },
+    {
+      "en": "headwind",
+      "pron": "ˈhɛdwɪnd",
+      "pos": "n.",
+      "ko": "맞바람",
+      "def": "wind that blows against the direction of travel",
+      "ex": "A strong headwind slows the ground speed of the plane.",
+      "ex_ko": "강한 맞바람은 비행기의 대지 속도를 늦춰요."
+    }
+  ],
+  "reading": {
+    "title": "Why Airplanes Do Not Fall",
+    "en": "An airplane in level flight seems to do nothing, but its forces are in careful balance. Lift pushes up and gross weight pulls down. Thrust pushes forward and drag pulls back. When each pair is equal, the aircraft flies at a steady speed and height.\n\nPilots rarely change this balance by large amounts. As the fuel burns, the airframe gets lighter, so less lift is needed. The pilot uses trim to keep the controls steady, and the engines can be set to a lower thrust. A strong headwind does not change these four forces much, but it does slow the speed over the ground, so the trip takes longer.\n\nEngineers choose a design point, the speed and altitude at which the airplane works best. A turbofan engine and a long, thin wing may be perfect at that point, but less ideal in a slow landing. Every airplane is therefore a compromise between many flight conditions, and the four forces are the starting point for understanding all of them.",
+    "ko": "수평 비행 중인 비행기는 아무것도 하지 않는 것처럼 보이지만, 그 힘들은 세심하게 균형을 이루고 있어요. 양력은 위로 밀고 총중량은 아래로 당겨요. 추력은 앞으로 밀고 항력은 뒤로 당겨요. 각 쌍이 같으면 비행기는 일정한 속도와 높이로 날아요.\n\n조종사가 이 균형을 크게 바꾸는 일은 드물어요. 연료가 타면 기체가 가벼워져서 필요한 양력이 줄어요. 조종사는 트림으로 조종 장치를 안정시키고, 엔진은 더 낮은 추력으로 설정할 수 있어요. 강한 맞바람은 이 네 힘을 크게 바꾸지는 않지만 지면에 대한 속도를 늦춰서 여행 시간이 길어져요.\n\n공학자는 비행기가 가장 잘 작동하는 속도와 고도인 설계점을 정해요. 터보팬 엔진과 길고 얇은 날개는 그 점에서는 완벽해도 느린 착륙에서는 덜 이상적일 수 있어요. 그래서 모든 비행기는 여러 비행 조건 사이의 타협이고, 네 힘은 그 모두를 이해하는 출발점이에요."
+  },
+  "quiz": [
+    {
+      "type": "mc",
+      "q": "정상 수평 등속 비행에서 성립하는 관계로 알맞은 것은?",
+      "choices": [
+        "L = W, T = D",
+        "L > W, T = D",
+        "L = W, T > D",
+        "L < W, T < D"
+      ],
+      "answer": 0,
+      "explain": "가속도가 0이므로 수직 방향 알짜힘과 수평 방향 알짜힘이 모두 0이에요. 따라서 양력=중량, 추력=항력이에요."
+    },
+    {
+      "type": "num",
+      "q": "중량 12,000 N인 비행기가 양항비 12로 수평 등속 비행해요. 필요한 추력은 몇 N일까요? (숫자만 입력)",
+      "answer": 1000,
+      "tol": 0.02,
+      "unit": "N",
+      "explain": "$T=D=W/(L/D)=12{,}000/12=1{,}000$ N이에요."
+    },
+    {
+      "type": "num",
+      "q": "날개 하중이 3,000 N/m²인 비행기가 해수면(밀도 1.225 kg/m³)에서 $C_L=1.0$으로 수평 비행해요. 속도는 몇 m/s일까요? (숫자만 입력)",
+      "answer": 70.0,
+      "tol": 0.02,
+      "unit": "m/s",
+      "explain": "$V=\\sqrt{2(W/S)/(\\rho C_L)}=\\sqrt{2\\times3000/1.225}\\approx70.0$ m/s예요."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage: 'As the fuel burns, the airframe gets lighter, so less lift is needed.' What happens to the required lift?",
+      "choices": [
+        "It decreases because the weight decreases.",
+        "It increases because the engines are stronger.",
+        "It stays the same because thrust is constant.",
+        "It becomes zero."
+      ],
+      "answer": 0,
+      "explain": "In level flight lift equals weight. When fuel burns, weight falls, so the required lift falls too."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "질량 1,500 kg, 날개 면적 20 m²인 비행기가 공기 밀도 1.0 kg/m³인 고도에서 $C_L=0.5$로 수평 비행해요. $g=9.81$ m/s²일 때 속도는 몇 m/s일까요? (숫자만 입력)",
+      "answer": 54.2,
+      "tol": 0.02,
+      "unit": "m/s",
+      "explain": "$W/S=1500\\times9.81/20=735.75$ N/m²이고, $V=\\sqrt{2\\times735.75/(1.0\\times0.5)}\\approx54.2$ m/s예요."
+    },
+    {
+      "type": "mc",
+      "q": "같은 고도에서 수평 비행 속도를 두 배로 높이면 필요한 양력 계수는 어떻게 되나요?",
+      "choices": [
+        "1/4로 줄어든다",
+        "1/2로 줄어든다",
+        "같다",
+        "2배로 늘어난다"
+      ],
+      "answer": 0,
+      "explain": "$L=\\tfrac12\\rho V^2SC_L=W$이므로 $C_L\\propto1/V^2$이에요. 속도가 2배면 $C_L$은 1/4이에요."
+    },
+    {
+      "type": "ox",
+      "q": "수평 비행 중 추력이 항력보다 크면 비행기는 일정한 속도를 유지한다.",
+      "answer": false,
+      "explain": "알짜힘이 앞쪽으로 남으므로 가속해요. 일정한 속도는 추력과 항력이 같을 때만 가능해요."
+    }
+  ],
+  "further": [
+    {
+      "title": "NASA Glenn — Forces on an Airplane",
+      "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/airplane/forces.html",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Wing loading",
+      "url": "https://en.wikipedia.org/wiki/Wing_loading",
+      "lang": "en"
+    }
+  ]
+}
