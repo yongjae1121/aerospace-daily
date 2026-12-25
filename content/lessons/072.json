@@ -1,0 +1,174 @@
+{
+ "day": 72,
+ "title": "필요 추력과 필요 동력",
+ "title_en": "Thrust and Power Required",
+ "level": 3,
+ "minutes": 22,
+ "summary": "속도에 따라 수평 비행에 필요한 추력과 동력이 어떻게 변하는지 곡선으로 그리고, 제트기와 프로펠러기의 최적 속도가 왜 다른지 알아봐요.",
+ "objectives": [
+  "수평 비행의 필요 추력 곡선을 기생 항력과 유도 항력의 합으로 설명할 수 있다.",
+  "최소 항력 속도와 최소 동력 속도를 계산하고 비교할 수 있다.",
+  "제트기와 프로펠러기의 가용 곡선이 서로 다른 이유를 설명할 수 있다."
+ ],
+ "vocab": [
+  {
+   "en": "thrust required",
+   "pron": "θrʌst rɪˈkwaɪərd",
+   "pos": "n.",
+   "ko": "필요 추력",
+   "def": "the thrust an aircraft needs to keep flying at a given speed",
+   "ex": "The thrust required rises sharply at high speed.",
+   "ex_ko": "필요 추력은 고속에서 급격히 늘어나요."
+  },
+  {
+   "en": "power required",
+   "pron": "ˈpaʊər rɪˈkwaɪərd",
+   "pos": "n.",
+   "ko": "필요 동력",
+   "def": "the power needed to overcome drag at a given speed",
+   "ex": "Power required equals drag multiplied by speed.",
+   "ex_ko": "필요 동력은 항력에 속도를 곱한 값이에요."
+  },
+  {
+   "en": "minimum drag speed",
+   "pron": "ˈmɪnɪməm dræɡ spiːd",
+   "pos": "n.",
+   "ko": "최소 항력 속도",
+   "def": "the speed at which the total drag of an aircraft is lowest",
+   "ex": "The pilot slowed to the minimum drag speed to stretch the range.",
+   "ex_ko": "조종사는 항속 거리를 늘리려고 최소 항력 속도로 속도를 줄였어요."
+  },
+  {
+   "en": "turbojet",
+   "pron": "ˈtɜːrboʊdʒɛt",
+   "pos": "n.",
+   "ko": "터보제트",
+   "def": "a jet engine that produces thrust only from its exhaust gas",
+   "ex": "An early fighter used a single turbojet.",
+   "ex_ko": "초기 전투기는 터보제트 엔진 하나를 썼어요."
+  },
+  {
+   "en": "propeller efficiency",
+   "pron": "prəˈpɛlər ɪˈfɪʃənsi",
+   "pos": "n.",
+   "ko": "프로펠러 효율",
+   "def": "the fraction of shaft power that becomes useful thrust power",
+   "ex": "A propeller efficiency of 0.8 is common for light aircraft.",
+   "ex_ko": "프로펠러 효율 0.8은 경비행기에서 흔한 값이에요."
+  },
+  {
+   "en": "shaft power",
+   "pron": "ʃæft ˈpaʊər",
+   "pos": "n.",
+   "ko": "축 동력",
+   "def": "the power delivered by an engine through its rotating shaft",
+   "ex": "The engine delivers 500 kilowatts of shaft power.",
+   "ex_ko": "이 엔진은 축 동력 500킬로와트를 내요."
+  },
+  {
+   "en": "fuel flow",
+   "pron": "ˈfjuːəl floʊ",
+   "pos": "n.",
+   "ko": "연료 유량",
+   "def": "the amount of fuel an engine burns per unit time",
+   "ex": "Fuel flow drops when the engine is throttled back.",
+   "ex_ko": "엔진 출력을 줄이면 연료 유량이 줄어요."
+  },
+  {
+   "en": "intersection",
+   "pron": "ˌɪntərˈsɛkʃən",
+   "pos": "n.",
+   "ko": "교점",
+   "def": "the point where two curves or lines cross",
+   "ex": "The intersection of the two curves marks the top speed.",
+   "ex_ko": "두 곡선의 교점이 최고 속도를 나타내요."
+  }
+ ],
+ "reading": {
+  "title": "Why Slow Can Be Efficient",
+  "en": "Every aircraft needs a certain amount of thrust required to stay in level flight, and that amount changes with speed. At low speed the wing must work at a high angle of attack, which creates a large induced drag. At high speed the surface friction grows quickly instead. The best compromise lies in between, at the minimum drag speed, where the two effects are equal.\n\nA turbojet delivers roughly the same thrust at any speed, so its fuel flow depends mostly on how much thrust it must supply. A propeller aircraft behaves differently. Its engine produces shaft power, and the propeller efficiency tells us how much of that power becomes useful push. For this reason the power required, not the thrust, is the key number for propeller planes, and their best speed is lower than that of a jet of the same size.\n\nEngineers draw the available and required curves on one graph. The intersection of the two curves shows the highest speed the airplane can sustain. If the engine is stronger, the intersection moves to the right and the plane flies faster.",
+  "ko": "모든 항공기는 수평 비행을 유지하려면 어느 정도의 필요 추력이 있어야 하고, 그 크기는 속도에 따라 달라져요. 낮은 속도에서는 날개가 큰 받음각으로 일해야 해서 유도 항력이 커져요. 높은 속도에서는 대신 표면 마찰이 빠르게 커져요. 가장 좋은 타협점은 그 중간, 즉 두 효과가 같아지는 최소 항력 속도예요.\n\n터보제트는 속도와 상관없이 거의 같은 추력을 내므로, 연료 유량은 대체로 얼마나 많은 추력을 내야 하는지에 달려 있어요. 프로펠러기는 달라요. 엔진은 축 동력을 만들고, 프로펠러 효율은 그 동력 중 얼마가 쓸모 있는 추진력이 되는지 알려 줘요. 그래서 프로펠러기에는 추력이 아니라 필요 동력이 핵심 수치이고, 같은 크기의 제트기보다 최적 속도가 낮아요.\n\n엔지니어는 가용 곡선과 필요 곡선을 한 그래프에 그려요. 두 곡선의 교점은 그 비행기가 유지할 수 있는 최고 속도를 보여 줘요. 엔진이 더 강하면 교점이 오른쪽으로 옮겨 가서 비행기가 더 빨리 날아요."
+ },
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "최소 항력 속도에서 성립하는 관계는?",
+   "choices": [
+    "기생 항력과 유도 항력이 같다.",
+    "유도 항력이 기생 항력의 두 배이다.",
+    "기생 항력이 0이다.",
+    "양력이 중량보다 크다."
+   ],
+   "answer": 0,
+   "explain": "전체 항력을 속도로 미분해 0으로 놓으면 $C_{D0}=KC_L^2$가 나오고, 이는 기생 항력과 유도 항력이 같다는 뜻이에요."
+  },
+  {
+   "type": "ox",
+   "q": "필요 동력이 최소가 되는 속도는 항력이 최소가 되는 속도와 같다.",
+   "answer": false,
+   "explain": "$P_R=DV$이므로 속도를 곱한 만큼 최솟값이 더 느린 쪽으로 가요. $V_{mp}=V_{md}/3^{1/4}\\approx0.76V_{md}$로 항력 최소 속도보다 느려요."
+  },
+  {
+   "type": "num",
+   "q": "중량 20,000 N인 비행기가 양항비 14로 속도 60 m/s에서 수평 비행해요. 필요 동력은 몇 kW일까요? (숫자만 입력)",
+   "answer": 85.7,
+   "tol": 0.02,
+   "unit": "kW",
+   "explain": "$D=W/(L/D)=20{,}000/14\\approx1{,}428.6$ N이고, $P_R=DV=1{,}428.6\\times60\\approx85{,}714$ W $\\approx85.7$ kW예요."
+  },
+  {
+   "type": "mc",
+   "q": "Read the passage: 'A propeller aircraft is rated by shaft power, and the propeller efficiency tells how much of it becomes thrust power.' If the shaft power is 200 kW and the efficiency is 0.75, what is the available power?",
+   "choices": [
+    "150 kW",
+    "200 kW",
+    "267 kW",
+    "275 kW"
+   ],
+   "answer": 0,
+   "explain": "Available power equals efficiency times shaft power: 0.75 × 200 = 150 kW."
+  }
+ ],
+ "test": [
+  {
+   "type": "num",
+   "q": "중량 12,000 N, 날개 면적 16 m², $C_{D0}=0.025$, $K=0.05$인 비행기가 해수면(밀도 1.225 kg/m³)에서 날아요. 최소 항력 속도는 몇 m/s일까요? (숫자만 입력)",
+   "answer": 41.6,
+   "tol": 0.02,
+   "unit": "m/s",
+   "explain": "$V_{md}=\\sqrt{\\frac{2W}{\\rho S}\\sqrt{K/C_{D0}}}=\\sqrt{1{,}224.5\\times1.4142}\\approx41.6$ m/s예요."
+  },
+  {
+   "type": "num",
+   "q": "축 동력 200 kW인 엔진에 프로펠러 효율 0.8을 쓰는 비행기가 50 m/s로 날 때 낼 수 있는 가용 추력은 몇 N일까요? (숫자만 입력)",
+   "answer": 3200,
+   "tol": 0.02,
+   "unit": "N",
+   "explain": "$P_A=0.8\\times200{,}000=160{,}000$ W이고, $T_A=P_A/V=160{,}000/50=3{,}200$ N이에요."
+  },
+  {
+   "type": "mc",
+   "q": "항력 곡선이 U자 모양인 이유로 가장 알맞은 것은?",
+   "choices": [
+    "속도가 커질수록 기생 항력은 늘고 유도 항력은 줄기 때문이다.",
+    "속도가 커질수록 기생 항력과 유도 항력이 모두 늘기 때문이다.",
+    "속도가 커질수록 양력이 줄어 항력도 줄기 때문이다.",
+    "속도와 항력은 서로 관계가 없기 때문이다."
+   ],
+   "answer": 0,
+   "explain": "기생 항력은 $V^2$에 비례해 늘고, 유도 항력은 $1/V^2$에 비례해 줄어요. 둘을 더하면 U자 곡선이 돼요."
+  }
+ ],
+ "further": [
+  {
+   "title": "NASA Glenn — Aircraft Drag",
+   "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/drageq.html",
+   "lang": "en"
+  },
+  {
+   "title": "Wikipedia — Drag curve",
+   "url": "https://en.wikipedia.org/wiki/Drag_curve",
+   "lang": "en"
+  }
+ ]
+}
