@@ -1,0 +1,174 @@
+{
+ "day": 73,
+ "title": "상승 성능",
+ "title_en": "Climb Performance",
+ "level": 3,
+ "minutes": 22,
+ "summary": "잉여 동력으로 상승률과 상승각을 계산하고, 고도가 높아질수록 비행기가 더 오르지 못하는 이유(상승 한계)를 알아봐요.",
+ "objectives": [
+  "상승각과 상승률을 추력·항력·동력으로 계산할 수 있다.",
+  "제트기와 프로펠러기의 최대 상승각·최대 상승률 속도를 구분해 설명할 수 있다.",
+  "절대 상승 한계와 실용 상승 한계의 의미를 설명할 수 있다."
+ ],
+ "vocab": [
+  {
+   "en": "rate of climb",
+   "pron": "reɪt əv klaɪm",
+   "pos": "n.",
+   "ko": "상승률",
+   "def": "the vertical distance an aircraft gains in one unit of time",
+   "ex": "The rate of climb dropped as the plane reached higher altitude.",
+   "ex_ko": "비행기가 더 높은 고도에 이르자 상승률이 떨어졌어요."
+  },
+  {
+   "en": "climb angle",
+   "pron": "klaɪm ˈæŋɡəl",
+   "pos": "n.",
+   "ko": "상승각",
+   "def": "the angle between the flight path and the horizontal",
+   "ex": "A larger climb angle helps the pilot clear a hill.",
+   "ex_ko": "상승각이 클수록 조종사가 언덕을 넘기 쉬워요."
+  },
+  {
+   "en": "excess power",
+   "pron": "ɪkˈsɛs ˈpaʊər",
+   "pos": "n.",
+   "ko": "잉여 동력",
+   "def": "the power left after drag is overcome, available for climbing",
+   "ex": "Excess power lets the aircraft gain height.",
+   "ex_ko": "잉여 동력 덕분에 비행기가 고도를 얻을 수 있어요."
+  },
+  {
+   "en": "service ceiling",
+   "pron": "ˈsɜːrvɪs ˈsiːlɪŋ",
+   "pos": "n.",
+   "ko": "실용 상승 한계",
+   "def": "the altitude where the rate of climb falls to about half a meter per second",
+   "ex": "The airliner can cruise well below its service ceiling.",
+   "ex_ko": "그 여객기는 실용 상승 한계보다 훨씬 낮은 고도에서 순항할 수 있어요."
+  },
+  {
+   "en": "absolute ceiling",
+   "pron": "ˈæbsəluːt ˈsiːlɪŋ",
+   "pos": "n.",
+   "ko": "절대 상승 한계",
+   "def": "the altitude at which the rate of climb becomes zero",
+   "ex": "No amount of patience can lift the plane above its absolute ceiling.",
+   "ex_ko": "아무리 오래 올라도 비행기는 절대 상승 한계를 넘을 수 없어요."
+  },
+  {
+   "en": "obstacle",
+   "pron": "ˈɑːbstəkəl",
+   "pos": "n.",
+   "ko": "장애물",
+   "def": "an object in the flight path that must be avoided",
+   "ex": "A tall tower was the main obstacle near the runway.",
+   "ex_ko": "높은 탑이 활주로 근처의 가장 큰 장애물이었어요."
+  },
+  {
+   "en": "clearance",
+   "pron": "ˈklɪrəns",
+   "pos": "n.",
+   "ko": "(장애물과의) 간격, 여유 높이",
+   "def": "the space left between an aircraft and an object it passes",
+   "ex": "The pilot kept a safe clearance above the ridge.",
+   "ex_ko": "조종사는 산등성이 위로 안전한 간격을 유지했어요."
+  },
+  {
+   "en": "steep",
+   "pron": "stiːp",
+   "pos": "adj.",
+   "ko": "가파른",
+   "def": "rising or falling at a large angle",
+   "ex": "A steep climb takes the aircraft over the trees quickly.",
+   "ex_ko": "가파른 상승 덕분에 비행기가 나무 위를 빨리 넘어가요."
+  }
+ ],
+ "reading": {
+  "title": "Climbing Is a Question of Surplus",
+  "en": "An aircraft in level flight uses all of its available power to overcome drag, so any climb must be paid for with excess power, the part left over after drag has been beaten. Dividing this surplus by the weight gives the rate of climb, usually measured in meters per second. A pilot who wants to reach altitude in the shortest time flies at one speed, but a pilot who must cross a mountain flies at another, because the climb angle depends on the surplus of thrust rather than of power.\n\nBoth numbers shrink as the aircraft rises. The air grows thinner, engines produce less thrust, and the surplus becomes smaller and smaller. At the absolute ceiling the rate of climb finally reaches zero. Because a climb that slow would take forever, operators define a service ceiling, the height where the aircraft can still gain only about half a meter per second.\n\nDuring takeoff, engineers care most about obstacle clearance. A steep climb gets the aircraft over trees and buildings near the runway, even if it is not the quickest way to gain altitude.",
+  "ko": "수평 비행 중인 비행기는 가용 동력을 모두 항력을 이기는 데 써요. 그래서 상승하려면 항력을 이기고 남은 부분인 잉여 동력이 필요해요. 이 잉여를 중량으로 나누면 상승률이 되고, 보통 초당 미터로 나타내요. 가장 짧은 시간에 고도에 도달하고 싶은 조종사는 어떤 속도로 날고, 산을 넘어야 하는 조종사는 다른 속도로 날아요. 상승각은 동력이 아니라 추력의 잉여에 달려 있기 때문이에요.\n\n두 값 모두 비행기가 올라갈수록 줄어들어요. 공기가 희박해지고 엔진이 내는 추력이 줄어들면서 잉여가 점점 작아져요. 절대 상승 한계에서는 상승률이 마침내 0이 돼요. 그렇게 느린 상승은 영원히 걸리므로, 운용자는 실용 상승 한계, 즉 비행기가 여전히 초당 약 0.5미터만큼 고도를 얻을 수 있는 높이를 정해 두어요.\n\n이륙할 때 엔지니어는 장애물 통과 여유를 가장 중요하게 봐요. 가파른 상승은 고도를 얻는 가장 빠른 방법이 아니더라도 활주로 근처의 나무와 건물 위로 비행기를 넘겨 줘요."
+ },
+ "quiz": [
+  {
+   "type": "num",
+   "q": "중량 20,000 N인 비행기가 속도 80 m/s로 상승해요. 추력은 5,000 N, 항력은 2,000 N이에요. 상승률은 몇 m/s일까요? (상승각이 작아 L≈W로 봐요. 숫자만 입력)",
+   "answer": 12,
+   "tol": 0.02,
+   "unit": "m/s",
+   "explain": "$\\sin\\gamma=(T-D)/W=3{,}000/20{,}000=0.15$이고, $RC=V\\sin\\gamma=80\\times0.15=12$ m/s예요."
+  },
+  {
+   "type": "mc",
+   "q": "추력이 속도와 상관없이 일정한 제트기에서 상승각이 가장 큰 속도는 대략 어디일까요?",
+   "choices": [
+    "최소 항력 속도 근처",
+    "최소 동력 속도보다 훨씬 느린 실속 직전",
+    "최고 수평 속도 근처",
+    "항력이 가장 큰 속도"
+   ],
+   "answer": 0,
+   "explain": "$\\sin\\gamma=(T-D)/W$에서 $T$가 일정하면 $D$가 최소일 때 상승각이 최대예요. 그 속도가 최소 항력 속도예요."
+  },
+  {
+   "type": "ox",
+   "q": "상승률이 0이 되는 고도는 실용 상승 한계(service ceiling)이다.",
+   "answer": false,
+   "explain": "상승률이 0이 되는 고도는 절대 상승 한계예요. 실용 상승 한계는 상승률이 약 0.5 m/s로 떨어지는 고도예요."
+  },
+  {
+   "type": "mc",
+   "q": "Read the passage: 'The rate of climb equals the excess power divided by the weight.' An aircraft weighs 30,000 N and has 90 kW of excess power. What is its rate of climb?",
+   "choices": [
+    "3 m/s",
+    "0.33 m/s",
+    "30 m/s",
+    "2.7 m/s"
+   ],
+   "answer": 0,
+   "explain": "Rate of climb = excess power / weight = 90,000 W / 30,000 N = 3 m/s."
+  }
+ ],
+ "test": [
+  {
+   "type": "num",
+   "q": "중량 15,000 N인 프로펠러기의 축 동력은 200 kW, 프로펠러 효율은 0.8이에요. 어떤 속도에서 필요 동력이 100 kW라면 이때의 상승률은 몇 m/s일까요? (숫자만 입력)",
+   "answer": 4,
+   "tol": 0.02,
+   "unit": "m/s",
+   "explain": "$P_A=0.8\\times200=160$ kW이고 잉여 동력은 $160-100=60$ kW예요. $RC=60{,}000/15{,}000=4$ m/s예요."
+  },
+  {
+   "type": "num",
+   "q": "제트기가 속도 100 m/s로 상승률 8 m/s로 올라가고 있어요. 상승각은 몇 도일까요? (숫자만 입력, 소수 둘째 자리까지)",
+   "answer": 4.59,
+   "tol": 0.02,
+   "unit": "°",
+   "explain": "$\\sin\\gamma=RC/V=8/100=0.08$이므로 $\\gamma=\\arcsin0.08\\approx4.59^\\circ$예요."
+  },
+  {
+   "type": "mc",
+   "q": "고도가 높아질수록 비행기의 상승률이 줄어 결국 0이 되는 가장 중요한 이유는 무엇일까요?",
+   "choices": [
+    "공기 밀도가 줄어 가용 추력·동력이 감소해 잉여가 사라지기 때문이에요",
+    "고도가 높아지면 중력이 사라지기 때문이에요",
+    "고도가 높아지면 날개의 양력이 항상 커지기 때문이에요",
+    "고도가 높아지면 최소 항력이 0이 되기 때문이에요"
+   ],
+   "answer": 0,
+   "explain": "고도가 오르면 밀도가 줄어 엔진이 낼 수 있는 추력·동력이 감소해요. 최소 항력은 거의 그대로이므로 잉여가 점점 줄어 0이 되는 고도가 절대 상승 한계예요."
+  }
+ ],
+ "further": [
+  {
+   "title": "Wikipedia — Rate of climb",
+   "url": "https://en.wikipedia.org/wiki/Rate_of_climb",
+   "lang": "en"
+  },
+  {
+   "title": "Wikipedia — Service ceiling",
+   "url": "https://en.wikipedia.org/wiki/Service_ceiling",
+   "lang": "en"
+  }
+ ]
+}
