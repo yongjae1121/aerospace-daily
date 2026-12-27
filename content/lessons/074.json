@@ -1,0 +1,175 @@
+{
+  "day": 74,
+  "title": "활공 비행",
+  "title_en": "Gliding Flight",
+  "level": 3,
+  "minutes": 20,
+  "summary": "엔진이 멈춰도 비행기는 L/D만큼 멀리 활공해요. 활공비, 침하율, 바람의 영향과 허드슨 강의 기적을 계산으로 이해해요.",
+  "objectives": [
+    "활공각과 활공비가 $L/D$로 정해짐을 설명할 수 있다.",
+    "고도와 $L/D$로 최대 활공 거리와 침하율을 계산할 수 있다.",
+    "최대 거리 속도와 최소 침하율 속도의 차이, 바람의 영향을 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "sink rate",
+      "pron": "sɪŋk reɪt",
+      "pos": "n.",
+      "ko": "침하율",
+      "def": "the speed at which an aircraft loses height",
+      "ex": "The glider's sink rate was only one meter per second.",
+      "ex_ko": "그 글라이더의 침하율은 초당 1 m밖에 되지 않았어요."
+    },
+    {
+      "en": "glide path",
+      "pron": "ɡlaɪd pæθ",
+      "pos": "n.",
+      "ko": "활공 경로",
+      "def": "the sloping line along which an aircraft descends",
+      "ex": "The pilot kept the plane on a steady glide path toward the runway.",
+      "ex_ko": "조종사는 비행기를 활주로를 향한 일정한 활공 경로에 유지했어요."
+    },
+    {
+      "en": "updraft",
+      "pron": "ˈʌpdræft",
+      "pos": "n.",
+      "ko": "상승 기류",
+      "def": "a current of air moving upward",
+      "ex": "Glider pilots circle inside an updraft to gain height.",
+      "ex_ko": "글라이더 조종사들은 상승 기류 안에서 원을 그리며 고도를 얻어요."
+    },
+    {
+      "en": "soar",
+      "pron": "sɔːr",
+      "pos": "v.",
+      "ko": "(엔진 없이) 활공 비행하다, 높이 날다",
+      "def": "to fly for a long time without engine power, using rising air",
+      "ex": "Eagles soar for hours above the ridge.",
+      "ex_ko": "독수리는 산등성이 위에서 몇 시간씩 날개를 펴고 날아요."
+    },
+    {
+      "en": "tailwind",
+      "pron": "ˈteɪlwɪnd",
+      "pos": "n.",
+      "ko": "뒷바람",
+      "def": "wind blowing in the same direction as an aircraft is moving",
+      "ex": "A strong tailwind helped the flight arrive early.",
+      "ex_ko": "강한 뒷바람 덕분에 비행기가 일찍 도착했어요."
+    },
+    {
+      "en": "ditch",
+      "pron": "dɪtʃ",
+      "pos": "v.",
+      "ko": "(비행기를) 물 위에 불시착시키다",
+      "def": "to make an emergency landing on water",
+      "ex": "The crew had to ditch the aircraft in the river.",
+      "ex_ko": "승무원들은 비행기를 강에 불시착시켜야 했어요."
+    },
+    {
+      "en": "forced landing",
+      "pron": "fɔːst ˈlændɪŋ",
+      "pos": "n.",
+      "ko": "강제 착륙",
+      "def": "a landing made because of an emergency, not by choice",
+      "ex": "The engine failure led to a forced landing in a field.",
+      "ex_ko": "엔진 고장 때문에 들판에 강제 착륙하게 되었어요."
+    },
+    {
+      "en": "bird strike",
+      "pron": "bɜːd straɪk",
+      "pos": "n.",
+      "ko": "조류 충돌",
+      "def": "a collision between a bird and an aircraft",
+      "ex": "A bird strike can damage an engine during takeoff.",
+      "ex_ko": "조류 충돌은 이륙 중에 엔진을 손상시킬 수 있어요."
+    }
+  ],
+  "reading": {
+    "title": "When the Engines Stop",
+    "en": "After a bird strike, an airliner can lose both engines within seconds. Even then it is not simply falling. With no thrust, the wings still produce lift, and the aircraft follows a gentle glide path toward the ground. A typical airliner moves forward about seventeen meters for every meter of height it loses, so a pilot at 850 meters has about three minutes and fourteen kilometers to work with.\n\nThe best choice is often not the nearest airport. If the runway is too far away, the crew must ditch the aircraft or make a forced landing on open ground. The pilot must also watch the sink rate, because a speed that is too high or too low increases it. Wind matters as well: a headwind shortens the distance, while a tailwind extends it.\n\nGlider pilots turn this limit into an art. They look for an updraft, circle inside it to gain height, and then glide to the next one. In this way they can soar for hours and travel hundreds of kilometers without any engine.",
+    "ko": "조류 충돌이 일어나면 여객기는 몇 초 만에 양쪽 엔진을 모두 잃을 수 있어요. 그래도 그냥 떨어지는 것은 아니에요. 추력이 없어도 날개는 여전히 양력을 만들고, 비행기는 땅을 향해 완만한 활공 경로를 따라가요. 보통 여객기는 고도를 1 m 잃을 때마다 앞으로 약 17 m를 나아가므로, 850 m 높이에 있는 조종사에게는 약 3분과 14 km의 여유가 있어요.\n\n가장 좋은 선택이 가장 가까운 공항인 것은 아니에요. 활주로가 너무 멀면 승무원은 비행기를 물 위에 불시착시키거나 탁 트인 땅에 강제 착륙해야 해요. 조종사는 침하율도 지켜봐야 해요. 속도가 너무 빠르거나 너무 느리면 침하율이 커지기 때문이에요. 바람도 중요해요. 맞바람은 거리를 줄이고 뒷바람은 거리를 늘려요.\n\n글라이더 조종사들은 이 한계를 하나의 기술로 바꿔요. 상승 기류를 찾아 그 안에서 원을 그리며 고도를 얻고, 다음 기류까지 활공해요. 이렇게 하면 엔진 없이도 몇 시간씩 날고 수백 km를 갈 수 있어요."
+  },
+  "quiz": [
+    {
+      "type": "num",
+      "q": "활공비 25인 글라이더가 고도 2,000 m에서 엔진 없이 정지한 공기를 활공해요. 최대 수평 활공 거리는 몇 km일까요? (숫자만 입력)",
+      "answer": 50,
+      "tol": 0.02,
+      "unit": "km",
+      "explain": "$R=h(L/D)=2{,}000\\times25=50{,}000$ m $=50$ km예요."
+    },
+    {
+      "type": "num",
+      "q": "$L/D=20$인 비행기가 속도 30 m/s로 활공해요. 침하율은 몇 m/s일까요? (숫자만 입력)",
+      "answer": 1.5,
+      "tol": 0.02,
+      "unit": "m/s",
+      "explain": "$V_s=V/(L/D)=30/20=1.5$ m/s예요."
+    },
+    {
+      "type": "ox",
+      "q": "같은 모양의 글라이더라도 짐을 더 실어 무거워지면, 정지한 공기에서 최대 활공 거리는 짧아진다.",
+      "answer": false,
+      "explain": "활공비는 $L/D$로만 정해지고 무게와 무관해요. 무거워지면 최적 속도 $V_{md}$가 빨라질 뿐 최대 거리는 같아요."
+    },
+    {
+      "type": "mc",
+      "q": "Read the passage: 'A glider with a glide ratio of 40 loses 1,000 m of height in still air.' How far does it travel horizontally?",
+      "choices": [
+        "40 km",
+        "25 m",
+        "4 km",
+        "400 km"
+      ],
+      "answer": 0,
+      "explain": "Distance = height × glide ratio = 1,000 m × 40 = 40,000 m = 40 km."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "기생 항력 계수 $C_{D0}=0.025$, 유도 항력 계수 $K=0.05$인 비행기가 고도 3,000 m에서 엔진을 잃었어요. $(L/D)_{\\max}=1/(2\\sqrt{KC_{D0}})$일 때, 정지한 공기에서의 최대 활공 거리는 몇 km일까요? (숫자만 입력, 소수 첫째 자리까지)",
+      "answer": 42.4,
+      "tol": 0.02,
+      "unit": "km",
+      "explain": "$(L/D)_{\\max}=1/(2\\sqrt{0.05\\times0.025})=1/(2\\times0.03536)\\approx14.14$이에요. $R=3{,}000\\times14.14\\approx42{,}400$ m $=42.4$ km예요."
+    },
+    {
+      "type": "num",
+      "q": "공기에 대한 속도 30 m/s로 활공비 40을 유지하는 글라이더가 10 m/s의 맞바람 속에서 고도 1,500 m를 잃어요. 땅에 대한 수평 거리는 몇 km일까요? (숫자만 입력)",
+      "answer": 40,
+      "tol": 0.02,
+      "unit": "km",
+      "explain": "정지한 공기에서는 $1{,}500\\times40=60$ km예요. 대지 속도가 $30-10=20$ m/s이므로 $60\\times20/30=40$ km예요."
+    },
+    {
+      "type": "mc",
+      "q": "엔진이 꺼진 비행기가 (정지한 공기에서) 가장 오래 공중에 머물려면 어떤 속도로 날아야 할까요?",
+      "choices": [
+        "필요 동력이 최소인 속도 $V_{mp}$ (최소 침하율)",
+        "양항비 $L/D$가 최대인 속도 $V_{md}$",
+        "실속 속도보다 더 느린 속도",
+        "가능한 한 가장 빠른 속도"
+      ],
+      "answer": 0,
+      "explain": "침하율은 $P_R/W$이므로 필요 동력이 최소인 $V_{mp}\\approx0.76V_{md}$에서 가장 작아요. $V_{md}$는 가장 멀리 가는 속도예요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Glide ratio",
+      "url": "https://en.wikipedia.org/wiki/Glide_ratio",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — US Airways Flight 1549",
+      "url": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Gimli Glider",
+      "url": "https://en.wikipedia.org/wiki/Gimli_Glider",
+      "lang": "en"
+    }
+  ]
+}
