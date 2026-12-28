@@ -1,0 +1,170 @@
+{
+  "day": 75,
+  "title": "항속 거리와 브레게 방정식",
+  "title_en": "Range and the Breguet Equation",
+  "level": 3,
+  "minutes": 22,
+  "summary": "연료를 태우며 가벼워지는 비행기는 얼마나 멀리 갈까요? 연료 소비율과 브레게 항속 방정식으로 장거리 여객기의 연료량을 계산해요.",
+  "objectives": [
+    "연료 소비율의 의미와 단위를 설명할 수 있다.",
+    "브레게 항속 방정식 $R=\\frac{V}{c}\\frac{L}{D}\\ln\\frac{W_0}{W_1}$을 유도하고 계산에 쓸 수 있다.",
+    "브레게 방정식과 로켓 방정식의 공통점과 차이를 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "range",
+      "pron": "reɪndʒ",
+      "pos": "n.",
+      "ko": "항속 거리",
+      "def": "the greatest distance an aircraft can fly on one load of fuel",
+      "ex": "The new jet has a range of more than ten thousand kilometers.",
+      "ex_ko": "그 새 제트기의 항속 거리는 1만 km가 넘어요."
+    },
+    {
+      "en": "specific fuel consumption",
+      "pron": "spəˈsɪfɪk fjuːəl kənˈsʌmpʃən",
+      "pos": "n.",
+      "ko": "연료 소비율",
+      "def": "the fuel burned per unit of thrust in each unit of time",
+      "ex": "Engineers lowered the specific fuel consumption by improving the fan.",
+      "ex_ko": "엔지니어들은 팬을 개선해 연료 소비율을 낮췄어요."
+    },
+    {
+      "en": "fuel burn",
+      "pron": "ˈfjuːəl bɜːn",
+      "pos": "n.",
+      "ko": "연료 소모(량)",
+      "def": "the amount of fuel an aircraft uses during a flight",
+      "ex": "Lighter materials reduce the fuel burn of the airliner.",
+      "ex_ko": "더 가벼운 소재는 여객기의 연료 소모량을 줄여요."
+    },
+    {
+      "en": "long-haul",
+      "pron": "ˈlɒŋ hɔːl",
+      "pos": "adj.",
+      "ko": "장거리의",
+      "def": "covering a great distance, especially in air travel",
+      "ex": "Long-haul flights need very efficient engines.",
+      "ex_ko": "장거리 비행에는 효율이 아주 높은 엔진이 필요해요."
+    },
+    {
+      "en": "takeoff weight",
+      "pron": "ˈteɪkɒf weɪt",
+      "pos": "n.",
+      "ko": "이륙 무게",
+      "def": "the total weight of an aircraft at the moment it leaves the ground",
+      "ex": "Fuel made up a third of the takeoff weight.",
+      "ex_ko": "연료가 이륙 무게의 3분의 1을 차지했어요."
+    },
+    {
+      "en": "landing weight",
+      "pron": "ˈlændɪŋ weɪt",
+      "pos": "n.",
+      "ko": "착륙 무게",
+      "def": "the weight of an aircraft when it touches down",
+      "ex": "The landing weight is lower because fuel has been burned.",
+      "ex_ko": "연료를 태웠기 때문에 착륙 무게는 더 낮아요."
+    },
+    {
+      "en": "step climb",
+      "pron": "step klaɪm",
+      "pos": "n.",
+      "ko": "계단 상승",
+      "def": "a climb to a higher cruise altitude in stages as the aircraft becomes lighter",
+      "ex": "The crew requested a step climb after five hours of flight.",
+      "ex_ko": "승무원은 비행 5시간 후 계단 상승을 요청했어요."
+    },
+    {
+      "en": "fuel load",
+      "pron": "ˈfjuːəl ləʊd",
+      "pos": "n.",
+      "ko": "탑재 연료량",
+      "def": "the amount of fuel carried on board at departure",
+      "ex": "A larger fuel load increases both range and takeoff weight.",
+      "ex_ko": "탑재 연료량이 늘면 항속 거리와 이륙 무게가 모두 늘어요."
+    }
+  ],
+  "reading": {
+    "title": "Why Long Flights Burn Less Than You Think",
+    "en": "Planning a long-haul flight is a balancing act. A larger fuel load gives an airplane more range, but it also increases the takeoff weight, and every extra kilogram must be lifted and carried for hours. Engineers therefore cannot simply double the fuel to double the distance.\n\nThe key quantity is specific fuel consumption, which tells us how much fuel an engine burns to produce a given thrust. Modern engines have lowered it steadily, and each small improvement adds up over many hours. At the same time, the airplane becomes lighter as fuel is used, so the fuel burn per hour falls during the trip. Pilots take advantage of this by requesting a step climb to a higher altitude, where the thinner air allows efficient cruise at the lower landing weight.\n\nBecause of these effects, designers describe range with a logarithm rather than a straight line. The same idea appears in rocket science, although a rocket cannot use air or wings to help it. Comparing the two shows why even a jet that looks wasteful on the runway is remarkably efficient in the sky.",
+    "ko": "장거리 비행을 계획하는 일은 균형 잡기예요. 연료를 더 많이 실으면 항속 거리는 늘지만 이륙 무게도 늘고, 추가된 1 kg마다 몇 시간 동안 들어 올려 날라야 해요. 그래서 엔지니어들은 연료를 두 배로 실어 거리를 두 배로 늘릴 수는 없어요.\n\n핵심 양은 연료 소비율이에요. 엔진이 주어진 추력을 내기 위해 얼마나 연료를 태우는지를 알려 줘요. 현대 엔진은 이 값을 꾸준히 낮춰 왔고, 작은 개선도 여러 시간에 걸쳐 쌓여요. 동시에 연료를 쓸수록 비행기가 가벼워지므로 시간당 연료 소모량은 비행 중에 줄어들어요. 조종사들은 이를 이용해 더 높은 고도로 계단 상승을 요청하는데, 공기가 더 희박한 그곳에서는 낮아진 착륙 무게에서 효율적으로 순항할 수 있어요.\n\n이런 효과 때문에 설계자들은 항속 거리를 직선이 아닌 로그로 나타내요. 같은 개념이 로켓 과학에도 나오지만, 로켓은 공기나 날개의 도움을 받을 수 없어요. 둘을 비교하면 활주로에서는 낭비처럼 보이는 제트기도 하늘에서는 놀랄 만큼 효율적인 이유를 알 수 있어요."
+  },
+  "quiz": [
+    {
+      "type": "num",
+      "q": "순항 속도 230 m/s, $L/D=17$, $c=1.6\\times10^{-4}\\ \\text{s}^{-1}$인 제트기가 순항 중 무게를 $W_0/W_1=1.25$만큼 줄였어요. 항속 거리는 몇 km일까요? (숫자만 입력)",
+      "answer": 5453,
+      "tol": 0.02,
+      "unit": "km",
+      "explain": "$R=\\frac{230}{1.6\\times10^{-4}}\\times17\\times\\ln1.25=1.4375\\times10^6\\times17\\times0.22314\\approx5.453\\times10^6$ m, 약 5,453 km예요."
+    },
+    {
+      "type": "num",
+      "q": "$V=250$ m/s, $L/D=20$, $c=1.67\\times10^{-4}\\ \\text{s}^{-1}$인 비행기가 8,000 km를 순항하려면 필요한 무게비 $W_0/W_1$은 얼마일까요? (숫자만 입력, 소수 둘째 자리까지)",
+      "answer": 1.31,
+      "tol": 0.02,
+      "unit": "",
+      "explain": "$\\frac{W_0}{W_1}=\\exp\\!\\left(\\frac{Rc}{V(L/D)}\\right)=\\exp\\!\\left(\\frac{8\\times10^6\\times1.67\\times10^{-4}}{250\\times20}\\right)=e^{0.2672}\\approx1.31$이에요."
+    },
+    {
+      "type": "mc",
+      "q": "다른 조건은 그대로 두고 엔진의 연료 소비율 $c$를 20% 줄이면(0.8배) 제트기의 항속 거리는 어떻게 될까요?",
+      "choices": [
+        "약 20% 늘어난다",
+        "약 25% 늘어난다",
+        "약 80% 늘어난다",
+        "변하지 않는다"
+      ],
+      "answer": 1,
+      "explain": "$R\\propto1/c$이므로 $c$가 0.8배가 되면 $R$은 $1/0.8=1.25$배, 즉 약 25% 늘어요."
+    },
+    {
+      "type": "mc",
+      "q": "According to the passage, why can't engineers double the range simply by doubling the fuel?",
+      "choices": [
+        "Extra fuel increases the takeoff weight, so more fuel is needed to carry it.",
+        "Engines cannot burn more than a fixed amount of fuel.",
+        "Airplanes cannot fly higher than a certain altitude.",
+        "Fuel is lighter than air at high altitude."
+      ],
+      "answer": 0,
+      "explain": "The passage says a larger fuel load also increases takeoff weight, and every extra kilogram must be carried for hours, so range does not grow in proportion to fuel."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "어떤 엔진의 연료 소비율이 $c=0.6\\ \\text{h}^{-1}$이에요. 이 엔진의 '공기 흡입 엔진 비추력' $1/c$는 몇 초일까요? (1시간 = 3,600 s, 숫자만 입력)",
+      "answer": 6000,
+      "tol": 0.02,
+      "unit": "s",
+      "explain": "$1/c=1/(0.6/3600)=3600/0.6=6{,}000$ s예요. 로켓의 비추력(약 300~450 s)보다 훨씬 커요."
+    },
+    {
+      "type": "ox",
+      "q": "브레게 방정식에서 연료를 2배로 실으면 항속 거리도 정확히 2배가 된다.",
+      "answer": false,
+      "explain": "항속 거리는 $\\ln(W_0/W_1)$에 비례하므로 연료와 정비례하지 않아요. 연료가 늘면 이륙 무게도 늘어 효과가 줄어요."
+    },
+    {
+      "type": "num",
+      "q": "이륙 무게 300 t의 여객기가 순항 중 연료 90 t을 썼어요. $V=250$ m/s, $L/D=19$, $c=1.7\\times10^{-4}\\ \\text{s}^{-1}$일 때 항속 거리는 몇 km일까요? (숫자만 입력)",
+      "answer": 9966,
+      "tol": 0.02,
+      "unit": "km",
+      "explain": "$W_1=300-90=210$ t이므로 $\\ln(300/210)=0.3567$이에요. $R=\\frac{250}{1.7\\times10^{-4}}\\times19\\times0.3567\\approx9.97\\times10^6$ m, 약 9,966 km예요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Range (aeronautics)",
+      "url": "https://en.wikipedia.org/wiki/Range_(aeronautics)",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Thrust-specific fuel consumption",
+      "url": "https://en.wikipedia.org/wiki/Thrust-specific_fuel_consumption",
+      "lang": "en"
+    }
+  ]
+}
