@@ -1,0 +1,170 @@
+{
+  "day": 76,
+  "title": "체공 시간",
+  "title_en": "Endurance",
+  "level": 3,
+  "minutes": 22,
+  "summary": "멀리가 아니라 오래 떠 있으려면 어떻게 날아야 할까요? 제트기와 프로펠러기의 체공 시간 식과 정찰 무인기의 설계 조건을 알아봐요.",
+  "objectives": [
+    "체공 시간과 항속 거리의 차이를 설명할 수 있다.",
+    "제트기의 체공 시간 $E=\\frac{1}{c}\\frac{L}{D}\\ln\\frac{W_0}{W_1}$을 유도하고 계산에 쓸 수 있다.",
+    "프로펠러기의 최대 체공 조건($C_L^{3/2}/C_D$ 최대)을 설명하고 체공 시간을 계산할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "loiter",
+      "pron": "ˈlɔɪtər",
+      "pos": "v.",
+      "ko": "(한 구역 위를) 선회하며 머물다",
+      "def": "to fly slowly over one area for a long time",
+      "ex": "The drone can loiter over the storm for many hours.",
+      "ex_ko": "그 무인기는 폭풍 위에서 여러 시간 머무를 수 있어요."
+    },
+    {
+      "en": "surveillance",
+      "pron": "sərˈveɪləns",
+      "pos": "n.",
+      "ko": "감시",
+      "def": "the careful watching of an area or a target",
+      "ex": "Long wings help a surveillance aircraft stay in the air all day.",
+      "ex_ko": "긴 날개는 감시 항공기가 하루 종일 떠 있도록 도와줘요."
+    },
+    {
+      "en": "reconnaissance",
+      "pron": "rɪˈkɒnɪsns",
+      "pos": "n.",
+      "ko": "정찰",
+      "def": "the act of collecting information about an area",
+      "ex": "The reconnaissance flight returned with clear images of the coast.",
+      "ex_ko": "정찰 비행은 해안의 선명한 영상을 가지고 돌아왔어요."
+    },
+    {
+      "en": "on station",
+      "pron": "ɒn ˈsteɪʃn",
+      "pos": "adj.",
+      "ko": "임무 구역에 도착해 있는",
+      "def": "present at the assigned place and ready to do the mission",
+      "ex": "The aircraft stayed on station for twenty hours.",
+      "ex_ko": "그 항공기는 20시간 동안 임무 구역에 머물렀어요."
+    },
+    {
+      "en": "unmanned aerial vehicle",
+      "pron": "ʌnˈmænd ˈeəriəl ˈviːəkl",
+      "pos": "n.",
+      "ko": "무인 항공기",
+      "def": "an aircraft that flies without a pilot on board",
+      "ex": "An unmanned aerial vehicle can fly longer because no crew needs rest.",
+      "ex_ko": "무인 항공기는 승무원이 쉴 필요가 없어서 더 오래 날 수 있어요."
+    },
+    {
+      "en": "battery",
+      "pron": "ˈbætəri",
+      "pos": "n.",
+      "ko": "배터리",
+      "def": "a device that stores electrical energy for later use",
+      "ex": "A solar plane charges its battery during the day.",
+      "ex_ko": "태양광 비행기는 낮 동안 배터리를 충전해요."
+    },
+    {
+      "en": "sortie",
+      "pron": "ˈsɔːti",
+      "pos": "n.",
+      "ko": "출격, 1회 임무 비행",
+      "def": "one flight by a single aircraft on a mission",
+      "ex": "Each sortie lasted about ten hours.",
+      "ex_ko": "임무 비행은 한 번에 약 10시간씩 이어졌어요."
+    },
+    {
+      "en": "slender",
+      "pron": "ˈslendər",
+      "pos": "adj.",
+      "ko": "가늘고 긴",
+      "def": "long and thin in shape",
+      "ex": "The slender wing reduces drag caused by lift.",
+      "ex_ko": "가늘고 긴 날개는 양력 때문에 생기는 항력을 줄여요."
+    }
+  ],
+  "reading": {
+    "title": "Staying Up Instead of Going Far",
+    "en": "Most airplanes are judged by how far they can travel, but some are built to do the opposite. A surveillance aircraft must loiter over one area for many hours, so its designers care about time rather than distance. Engineers call this ability endurance, although the word has a special meaning here: how long an aircraft can stay in the air with the fuel it carries.\n\nAn unmanned aerial vehicle is ideal for this job because it needs no crew, no cabin, and no rest. To keep it flying longer, designers choose a slender wing, since a long thin wing creates less drag for the same lift. They also select the speed at which the engine needs the least power, which is usually slower than the speed for the longest range. A typical sortie may therefore be a slow, quiet flight that stays on station all day.\n\nSolar aircraft push the idea further. They collect energy from sunlight during the day and store it in a battery for the night. Because the energy comes free, their endurance can last for weeks.",
+    "ko": "대부분의 비행기는 얼마나 멀리 갈 수 있는지로 평가받지만, 어떤 비행기는 정반대의 목적으로 만들어져요. 감시 항공기는 한 구역 위에서 여러 시간 선회하며 머물러야 하므로, 설계자들은 거리보다 시간에 신경을 써요. 엔지니어들은 이 능력을 체공 시간(endurance)이라고 부르는데, 여기서는 실은 연료로 항공기가 공중에 얼마나 오래 머물 수 있는지를 뜻하는 특별한 의미예요.\n\n무인 항공기는 승무원도 객실도 휴식도 필요 없어서 이 임무에 이상적이에요. 더 오래 날게 하려고 설계자들은 가늘고 긴 날개를 골라요. 길고 가는 날개는 같은 양력에서 항력이 적게 생기기 때문이에요. 또 엔진이 가장 적은 동력을 쓰는 속도를 선택하는데, 이는 보통 항속 거리가 최대인 속도보다 느려요. 그래서 일반적인 임무 비행은 하루 종일 임무 구역에 머무는 느리고 조용한 비행이 될 수 있어요.\n\n태양광 항공기는 이 아이디어를 더 밀고 나가요. 낮에는 햇빛에서 에너지를 모아 밤을 위해 배터리에 저장해요. 에너지가 공짜라서 이들의 체공 시간은 몇 주까지 이어질 수 있어요."
+  },
+  "quiz": [
+    {
+      "type": "num",
+      "q": "연료 소비율 $c=1.5\\times10^{-4}\\ \\text{s}^{-1}$, $L/D=20$인 제트기가 순항 중 무게를 $W_0/W_1=1.5$만큼 줄였어요. 체공 시간은 몇 시간일까요? (숫자만 입력)",
+      "answer": 15.0,
+      "tol": 0.02,
+      "unit": "시간",
+      "explain": "$E=\\frac{1}{1.5\\times10^{-4}}\\times20\\times\\ln1.5=\\frac{20\\times0.4055}{1.5\\times10^{-4}}\\approx5.41\\times10^{4}$ s이고, 3,600으로 나누면 약 15.0시간이에요."
+    },
+    {
+      "type": "num",
+      "q": "$c=1.7\\times10^{-4}\\ \\text{s}^{-1}$, $L/D=15$인 제트 무인기가 10시간 체공하려면 필요한 무게비 $W_0/W_1$은 얼마일까요? (숫자만 입력, 소수 둘째 자리까지)",
+      "answer": 1.5,
+      "tol": 0.02,
+      "unit": "",
+      "explain": "$E=10\\times3600=36{,}000$ s이므로 $\\ln\\frac{W_0}{W_1}=\\frac{Ec}{L/D}=\\frac{36000\\times1.7\\times10^{-4}}{15}=0.408$이고, $W_0/W_1=e^{0.408}\\approx1.50$이에요."
+    },
+    {
+      "type": "mc",
+      "q": "포물선형 항력 곡선을 가진 프로펠러기가 가장 오래 떠 있으려면 어떤 값이 최대가 되는 조건으로 날아야 할까요?",
+      "choices": [
+        "$C_L^{3/2}/C_D$",
+        "$C_L^{1/2}/C_D$",
+        "$C_D/C_L$",
+        "$C_L$ 자체"
+      ],
+      "answer": 0,
+      "explain": "프로펠러기의 체공 시간은 $C_L^{3/2}/C_D$에 비례해요. 이 값이 최대일 때(최소 동력 조건) 연료가 가장 천천히 줄어요."
+    },
+    {
+      "type": "mc",
+      "q": "According to the passage, why is a slender wing useful for a long-endurance aircraft?",
+      "choices": [
+        "It creates less drag for the same amount of lift.",
+        "It lets the aircraft carry a larger crew.",
+        "It makes the aircraft fly faster than other types.",
+        "It allows the aircraft to use no fuel at all."
+      ],
+      "answer": 0,
+      "explain": "The passage says a long thin wing creates less drag for the same lift, which helps the aircraft stay in the air longer."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "$c=1.6\\times10^{-4}\\ \\text{s}^{-1}$, $L/D=16$인 제트기의 무게비가 $W_0/W_1=1.2$일 때 체공 시간은 몇 시간일까요? (숫자만 입력)",
+      "answer": 5.06,
+      "tol": 0.02,
+      "unit": "시간",
+      "explain": "$E=\\frac{16\\times\\ln1.2}{1.6\\times10^{-4}}=\\frac{16\\times0.1823}{1.6\\times10^{-4}}\\approx1.823\\times10^{4}$ s이고, 3,600으로 나누면 약 5.06시간이에요."
+    },
+    {
+      "type": "num",
+      "q": "$C_{D0}=0.025$, $K=0.04$인 프로펠러기가 최대 체공 조건($C_L=\\sqrt{3C_{D0}/K}$, $C_D=4C_{D0}$)으로 날 때 $C_L^{3/2}/C_D$의 값은 얼마일까요? (숫자만 입력)",
+      "answer": 16.0,
+      "tol": 0.02,
+      "unit": "",
+      "explain": "$C_L=\\sqrt{3\\times0.025/0.04}=1.369$, $C_D=0.1$이에요. $C_L^{3/2}=1.369^{1.5}=1.602$이므로 $1.602/0.1\\approx16.0$이에요."
+    },
+    {
+      "type": "ox",
+      "q": "다른 조건이 같을 때 제트기의 체공 시간은 $L/D$가 최대가 되는 속도로 날 때 가장 길다.",
+      "answer": true,
+      "explain": "제트기의 체공 시간 $E=\\frac{1}{c}\\frac{L}{D}\\ln\\frac{W_0}{W_1}$는 속도 $V$와 직접 관계가 없고 $L/D$에 비례해요. 그래서 $L/D$가 최대인 속도에서 최대예요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Unmanned aerial vehicle",
+      "url": "https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Range (aeronautics)",
+      "url": "https://en.wikipedia.org/wiki/Range_(aeronautics)",
+      "lang": "en"
+    }
+  ]
+}
