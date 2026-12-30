@@ -1,0 +1,174 @@
+{
+ "day": 77,
+ "title": "선회 비행과 하중 배수",
+ "title_en": "Turning Flight and Load Factor",
+ "level": 3,
+ "minutes": 20,
+ "summary": "비행기는 어떻게 방향을 바꿀까요? 경사각과 하중 배수의 관계, 선회 반경과 선회율, 그리고 조종사가 견디는 G까지 알아봐요.",
+ "objectives": [
+  "선회에서 $n=1/\\cos\\varphi$를 유도할 수 있다.",
+  "선회 반경과 선회율을 속도와 경사각으로 계산할 수 있다.",
+  "하중 배수가 실속 속도와 조종사에게 미치는 영향을 설명할 수 있다."
+ ],
+ "vocab": [
+  {
+   "en": "bank angle",
+   "pron": "bæŋk ˈæŋɡl",
+   "pos": "n.",
+   "ko": "경사각",
+   "def": "the angle at which an aircraft's wings tilt from level",
+   "ex": "The pilot kept a small bank angle during the landing approach.",
+   "ex_ko": "조종사는 착륙 접근 중 작은 경사각을 유지했어요."
+  },
+  {
+   "en": "banked turn",
+   "pron": "bæŋkt tɜːn",
+   "pos": "n.",
+   "ko": "경사 선회",
+   "def": "a turn in which the aircraft tilts its wings toward the inside of the curve",
+   "ex": "A banked turn lets lift pull the aircraft around the circle.",
+   "ex_ko": "경사 선회에서는 양력이 비행기를 원으로 끌어당겨요."
+  },
+  {
+   "en": "turn radius",
+   "pron": "tɜːn ˈreɪdiəs",
+   "pos": "n.",
+   "ko": "선회 반경",
+   "def": "the radius of the circle an aircraft flies during a turn",
+   "ex": "The turn radius grows quickly as speed increases.",
+   "ex_ko": "속도가 늘면 선회 반경이 빠르게 커져요."
+  },
+  {
+   "en": "turn rate",
+   "pron": "tɜːn reɪt",
+   "pos": "n.",
+   "ko": "선회율",
+   "def": "how fast the direction of flight changes, in degrees per second",
+   "ex": "A fighter needs a high turn rate to get behind its opponent.",
+   "ex_ko": "전투기는 상대 뒤를 잡으려면 높은 선회율이 필요해요."
+  },
+  {
+   "en": "g-force",
+   "pron": "dʒiː fɔːs",
+   "pos": "n.",
+   "ko": "G 힘(중력 배수 하중)",
+   "def": "the force on a body that is measured in multiples of normal gravity",
+   "ex": "The pilot felt a strong g-force in the tight turn.",
+   "ex_ko": "조종사는 급선회에서 강한 G를 느꼈어요."
+  },
+  {
+   "en": "blackout",
+   "pron": "ˈblækaʊt",
+   "pos": "n.",
+   "ko": "블랙아웃(시야 상실)",
+   "def": "a short loss of vision or consciousness when blood leaves the brain",
+   "ex": "High g-force can cause a blackout if the pilot is not trained.",
+   "ex_ko": "훈련되지 않으면 높은 G가 블랙아웃을 일으킬 수 있어요."
+  },
+  {
+   "en": "sustained",
+   "pron": "səˈsteɪnd",
+   "pos": "adj.",
+   "ko": "지속되는",
+   "def": "continuing for a long time without becoming weaker",
+   "ex": "A sustained turn needs enough thrust to overcome drag.",
+   "ex_ko": "지속 선회에는 항력을 이길 만큼의 추력이 필요해요."
+  },
+  {
+   "en": "tolerance",
+   "pron": "ˈtɒlərəns",
+   "pos": "n.",
+   "ko": "내성, 견디는 한계",
+   "def": "the ability to endure something without being harmed",
+   "ex": "Training improves a pilot's tolerance to high acceleration.",
+   "ex_ko": "훈련은 조종사의 고가속도 내성을 높여요."
+  }
+ ],
+ "reading": {
+  "title": "How Pilots Survive Tight Turns",
+  "en": "When an airplane makes a banked turn, the wing must produce more lift than the weight of the aircraft. This ratio is the load factor, and pilots often call it g-force. At two g, everything on board feels twice as heavy as usual. A passenger jet seldom exceeds that value, but a fighter can reach nine.\n\nHuman tolerance sets a limit as well. At high g-force, blood moves away from the head, vision narrows, and a blackout can follow. Fighter pilots wear a suit that squeezes the legs and stomach, and they tighten their muscles to keep blood in the brain. Even so, a sustained turn at high g is extremely tiring.\n\nBecause the turn radius depends on speed squared, a slower aircraft can turn in a much smaller circle. That is why a fighter flies at the right speed instead of the highest one when it needs to out-turn an opponent.",
+  "ko": "비행기가 경사 선회를 하면 날개는 기체 무게보다 더 큰 양력을 만들어야 해요. 이 비율이 하중 배수이고, 조종사들은 흔히 이것을 G라고 불러요. 2G에서는 기내의 모든 것이 평소보다 두 배 무겁게 느껴져요. 여객기는 이 값을 거의 넘지 않지만 전투기는 9까지 도달할 수 있어요.\n\n사람의 내성도 한계를 정해요. 높은 G에서는 피가 머리에서 빠져나가 시야가 좁아지고 블랙아웃이 올 수 있어요. 전투기 조종사는 다리와 배를 조여 주는 슈트를 입고, 근육에 힘을 주어 뇌에 피가 머물게 해요. 그래도 높은 G의 지속 선회는 극도로 힘들어요.\n\n선회 반경은 속도의 제곱에 따라 달라지므로, 느린 비행기는 훨씬 작은 원으로 돌 수 있어요. 그래서 전투기는 상대를 선회로 앞서야 할 때 가장 빠른 속도가 아니라 알맞은 속도로 날아요."
+ },
+ "quiz": [
+  {
+   "type": "num",
+   "q": "경사각 $60^\\circ$로 수평 선회하는 비행기의 하중 배수 $n$은 얼마일까요? (숫자만 입력)",
+   "answer": 2,
+   "tol": 0.02,
+   "unit": "",
+   "explain": "$n=1/\\cos60^\\circ=1/0.5=2$예요."
+  },
+  {
+   "type": "mc",
+   "q": "수평 선회 중 같은 속도에서 경사각을 크게 하면 선회 반경은 어떻게 될까요?",
+   "choices": [
+    "작아진다",
+    "커진다",
+    "변하지 않는다",
+    "비행기 무게에 따라 달라진다"
+   ],
+   "answer": 0,
+   "explain": "$r=V^2/(g\\tan\\varphi)$이므로 $\\varphi$가 커져 $\\tan\\varphi$가 커지면 $r$은 작아져요. 무게는 식에 들어가지 않아요."
+  },
+  {
+   "type": "num",
+   "q": "$V=200\\ \\text{m/s}$, 경사각 $45^\\circ$로 수평 선회할 때 선회 반경은 몇 m일까요? ($g=9.81\\ \\text{m/s}^2$, 숫자만 입력)",
+   "answer": 4078,
+   "tol": 0.02,
+   "unit": "m",
+   "explain": "$r=\\frac{200^2}{9.81\\times\\tan45^\\circ}=\\frac{40000}{9.81}\\approx4078$ m예요."
+  },
+  {
+   "type": "mc",
+   "q": "According to the passage, why can a slower aircraft turn in a smaller circle?",
+   "choices": [
+    "The turn radius depends on speed squared.",
+    "A slower aircraft has a lower load factor.",
+    "The wing produces no lift at low speed.",
+    "Slow aircraft always have stronger engines."
+   ],
+   "answer": 0,
+   "explain": "The passage says the turn radius depends on speed squared, so reducing speed shrinks the circle a lot."
+  }
+ ],
+ "test": [
+  {
+   "type": "ox",
+   "q": "수평 선회에서 경사각이 같다면, 무게가 다른 두 비행기의 선회 반경은 속도가 같을 때 서로 같다.",
+   "answer": true,
+   "explain": "$r=V^2/(g\\tan\\varphi)$에는 질량이 없어요. 속도와 경사각이 같으면 반경도 같아요."
+  },
+  {
+   "type": "num",
+   "q": "$V=150\\ \\text{m/s}$, $n=3$으로 수평 선회하는 비행기의 선회 반경은 몇 m일까요? ($g=9.81\\ \\text{m/s}^2$, 숫자만 입력)",
+   "answer": 811,
+   "tol": 0.02,
+   "unit": "m",
+   "explain": "$\\tan\\varphi=\\sqrt{3^2-1}=\\sqrt8\\approx2.828$이고 $r=\\frac{150^2}{9.81\\times2.828}\\approx811$ m예요."
+  },
+  {
+   "type": "mc",
+   "q": "평상시 실속 속도가 70 m/s인 비행기가 $n=2$로 선회할 때 실속 속도는 약 얼마일까요?",
+   "choices": [
+    "약 99 m/s",
+    "약 70 m/s",
+    "약 140 m/s",
+    "약 49 m/s"
+   ],
+   "answer": 0,
+   "explain": "$V_s\\sqrt n=70\\times1.414\\approx99$ m/s예요."
+  }
+ ],
+ "further": [
+  {
+   "title": "Wikipedia — Load factor (aeronautics)",
+   "url": "https://en.wikipedia.org/wiki/Load_factor_(aeronautics)",
+   "lang": "en"
+  },
+  {
+   "title": "Wikipedia — G-force",
+   "url": "https://en.wikipedia.org/wiki/G-force",
+   "lang": "en"
+  }
+ ]
+}
