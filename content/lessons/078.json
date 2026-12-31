@@ -1,0 +1,174 @@
+{
+  "day": 78,
+  "title": "V-n 선도와 비행 포락선",
+  "title_en": "The V-n Diagram and Flight Envelope",
+  "level": 3,
+  "minutes": 20,
+  "summary": "비행기는 얼마나 빠르게, 얼마나 세게 기동해도 안전할까요? 실속 한계와 구조 한계를 한 장에 담은 V-n 선도와 기동 속도, 돌풍 하중을 알아봐요.",
+  "objectives": [
+    "V-n 선도의 각 경계(실속·구조·최대 속도)의 의미를 설명할 수 있다.",
+    "$V_A=V_s\\sqrt{n_{\\lim}}$로 기동 속도를 계산할 수 있다.",
+    "돌풍 하중 배수 $\\Delta n$이 속도와 날개 하중에 어떻게 달라지는지 설명할 수 있다."
+  ],
+  "vocab": [
+    {
+      "en": "flight envelope",
+      "pron": "flaɪt ˈenvəloʊp",
+      "pos": "n.",
+      "ko": "비행 포락선",
+      "def": "the range of speeds and loads within which an aircraft can fly safely",
+      "ex": "Test pilots slowly expanded the flight envelope of the new fighter.",
+      "ex_ko": "시험 조종사들은 새 전투기의 비행 포락선을 천천히 넓혀 갔어요."
+    },
+    {
+      "en": "limit load",
+      "pron": "ˈlɪmɪt loʊd",
+      "pos": "n.",
+      "ko": "한계 하중",
+      "def": "the largest load an aircraft is expected to meet in service",
+      "ex": "The wing must carry the limit load without any permanent damage.",
+      "ex_ko": "날개는 영구적인 손상 없이 한계 하중을 견뎌야 해요."
+    },
+    {
+      "en": "ultimate load",
+      "pron": "ˈʌltɪmət loʊd",
+      "pos": "n.",
+      "ko": "극한 하중",
+      "def": "the limit load multiplied by a safety factor",
+      "ex": "The test wing broke only after it passed the ultimate load.",
+      "ex_ko": "시험용 날개는 극한 하중을 넘긴 뒤에야 부러졌어요."
+    },
+    {
+      "en": "safety factor",
+      "pron": "ˈseɪfti ˈfæktər",
+      "pos": "n.",
+      "ko": "안전 계수",
+      "def": "a number that shows how much stronger a structure is than the load it expects",
+      "ex": "Aircraft usually use a safety factor of 1.5.",
+      "ex_ko": "항공기는 보통 1.5의 안전 계수를 써요."
+    },
+    {
+      "en": "maneuvering speed",
+      "pron": "məˈnuːvərɪŋ spiːd",
+      "pos": "n.",
+      "ko": "기동 속도",
+      "def": "the speed below which the wing stalls before it can be overloaded",
+      "ex": "The pilot slowed to maneuvering speed before entering the rough air.",
+      "ex_ko": "조종사는 거친 공기로 들어가기 전에 기동 속도로 줄였어요."
+    },
+    {
+      "en": "gust",
+      "pron": "ɡʌst",
+      "pos": "n.",
+      "ko": "돌풍",
+      "def": "a sudden short burst of strong wind",
+      "ex": "A strong gust pushed the small plane upward.",
+      "ex_ko": "강한 돌풍이 작은 비행기를 위로 밀어 올렸어요."
+    },
+    {
+      "en": "yield",
+      "pron": "jiːld",
+      "pos": "v.",
+      "ko": "항복하다(영구 변형되다)",
+      "def": "to bend or deform permanently under load",
+      "ex": "The metal began to yield when the load grew too large.",
+      "ex_ko": "하중이 너무 커지자 금속이 영구 변형되기 시작했어요."
+    },
+    {
+      "en": "airworthiness",
+      "pron": "ˈerwɜːrðinəs",
+      "pos": "n.",
+      "ko": "감항성(안전하게 날 수 있는 상태)",
+      "def": "the condition of being safe and approved to fly",
+      "ex": "Authorities check the airworthiness of every new airplane.",
+      "ex_ko": "당국은 모든 신형 항공기의 감항성을 확인해요."
+    }
+  ],
+  "reading": {
+    "title": "Inside the Flight Envelope",
+    "en": "Every aircraft has a flight envelope, a region of speeds and loads where it can fly safely. On a V-n diagram, the left edge is the stall limit. Below a certain speed, the wing simply cannot make enough lift to produce a high load factor. The top edge is the structural limit, set by the limit load that the airframe can carry without bending permanently.\n\nEngineers add a safety factor of 1.5, so the ultimate load is higher than anything the aircraft should ever meet. A sudden gust can still add a surprising load, especially at high speed. For this reason, pilots slow down to maneuvering speed when the air becomes rough.\n\nBefore a new airplane receives its certificate of airworthiness, test pilots explore the envelope step by step. They begin with easy points, then move closer to the edges. Each test shows whether the real structure matches the calculations. In this way, an invisible boundary on a graph becomes a real, tested limit on which thousands of passengers depend.",
+    "ko": "모든 항공기에는 안전하게 날 수 있는 속도와 하중의 영역인 비행 포락선이 있어요. V-n 선도에서 왼쪽 경계는 실속 한계예요. 어떤 속도보다 느리면 날개가 높은 하중 배수를 낼 만큼의 양력을 도저히 만들 수 없어요. 위쪽 경계는 구조 한계로, 기체가 영구적으로 휘지 않고 견딜 수 있는 한계 하중으로 정해져요.\n\n엔지니어는 1.5의 안전 계수를 더해서, 극한 하중이 항공기가 만날 어떤 하중보다도 높게 만들어요. 그래도 갑작스러운 돌풍은 특히 빠른 속도에서 뜻밖의 하중을 더할 수 있어요. 그래서 조종사들은 공기가 거칠어지면 기동 속도로 줄여요.\n\n신형 비행기가 감항 증명을 받기 전에, 시험 조종사는 포락선을 한 단계씩 탐색해요. 쉬운 점에서 시작해 점점 경계에 가까이 가요. 시험마다 실제 구조가 계산과 맞는지 확인돼요. 이렇게 그래프 위의 보이지 않는 경계가, 수천 명의 승객이 의지하는 실제로 검증된 한계가 돼요."
+  },
+  "quiz": [
+    {
+      "type": "num",
+      "q": "한계 하중 배수가 $+2.5$이고 1G 실속 속도가 $45\\ \\text{m/s}$인 비행기의 기동 속도 $V_A$는 몇 m/s일까요?",
+      "answer": 71.15,
+      "tol": 0.02,
+      "unit": "m/s",
+      "explain": "$V_A=V_s\\sqrt{n_{\\lim}}=45\\sqrt{2.5}\\approx71.2\\ \\text{m/s}$예요."
+    },
+    {
+      "type": "mc",
+      "q": "V-n 선도의 왼쪽 경계(포물선)는 무엇을 뜻할까요?",
+      "choices": [
+        "최대 양력계수에 의한 실속 한계",
+        "날개가 부러지는 구조 한계",
+        "엔진이 낼 수 있는 최대 추력",
+        "설계 급강하 속도"
+      ],
+      "answer": 0,
+      "explain": "왼쪽 경계는 $n=(V/V_s)^2$ 형태의 실속 한계예요. 구조 한계는 위쪽 수평선, 최대 속도는 오른쪽 수직선이에요."
+    },
+    {
+      "type": "ox",
+      "q": "한계 하중까지의 하중에서는 기체에 영구 변형이 생기지 않아야 한다.",
+      "answer": true,
+      "explain": "한계 하중은 정상 운용 중 만날 수 있는 최대 하중이고, 이 하중까지 영구 변형이 없어야 해요. 영구 변형이 허용되는 쪽은 한계~극한 사이예요."
+    },
+    {
+      "type": "mc",
+      "q": "According to the passage, why do pilots slow down to maneuvering speed in rough air?",
+      "choices": [
+        "A sudden gust can add a large load, especially at high speed.",
+        "The engine cannot work at high speed.",
+        "The safety factor disappears in rough air.",
+        "The wing makes more lift at low speed."
+      ],
+      "answer": 0,
+      "explain": "The passage says a sudden gust can add a surprising load, especially at high speed, so pilots slow down."
+    }
+  ],
+  "test": [
+    {
+      "type": "num",
+      "q": "1G 실속 속도가 $40\\ \\text{m/s}$인 비행기가 $60\\ \\text{m/s}$로 날고 있어요. 실속 없이 낼 수 있는 최대 하중 배수는 얼마일까요? (숫자만 입력)",
+      "answer": 2.25,
+      "tol": 0.02,
+      "unit": "",
+      "explain": "$n_{\\max}=(V/V_s)^2=(60/40)^2=2.25$예요."
+    },
+    {
+      "type": "mc",
+      "q": "돌풍에 의한 하중 증가 $\\Delta n=\\rho V a U/[2(W/S)]$에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "속도 $V$가 클수록 $\\Delta n$이 커진다.",
+        "날개 하중이 클수록 $\\Delta n$이 커진다.",
+        "무게와 관계없이 일정하다.",
+        "속도가 빠를수록 $\\Delta n$이 작아진다."
+      ],
+      "answer": 0,
+      "explain": "식에서 $\\Delta n$은 $V$에 비례하고 $W/S$에 반비례해요. 그래서 빠르고 가벼운 비행기가 돌풍에 더 큰 영향을 받아요."
+    },
+    {
+      "type": "num",
+      "q": "한계 하중 배수가 $+6$이고 1G 실속 속도가 $40\\ \\text{m/s}$인 곡예 비행기의 기동 속도는 몇 m/s일까요?",
+      "answer": 97.98,
+      "tol": 0.02,
+      "unit": "m/s",
+      "explain": "$V_A=40\\sqrt6\\approx98.0\\ \\text{m/s}$예요."
+    }
+  ],
+  "further": [
+    {
+      "title": "Wikipedia — Flight envelope",
+      "url": "https://en.wikipedia.org/wiki/Flight_envelope",
+      "lang": "en"
+    },
+    {
+      "title": "Wikipedia — Maneuvering speed",
+      "url": "https://en.wikipedia.org/wiki/Maneuvering_speed",
+      "lang": "en"
+    }
+  ]
+}
