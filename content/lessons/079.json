@@ -1,0 +1,177 @@
+{
+ "day": 79,
+ "title": "이륙과 착륙",
+ "title_en": "Takeoff and Landing",
+ "level": 3,
+ "minutes": 20,
+ "summary": "이륙 활주 거리와 정지 거리를 식으로 계산하고, V1·VR·V2의 의미와 지면 효과, 역추진의 역할을 알아봐요.",
+ "objectives": [
+  "이륙 활주 거리와 착륙 정지 거리를 근사식으로 계산할 수 있다.",
+  "V1, VR, V2의 의미를 설명할 수 있다.",
+  "지면 효과와 역추진·스포일러의 역할을 설명할 수 있다."
+ ],
+ "vocab": [
+  {
+   "en": "takeoff roll",
+   "pron": "ˈteɪkɔːf roʊl",
+   "pos": "n.",
+   "ko": "이륙 활주",
+   "def": "The part of takeoff when the aircraft accelerates along the runway before leaving the ground.",
+   "ex": "The takeoff roll was longer because the air was hot and thin.",
+   "ex_ko": "공기가 덥고 희박해서 이륙 활주가 더 길었다."
+  },
+  {
+   "en": "rotation",
+   "pron": "roʊˈteɪʃən",
+   "pos": "n.",
+   "ko": "회전(기수 들기)",
+   "def": "The moment when the pilot raises the nose so the wing can produce more lift.",
+   "ex": "At rotation, the pilot pulled back on the control column.",
+   "ex_ko": "기수를 들 때 조종사는 조종간을 당겼다."
+  },
+  {
+   "en": "decision speed",
+   "pron": "dɪˈsɪʒən spiːd",
+   "pos": "n.",
+   "ko": "결정 속도(V1)",
+   "def": "The speed after which the crew should continue the takeoff even if a problem occurs.",
+   "ex": "The engine failed just before the decision speed, so the crew stopped.",
+   "ex_ko": "엔진이 결정 속도 직전에 고장나서 승무원들은 이륙을 중단했다."
+  },
+  {
+   "en": "ground effect",
+   "pron": "ɡraʊnd ɪˈfekt",
+   "pos": "n.",
+   "ko": "지면 효과",
+   "def": "The reduction of drag and gain in lift when a wing flies very close to the ground.",
+   "ex": "Ground effect makes the aircraft seem to float just above the runway.",
+   "ex_ko": "지면 효과 때문에 항공기가 활주로 바로 위에서 떠 있는 것처럼 보인다."
+  },
+  {
+   "en": "thrust reverser",
+   "pron": "θrʌst rɪˈvɜːrsər",
+   "pos": "n.",
+   "ko": "역추진 장치",
+   "def": "A device that turns engine exhaust forward to help slow an aircraft after landing.",
+   "ex": "The thrust reverser reduced the load on the brakes.",
+   "ex_ko": "역추진 장치는 브레이크의 부담을 줄였다."
+  },
+  {
+   "en": "spoiler",
+   "pron": "ˈspɔɪlər",
+   "pos": "n.",
+   "ko": "스포일러",
+   "def": "A panel on the wing that rises to reduce lift and increase drag.",
+   "ex": "The spoilers opened right after touchdown.",
+   "ex_ko": "접지 직후 스포일러가 펴졌다."
+  },
+  {
+   "en": "flare",
+   "pron": "fler",
+   "pos": "n. / v.",
+   "ko": "플레어(착지 직전 기수 들기)",
+   "def": "A small nose-up movement just before landing that reduces the rate of descent.",
+   "ex": "The pilot began the flare about five meters above the runway.",
+   "ex_ko": "조종사는 활주로 위 약 5미터에서 플레어를 시작했다."
+  },
+  {
+   "en": "touchdown",
+   "pron": "ˈtʌtʃdaʊn",
+   "pos": "n.",
+   "ko": "접지",
+   "def": "The moment when the wheels of an aircraft first touch the runway.",
+   "ex": "The touchdown was smooth despite the strong crosswind.",
+   "ex_ko": "강한 옆바람에도 접지는 부드러웠다."
+  }
+ ],
+ "reading": {
+  "title": "Why Runways Are So Long",
+  "en": "Every commercial flight begins with a race against the runway. During the takeoff roll, the engines push the aircraft forward until the wings produce enough lift to carry its weight. Because the distance needed grows with the square of the speed, a heavy aircraft on a hot day may need more than two kilometers of pavement.\n\nPilots follow three key speeds. Before the decision speed, they can stop safely if something goes wrong. After it, the safest choice is usually to continue. At rotation, the pilot raises the nose, and the aircraft leaves the ground. Just above the runway, ground effect briefly reduces drag, which helps the wing during this delicate moment.\n\nLanding demands the opposite skill: removing energy. After the flare and touchdown, spoilers spill lift from the wings so that the wheel brakes can grip, and a thrust reverser adds further stopping force. Together, these systems convert the kinetic energy of a fast-moving machine into heat in a remarkably short distance.",
+  "ko": "모든 민간 항공편은 활주로와의 경주로 시작해요. 이륙 활주 동안 엔진은 날개가 무게를 떠받칠 만큼의 양력을 낼 때까지 기체를 앞으로 밀어요. 필요한 거리는 속도의 제곱에 따라 늘어나기 때문에, 더운 날 무거운 항공기는 2킬로미터가 넘는 포장 구간이 필요할 수도 있어요.\n\n조종사는 세 가지 핵심 속도를 따라요. 결정 속도 전에는 문제가 생기면 안전하게 멈출 수 있어요. 그 이후에는 보통 계속 이륙하는 것이 가장 안전해요. 회전 때 조종사가 기수를 들면 항공기가 땅을 떠나요. 활주로 바로 위에서는 지면 효과가 잠시 항력을 줄여 이 섬세한 순간에 날개를 도와줘요.\n\n착륙은 정반대의 기술, 곧 에너지를 없애는 일이에요. 플레어와 접지 뒤에는 스포일러가 날개의 양력을 흘려보내 바퀴 브레이크가 잘 물리게 하고, 역추진 장치가 제동력을 더해요. 이 장치들이 함께 빠르게 움직이는 기계의 운동 에너지를 놀랄 만큼 짧은 거리에서 열로 바꿔요."
+ },
+ "quiz": [
+  {
+   "type": "num",
+   "q": "이륙 속도 $72\\ \\text{m/s}$인 비행기가 평균 가속도 $2.5\\ \\text{m/s}^2$로 달릴 때 이륙 활주 거리는 몇 m일까요?",
+   "answer": 1036.8,
+   "tol": 0.02,
+   "unit": "m",
+   "explain": "$s=V^2/(2a)=72^2/(2\\times2.5)=5184/5=1036.8\\ \\text{m}$예요."
+  },
+  {
+   "type": "mc",
+   "q": "V1(결정 속도)에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "이 속도 이후에는 원칙적으로 이륙을 계속한다",
+    "기수를 들기 시작하는 속도다",
+    "착륙 접근 속도다",
+    "엔진이 최대 추력을 내는 속도다"
+   ],
+   "answer": 0,
+   "explain": "V1은 이륙 중단과 계속 중 하나를 결정하는 기준이에요. 기수를 드는 속도는 VR이에요."
+  },
+  {
+   "type": "ox",
+   "q": "날개가 땅에 가까우면 유도 항력이 줄어든다.",
+   "answer": true,
+   "explain": "지면이 내리흐름을 막아 유도 항력이 줄어드는 것이 지면 효과예요."
+  },
+  {
+   "type": "mc",
+   "q": "According to the passage, what do spoilers do after touchdown?",
+   "choices": [
+    "They spill lift so the brakes can grip better.",
+    "They increase engine thrust.",
+    "They lift the nose of the aircraft.",
+    "They reduce the weight of the aircraft."
+   ],
+   "answer": 0,
+   "explain": "The passage says spoilers spill lift from the wings so that the wheel brakes can grip."
+  }
+ ],
+ "test": [
+  {
+   "type": "num",
+   "q": "접지 속도 $80\\ \\text{m/s}$인 항공기가 제동 마찰계수 $\\mu_b=0.5$로 제동합니다. $g=9.81\\ \\text{m/s}^2$일 때 정지 거리는 몇 m일까요?",
+   "answer": 652.4,
+   "tol": 0.02,
+   "unit": "m",
+   "explain": "$a=0.5\\times9.81=4.905$이므로 $s=80^2/(2\\times4.905)\\approx652.4\\ \\text{m}$예요."
+  },
+  {
+   "type": "mc",
+   "q": "고온·고지대 공항에서 이륙 활주 거리가 길어지는 주된 이유는?",
+   "choices": [
+    "공기 밀도가 낮아 더 큰 속도가 필요하고 추력도 줄어서",
+    "중력이 더 커져서",
+    "활주로 마찰이 없어져서",
+    "날개 면적이 줄어서"
+   ],
+   "answer": 0,
+   "explain": "밀도가 낮으면 같은 양력을 얻으려면 더 빨라야 하고, 엔진 추력도 줄어 가속이 느려져요."
+  },
+  {
+   "type": "ox",
+   "q": "속도가 2배가 되면 같은 감속도에서 정지 거리는 2배가 된다.",
+   "answer": false,
+   "explain": "$s=V^2/(2a)$이므로 속도가 2배면 정지 거리는 4배가 돼요."
+  }
+ ],
+ "further": [
+  {
+   "title": "Wikipedia — V speeds",
+   "url": "https://en.wikipedia.org/wiki/V_speeds",
+   "lang": "en"
+  },
+  {
+   "title": "Wikipedia — Ground effect (aerodynamics)",
+   "url": "https://en.wikipedia.org/wiki/Ground_effect_(aerodynamics)",
+   "lang": "en"
+  },
+  {
+   "title": "NASA — Aircraft Takeoff Performance",
+   "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/takeoff.html",
+   "lang": "en"
+  }
+ ]
+}
