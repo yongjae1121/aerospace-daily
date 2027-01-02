@@ -1,0 +1,183 @@
+{
+ "day": 80,
+ "title": "발사장과 지구 자전",
+ "title_en": "Launch Sites and Earth's Rotation",
+ "level": 3,
+ "minutes": 20,
+ "summary": "지구 자전이 주는 공짜 속도와 발사 방위각 공식, 나로우주센터가 남쪽으로 쏘는 이유, 발사 안전 구역을 알아봐요.",
+ "objectives": [
+  "위도에 따른 지구 자전 속도를 계산할 수 있다.",
+  "발사 방위각과 경사각의 관계식을 쓸 수 있다.",
+  "나로우주센터의 발사 방향과 안전 구역의 의미를 설명할 수 있다."
+ ],
+ "vocab": [
+  {
+   "en": "azimuth",
+   "pron": "ˈæzɪməθ",
+   "pos": "n.",
+   "ko": "방위각",
+   "def": "The angle of a direction measured clockwise from north.",
+   "ex": "The rocket flew along an azimuth of 190 degrees, toward the south.",
+   "ex_ko": "로켓은 남쪽인 방위각 190도 방향으로 날아갔다."
+  },
+  {
+   "en": "equator",
+   "pron": "ɪˈkweɪtər",
+   "pos": "n.",
+   "ko": "적도",
+   "def": "The imaginary line around the middle of Earth, at zero degrees latitude.",
+   "ex": "Launch sites near the equator gain the most speed from Earth's spin.",
+   "ex_ko": "적도 근처의 발사장은 지구 자전에서 가장 큰 속도를 얻는다."
+  },
+  {
+   "en": "sidereal day",
+   "pron": "saɪˈdɪriəl deɪ",
+   "pos": "n.",
+   "ko": "항성일",
+   "def": "The time Earth needs to rotate once relative to the distant stars, about 23 hours 56 minutes.",
+   "ex": "A sidereal day is slightly shorter than a solar day.",
+   "ex_ko": "항성일은 태양일보다 약간 짧다."
+  },
+  {
+   "en": "downrange",
+   "pron": "ˌdaʊnˈreɪndʒ",
+   "pos": "adv. / adj.",
+   "ko": "사출 방향 먼 쪽(하류)",
+   "def": "Far from the launch site, in the direction the rocket is flying.",
+   "ex": "The first stage fell into the sea far downrange.",
+   "ex_ko": "1단은 발사장에서 멀리 떨어진 바다로 떨어졌다."
+  },
+  {
+   "en": "exclusion zone",
+   "pron": "ɪkˈskluːʒən zoʊn",
+   "pos": "n.",
+   "ko": "제한 구역",
+   "def": "An area where ships and aircraft are not allowed to enter for safety.",
+   "ex": "Ships must stay outside the exclusion zone during the launch.",
+   "ex_ko": "발사 중에는 선박이 제한 구역 밖에 있어야 한다."
+  },
+  {
+   "en": "range safety",
+   "pron": "reɪndʒ ˈseɪfti",
+   "pos": "n.",
+   "ko": "사격장 안전",
+   "def": "The work of protecting people and property from the dangers of a rocket launch.",
+   "ex": "Range safety officers watch the rocket's path on their screens.",
+   "ex_ko": "사격장 안전 담당자들은 화면으로 로켓의 경로를 지켜본다."
+  },
+  {
+   "en": "overflight",
+   "pron": "ˈoʊvərflaɪt",
+   "pos": "n.",
+   "ko": "상공 통과",
+   "def": "The passage of an aircraft or rocket above a place or country.",
+   "ex": "Launch planners avoid overflight of towns because of the risk from falling debris.",
+   "ex_ko": "발사 계획자들은 낙하 파편의 위험 때문에 마을 위 상공 통과를 피한다."
+  },
+  {
+   "en": "flight termination",
+   "pron": "flaɪt ˌtɜːrmɪˈneɪʃən",
+   "pos": "n.",
+   "ko": "비행 종료(파괴)",
+   "def": "A command that destroys a rocket that has left its safe path.",
+   "ex": "A flight termination system can destroy the rocket if it goes off course.",
+   "ex_ko": "비행 종료 시스템은 로켓이 경로를 벗어나면 파괴할 수 있다."
+  }
+ ],
+ "reading": {
+  "title": "Why Launch Sites Matter",
+  "en": "The Earth spins, and a rocket on the pad spins with it. At the equator the ground moves east at about 465 meters per second, and this speed falls toward zero at the poles. A launch toward the east adds this motion to the rocket's own, so it needs less propellant to reach orbit. That is why many agencies prefer launch sites close to the equator.\n\nBut the choice of a site is not only about speed. Every launch must follow an azimuth, the compass direction of flight, and that direction is linked to the orbit the satellite needs. Korea's Naro Space Center lies on the southern coast, with land to the east and north. Rockets therefore fly toward the south, which suits satellites in polar and sun-synchronous orbits.\n\nSafety is just as important as physics. Before a launch, officials define an exclusion zone in the sea, and ships and aircraft must stay outside it. Range safety teams follow the rocket on their screens, and they keep overflight of populated land to a minimum. If the vehicle leaves its planned path, a flight termination command can destroy it. Spent stages fall far downrange, into empty ocean.",
+  "ko": "지구는 자전하고, 발사대 위의 로켓도 함께 돌고 있어요. 적도에서는 땅이 초속 약 465미터로 동쪽으로 움직이고, 이 속도는 극으로 갈수록 0에 가까워져요. 동쪽으로 발사하면 이 움직임이 로켓 자신의 속도에 더해져서 궤도에 도달하는 데 필요한 추진제가 줄어들어요. 그래서 많은 우주 기관이 적도에 가까운 발사장을 선호해요.\n\n하지만 발사장을 고르는 기준이 속도만은 아니에요. 모든 발사는 비행 방향인 방위각을 따라야 하고, 그 방향은 위성에 필요한 궤도와 연결돼 있어요. 한국의 나로우주센터는 동쪽과 북쪽이 육지인 남해안에 있어요. 그래서 로켓은 남쪽으로 날아가고, 이는 극궤도와 태양동기궤도 위성에 잘 맞아요.\n\n안전도 물리만큼 중요해요. 발사 전에 담당자들은 바다에 제한 구역을 정하고, 선박과 항공기는 그 밖에 머물러야 해요. 사격장 안전 팀은 화면으로 로켓을 추적하고 사람이 사는 땅 위를 지나가는 상공 통과를 최소화해요. 로켓이 계획한 경로를 벗어나면 비행 종료 명령으로 파괴할 수 있어요. 다 쓴 단은 멀리 떨어진 빈 바다로 떨어져요."
+ },
+ "quiz": [
+  {
+   "type": "mc",
+   "q": "자전 속도를 이용한 '공짜 속도'가 가장 큰 발사 조건은?",
+   "choices": [
+    "적도 근처에서 정동쪽으로 발사",
+    "극 근처에서 정동쪽으로 발사",
+    "적도 근처에서 정서쪽으로 발사",
+    "위도 45°에서 정북쪽으로 발사"
+   ],
+   "answer": 0,
+   "explain": "자전 속도는 $465\\cos\\phi$라서 적도에서 가장 크고, 동쪽으로 쏠 때만 더해져요. 서쪽은 손해, 북쪽은 자전 성분이 거의 없어요."
+  },
+  {
+   "type": "ox",
+   "q": "위도가 28.5°인 발사장에서는 정동쪽으로 발사해도 경사각이 28.5°보다 작은 궤도에 직접 들어갈 수 있다.",
+   "answer": false,
+   "explain": "직접 발사로 얻는 최소 경사각은 발사장 위도예요. 더 작은 경사각은 나중에 궤도면을 바꿔야 하고 비용이 커요."
+  },
+  {
+   "type": "num",
+   "q": "경사각 $51.6^\\circ$인 ISS 궤도로 위도 $28.5^\\circ$의 발사장에서 발사할 때, $\\sin\\beta=\\cos i/\\cos\\phi$로 구한 발사 방위각 $\\beta$는 몇 도인가요? (0~90° 범위, 숫자만 입력)",
+   "answer": 45.0,
+   "tol": 0.02,
+   "unit": "°",
+   "explain": "$\\sin\\beta=\\cos51.6^\\circ/\\cos28.5^\\circ=0.6211/0.8788=0.7068$이므로 $\\beta\\approx45.0^\\circ$예요."
+  },
+  {
+   "type": "mc",
+   "q": "According to the passage, why do rockets from Korea's Naro Space Center fly toward the south?",
+   "choices": [
+    "Land lies to the east and north of the site.",
+    "The equator is close to the site.",
+    "Southern air is thinner than northern air.",
+    "Satellites cannot be launched to the east."
+   ],
+   "answer": 0,
+   "explain": "The passage says the site has land to the east and north, so rockets fly south, which suits polar and sun-synchronous orbits."
+  }
+ ],
+ "test": [
+  {
+   "type": "mc",
+   "q": "경사각이 $98^\\circ$인 태양동기궤도 위성을 나로우주센터에서 발사할 때 방향은?",
+   "choices": [
+    "남쪽에서 약간 서쪽으로 치우친 방향",
+    "정동쪽",
+    "정북쪽",
+    "북동쪽"
+   ],
+   "answer": 0,
+   "explain": "$\\sin\\beta=\\cos98^\\circ/\\cos34.43^\\circ\\approx-0.169$이므로 $\\beta\\approx190^\\circ$, 즉 남쪽에서 약간 서쪽이에요. 경사각이 90°보다 크면 서쪽 성분이 생겨요."
+  },
+  {
+   "type": "num",
+   "q": "적도에서의 자전 속도를 $465$ m/s라고 할 때, 위도 $34.43^\\circ$인 나로우주센터의 자전 속도는 몇 m/s인가요? (숫자만 입력)",
+   "answer": 383.5,
+   "tol": 0.02,
+   "unit": "m/s",
+   "explain": "$v_{rot}=465\\cos34.43^\\circ=465\\times0.8250\\approx384$ m/s예요."
+  },
+  {
+   "type": "mc",
+   "q": "다음 중 발사장을 바닷가에 두는 가장 직접적인 안전상 이유는?",
+   "choices": [
+    "잔해와 사고 시 파편이 사람이 사는 곳에 떨어지지 않게 하려고",
+    "바닷물이 엔진을 식혀 주기 때문에",
+    "해수면에서 공기 저항이 더 작기 때문에",
+    "항성일이 바닷가에서 더 짧기 때문에"
+   ],
+   "answer": 0,
+   "explain": "발사 경로와 낙하 지역이 바다 위라서 상공 통과와 파편 낙하 위험을 줄일 수 있어요. 다른 보기는 사실이 아니에요."
+  }
+ ],
+ "further": [
+  {
+   "title": "Wikipedia — Launch site",
+   "url": "https://en.wikipedia.org/wiki/Spaceport",
+   "lang": "en"
+  },
+  {
+   "title": "Wikipedia — Naro Space Center",
+   "url": "https://en.wikipedia.org/wiki/Naro_Space_Center",
+   "lang": "en"
+  },
+  {
+   "title": "Wikipedia — Rocket launch",
+   "url": "https://en.wikipedia.org/wiki/Rocket_launch",
+   "lang": "en"
+  }
+ ]
+}
